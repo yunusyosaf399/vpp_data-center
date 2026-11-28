@@ -1,0 +1,80 @@
+[
+  {
+    "scenario": "reference",
+    "capacity_kWh": 2000,
+    "LP_lower_bound_kWh": 1107.229980201801,
+    "service_shortfall_kWh": 1107.2299812018014,
+    "DR_shortfall_kWh": 1061.0849521837365,
+    "non_DR_contract_shortfall_kWh": 46.14502901806492,
+    "DR_compliance_pct": 62.5,
+    "cost_including_throughput_EUR": 3099.7706468731503,
+    "simultaneous_charge_discharge_intervals": 0,
+    "continuous_optimum_certified": true,
+    "final_SOC": 0.55
+  },
+  {
+    "scenario": "reference",
+    "capacity_kWh": 4000,
+    "LP_lower_bound_kWh": 125.06263561873878,
+    "service_shortfall_kWh": 125.06263661873876,
+    "DR_shortfall_kWh": 88.66778492973248,
+    "non_DR_contract_shortfall_kWh": 36.39485168900629,
+    "DR_compliance_pct": 90.625,
+    "cost_including_throughput_EUR": 2873.565983778839,
+    "simultaneous_charge_discharge_intervals": 0,
+    "continuous_optimum_certified": true,
+    "final_SOC": 0.55
+  },
+  {
+    "scenario": "high_load",
+    "capacity_kWh": 2000,
+    "LP_lower_bound_kWh": 5259.732849100829,
+    "service_shortfall_kWh": 5259.732850100829,
+    "DR_shortfall_kWh": 3303.921276635586,
+    "non_DR_contract_shortfall_kWh": 1955.811573465243,
+    "DR_compliance_pct": 21.875,
+    "cost_including_throughput_EUR": 4724.502857422869,
+    "simultaneous_charge_discharge_intervals": 0,
+    "continuous_optimum_certified": true,
+    "final_SOC": 0.55
+  },
+  {
+    "scenario": "high_load",
+    "capacity_kWh": 4000,
+    "LP_lower_bound_kWh": 4681.3846457130885,
+    "service_shortfall_kWh": 4681.384646713088,
+    "DR_shortfall_kWh": 2638.921276635568,
+    "non_DR_contract_shortfall_kWh": 2042.4633700775198,
+    "DR_compliance_pct": 40.625,
+    "cost_including_throughput_EUR": 4686.219543892338,
+    "simultaneous_charge_discharge_intervals": 0,
+    "continuous_optimum_certified": true,
+    "final_SOC": 0.55
+  },
+  {
+    "scenario": "equal_energy_event_burst",
+    "capacity_kWh": 2000,
+    "LP_lower_bound_kWh": 2355.2299802018024,
+    "service_shortfall_kWh": 2355.2299812018027,
+    "DR_shortfall_kWh": 2309.084952183733,
+    "non_DR_contract_shortfall_kWh": 46.14502901806949,
+    "DR_compliance_pct": 34.375,
+    "cost_including_throughput_EUR": 3339.620646873152,
+    "simultaneous_charge_discharge_intervals": 0,
+    "continuous_optimum_certified": true,
+    "final_SOC": 0.55
+  },
+  {
+    "scenario": "equal_energy_event_burst",
+    "capacity_kWh": 4000,
+    "LP_lower_bound_kWh": 749.0626356187388,
+    "service_shortfall_kWh": 749.0626366187389,
+    "DR_shortfall_kWh": 712.6677849297312,
+    "non_DR_contract_shortfall_kWh": 36.394851689007766,
+    "DR_compliance_pct": 78.125,
+    "cost_including_throughput_EUR": 3079.2643168037607,
+    "simultaneous_charge_discharge_intervals": 0,
+    "continuous_optimum_certified": true,
+    "final_SOC": 0.55
+  }
+]
