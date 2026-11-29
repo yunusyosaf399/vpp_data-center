@@ -1,0 +1,106 @@
+{
+  "source_git_blobs": {
+    "consumption": "c4ada91cd229c82096c071523a18158702c53e5a",
+    "generation": "ded4decbf0b4311a0e95c62abd3f25ad0cb4b618",
+    "price": "5d9416d3cb56d301b6fad0154280969b92ccfc03",
+    "forecast_consumption": "20d5dacba62e7078cd05cfb1364b865f265c31ff",
+    "forecast_generation": "4afddd472c3410d058c90857b8f400edf0edbc62",
+    "jobs": "7abc01c283e00ab670772d3b0ea57bd69e6857a3",
+    "worker": "15c19dda73e088a9ca197c73243f2b98d10b1eac",
+    "topo": "d1306defeb5aff63abb96dfa5a4fd6cec7e80608"
+  },
+  "classification": "empirical source data audit; no calibrated AI-power model or simulated controller outcome",
+  "grid": {
+    "rows": 35040,
+    "all_five_timestamp_labels_aligned": true,
+    "UTC_start": "2025-09-30T21:00:00.000Z",
+    "UTC_end_exclusive": "2026-09-30T21:00:00.000Z",
+    "Berlin_clock_mismatches": 2,
+    "negative_price_intervals": 2052,
+    "negative_price_days_UTC": 98,
+    "price_EUR_MWh": {
+      "min": -499.99,
+      "max": 747.1,
+      "mean": 104.03643436073193
+    },
+    "forecasts": {
+      "load": {
+        "count": 35040,
+        "mae_MWh": 518.0624671803691,
+        "rmse_MWh": 668.0436179518273,
+        "bias_MWh": 86.51823202054841
+      },
+      "PV": {
+        "count": 35040,
+        "mae_MWh": 173.07201055936048,
+        "rmse_MWh": 341.7892222088002,
+        "bias_MWh": -14.567657248858348
+      },
+      "wind_offshore": {
+        "count": 35040,
+        "mae_MWh": 142.23345833333306,
+        "rmse_MWh": 199.91842197426485,
+        "bias_MWh": -34.181735730593545
+      },
+      "wind_onshore": {
+        "count": 35040,
+        "mae_MWh": 318.0233878424639,
+        "rmse_MWh": 455.7730466650647,
+        "bias_MWh": 22.22555279680362
+      }
+    }
+  },
+  "alibaba": {
+    "jobs": 5180,
+    "job_columns": 130,
+    "unique_job_names": 5180,
+    "duplicate_job_name_rows": 0,
+    "status": {
+      "Stopped": 1634,
+      "Failed": 1295,
+      "Succeeded": 2242,
+      "Running": 9
+    },
+    "succeeded_valid_ordered_times": 1564,
+    "succeeded_invalid_or_missing_times": 678,
+    "succeeded_duration_hours": {
+      "count": 1564,
+      "min": 0.016666666666666666,
+      "median": 0.08333333333333333,
+      "p90": 3.1,
+      "max": 196
+    },
+    "succeeded_wait_hours": {
+      "count": 1564,
+      "min": 0,
+      "median": 0.016666666666666666,
+      "p90": 0.03333333333333333,
+      "max": 27.216666666666665
+    },
+    "workers": 23742,
+    "unique_worker_names": 22809,
+    "topology_rows": 847,
+    "unique_topology_hosts": 847,
+    "worker_rows_without_job_match": 559,
+    "worker_rows_without_topology_host_match": 3249,
+    "worker_rows_valid_GPU_request": 17313,
+    "worker_rows_valid_GPU_and_run_interval": 13258,
+    "requested_GPU_counts": {
+      "1": 3597,
+      "2": 257,
+      "3": 21,
+      "4": 368,
+      "6": 22,
+      "8": 13044,
+      "10": 1,
+      "32": 3
+    },
+    "allocated_GPU_hours_sum": 301695.41666663974,
+    "note": "Timestamp strings treated as naive clock times for durations only; timezone not established. Allocated GPU-hours include overlapping/repeated records and are not measured utilization or deduplicated capacity."
+  },
+  "zip": {
+    "status": "LFS pointer only; no archive inspection",
+    "bytes": 209685111,
+    "sha256": "c0ccebea568612f5445b70c3baa7ce659935a949e5cc8f345a0af907739fa6f3"
+  }
+}
