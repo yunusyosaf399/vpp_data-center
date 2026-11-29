@@ -1,4 +1,4 @@
-name: EXP01 - measured workload characterization
+name: EXP01 and EXP02a - measured workload and facility sizing
 on:
   push:
     branches: [main]
@@ -29,6 +29,17 @@ jobs:
         run: python -m pytest -q
       - name: Run EXP01
         run: python -m experiments.exp01
+      - name: Run EXP02a
+        run: python -m experiments.exp02a
+      - name: Publish EXP02a summary
+        if: always()
+        run: |
+          if test -f results/exp02a/summary.json; then
+            echo '### EXP02a results' >> "$GITHUB_STEP_SUMMARY"
+            echo '~~~json' >> "$GITHUB_STEP_SUMMARY"
+            cat results/exp02a/summary.json >> "$GITHUB_STEP_SUMMARY"
+            echo '~~~' >> "$GITHUB_STEP_SUMMARY"
+          fi
       - name: Publish run summary
         if: always()
         run: |
@@ -43,4 +54,10 @@ jobs:
         with:
           name: exp01-results
           path: results/exp01/
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: exp02a-results
+          path: results/exp02a/
           if-no-files-found: warn
