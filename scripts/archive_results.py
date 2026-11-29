@@ -2,6 +2,8 @@
 from pathlib import Path
 import hashlib, json, os, shutil, sys
 from PIL import Image
+from archive_utils import normalized_dpi
+
 root=Path(sys.argv[1]); dest=Path(sys.argv[2]); source=Path(sys.argv[3])
 dest.mkdir(parents=True,exist_ok=False)
 manifest=[]
@@ -20,10 +22,10 @@ for folder in sorted(root.glob("exp*-results")):
         rec={"path":out.relative_to(dest).as_posix(),"bytes":out.stat().st_size,"sha256":hashlib.sha256(out.read_bytes()).hexdigest()}
         if out.suffix.lower() in (".png",".tiff",".tif"):
             with Image.open(out) as im:
-                dpi=im.info.get("dpi",(0,0))
+                dpi=normalized_dpi(im.info.get("dpi",(0,0)))
                 expected=600 if out.suffix.lower()==".png" else 1000
                 if min(dpi)<expected-1:raise ValueError(f"Insufficient DPI: {out} {dpi}")
-                rec.update(pixels=list(im.size),dpi=list(dpi))
+                rec.update(pixels=list(im.size),dpi=dpi)
         if out.stat().st_size>=95_000_000:raise ValueError(f"Large result requires separate archival asset: {out}")
         manifest.append(rec)
     if not (target/"summary.json").exists():raise ValueError(f"Missing summary: {exp}")
