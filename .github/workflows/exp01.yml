@@ -1,4 +1,4 @@
-name: EXP01 and EXP02a - measured workload and facility sizing
+name: EXP01, EXP02a and EXP02b - workload and market alignment
 on:
   push:
     branches: [main]
@@ -31,6 +31,17 @@ jobs:
         run: python -m experiments.exp01
       - name: Run EXP02a
         run: python -m experiments.exp02a
+      - name: Run EXP02b stage 1
+        run: python -m experiments.exp02b
+      - name: Publish EXP02b summary
+        if: always()
+        run: |
+          if test -f results/exp02b/summary.json; then
+            echo '### EXP02b results' >> "$GITHUB_STEP_SUMMARY"
+            echo '~~~json' >> "$GITHUB_STEP_SUMMARY"
+            cat results/exp02b/summary.json >> "$GITHUB_STEP_SUMMARY"
+            echo '~~~' >> "$GITHUB_STEP_SUMMARY"
+          fi
       - name: Publish EXP02a summary
         if: always()
         run: |
@@ -60,4 +71,10 @@ jobs:
         with:
           name: exp02a-results
           path: results/exp02a/
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: exp02b-results
+          path: results/exp02b/
           if-no-files-found: warn
