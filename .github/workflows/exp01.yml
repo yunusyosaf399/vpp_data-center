@@ -1,4 +1,4 @@
-name: EXP01, EXP02a and EXP02b - workload and market alignment
+name: EXP01 to EXP02c - workload, market and cooling
 on:
   push:
     branches: [main]
@@ -33,6 +33,17 @@ jobs:
         run: python -m experiments.exp02a
       - name: Run EXP02b stage 1
         run: python -m experiments.exp02b
+      - name: Run EXP02c
+        run: python -m experiments.exp02c
+      - name: Publish EXP02c summary
+        if: always()
+        run: |
+          if test -f results/exp02c/summary.json; then
+            echo '### EXP02c results' >> "$GITHUB_STEP_SUMMARY"
+            echo '~~~json' >> "$GITHUB_STEP_SUMMARY"
+            cat results/exp02c/summary.json >> "$GITHUB_STEP_SUMMARY"
+            echo '~~~' >> "$GITHUB_STEP_SUMMARY"
+          fi
       - name: Publish EXP02b summary
         if: always()
         run: |
@@ -77,4 +88,10 @@ jobs:
         with:
           name: exp02b-results
           path: results/exp02b/
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: exp02c-results
+          path: results/exp02c/
           if-no-files-found: warn
