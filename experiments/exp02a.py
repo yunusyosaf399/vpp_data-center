@@ -58,12 +58,18 @@ def main():
         valid=v.notna().all(axis=1)
         cpu=v.iloc[:,0].where(valid).to_numpy(float)
         gpu=v.iloc[:,1:].sum(axis=1,min_count=8).where(valid).to_numpy(float)
-        m=metrics(t,cpu+gpu,.02)
+        try:
+            m=metrics(t,cpu+gpu,.02)
+        except ValueError:
+            print("COMPONENT_DIAGNOSTIC", r.path, json.dumps({c: {"valid_nonnegative": int(v[c].notna().sum()), "raw_examples": df[c].astype(str).head(5).tolist()} for c in names}), flush=True)
+            continue
         cm=metrics(t,cpu,.02); gm=metrics(t,gpu,.02)
         if not np.isclose(m["gpu_energy_kwh"],cm["gpu_energy_kwh"]+gm["gpu_energy_kwh"]): raise AssertionError("Component energy balance")
         rows.append({"path":r.path,"configuration":match_key(r.path),"hardware":r.hardware,"task":r.task,"coverage_s":m["covered_s"],"valid_samples":m["valid_samples"],"samples":m["samples"],"cpu_mean_kw":cm["mean_kw"],"gpu_mean_kw":gm["mean_kw"],"component_mean_kw":m["mean_kw"],"component_peak_kw":m["peak_kw"],"component_energy_kwh":m["gpu_energy_kwh"]})
     d=pd.DataFrame(rows)
-    if len(d)!=32 or d.coverage_s.min()<890: raise ValueError("Node completeness gate failed")
+    if len(d)!=32 or d.coverage_s.min()<890:
+        d.to_csv(OUT/"partial_component_diagnostics.csv",index=False)
+        raise ValueError(f"Node completeness gate failed: {len(d)}/32 sessions")
     d.to_csv(OUT/"node_component_metrics.csv",index=False)
     w=d.pivot(index="configuration",columns="hardware",values="component_mean_kw").dropna()
     w["increase_pct"]=(w["B200"]/w["H100"]-1)*100
