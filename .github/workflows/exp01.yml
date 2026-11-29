@@ -1,4 +1,4 @@
-name: EXP01 to EXP02c - workload, market and cooling
+name: EXP01 to EXP03 - workload, cooling and VPP physics
 on:
   push:
     branches: [main]
@@ -37,6 +37,17 @@ jobs:
         run: python -m experiments.exp02b
       - name: Run EXP02c
         run: python -m experiments.exp02c
+      - name: Run EXP03
+        run: python -m experiments.exp03
+      - name: Publish EXP03 summary
+        if: always()
+        run: |
+          if test -f results/exp03/summary.json; then
+            echo '### EXP03 results' >> "$GITHUB_STEP_SUMMARY"
+            echo '~~~json' >> "$GITHUB_STEP_SUMMARY"
+            cat results/exp03/summary.json >> "$GITHUB_STEP_SUMMARY"
+            echo '~~~' >> "$GITHUB_STEP_SUMMARY"
+          fi
       - name: Publish EXP02c summary
         if: always()
         run: |
@@ -96,6 +107,12 @@ jobs:
         with:
           name: exp02c-results
           path: results/exp02c/
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: exp03-results
+          path: results/exp03/
           if-no-files-found: warn
   archive:
     name: Permanent manuscript results archive
