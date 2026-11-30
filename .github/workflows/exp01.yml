@@ -1,4 +1,4 @@
-name: EXP01 to EXP04 - workload and VPP control
+name: EXP01 to EXP05 - workload and VPP optimization
 on:
   push:
     branches: [main]
@@ -41,6 +41,17 @@ jobs:
         run: python -m experiments.exp03
       - name: Run EXP04
         run: python -m experiments.exp04
+      - name: Run EXP05
+        run: python -m experiments.exp05
+      - name: Publish EXP05 summary
+        if: always()
+        run: |
+          if test -f results/exp05/summary.json; then
+            echo '### EXP05 results' >> "$GITHUB_STEP_SUMMARY"
+            echo '~~~json' >> "$GITHUB_STEP_SUMMARY"
+            cat results/exp05/summary.json >> "$GITHUB_STEP_SUMMARY"
+            echo '~~~' >> "$GITHUB_STEP_SUMMARY"
+          fi
       - name: Publish EXP04 summary
         if: always()
         run: |
@@ -130,6 +141,12 @@ jobs:
         with:
           name: exp04-results
           path: results/exp04/
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: exp05-results
+          path: results/exp05/
           if-no-files-found: error
   archive:
     name: Permanent manuscript results archive
