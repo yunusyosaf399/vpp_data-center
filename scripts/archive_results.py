@@ -41,7 +41,7 @@ for folder in sorted(root.glob("exp*-results")):
         out=target/"methodology.md";shutil.copy2(method,out)
         manifest.append({"path":out.relative_to(dest).as_posix(),"bytes":out.stat().st_size,"sha256":hashlib.sha256(out.read_bytes()).hexdigest()})
 if not manifest:raise ValueError("No experiment results")
-for exp in ("exp01","exp02a","exp02b","exp02c","exp03","exp04","exp05"):
+for exp in ("exp01","exp02a","exp02b","exp02c","exp03","exp04","exp05","exp05b"):
     if not (dest/exp).is_dir():raise ValueError(f"Missing required experiment {exp}")
 for name in ("README.md","requirements.txt"):
     original=source/("manuscript/README.md" if name=="README.md" else name)

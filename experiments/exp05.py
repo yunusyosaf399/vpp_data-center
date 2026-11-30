@@ -9,7 +9,7 @@ from experiments.exp01 import ROOT
 from experiments.exp04 import CFG, DT, WEAR
 OUT=ROOT/"results"/"exp05"
 
-def solve_dispatch(load,pv,price,cfg,wear=WEAR,terminal_intervals=96,time_limit=90.):
+def solve_dispatch(load,pv,price,cfg,wear=WEAR,terminal_intervals=96,time_limit=90.,initial_soc=None,target_soc=None):
     load,pv,price=(np.asarray(a,dtype=float) for a in (load,pv,price))
     n=len(load)
     if n==0 or not (load.shape==pv.shape==price.shape==(n,)) or not np.isfinite(np.column_stack([load,pv,price])).all() or min(load.min(),pv.min(),wear)<0:
@@ -18,6 +18,10 @@ def solve_dispatch(load,pv,price,cfg,wear=WEAR,terminal_intervals=96,time_limit=
     ec=cfg["eta_charge"];ed=cfg["eta_discharge"];lo=cap*cfg["min_soc"];hi=cap*cfg["max_soc"]
     if not (0<ec<=1 and 0<ed<=1 and 0<=lo<=hi<=cap and min(p,limit)>=0 and 0<=terminal_intervals<=n):
         raise ValueError("Invalid physical constraints")
+    initial=lo if initial_soc is None else float(initial_soc)
+    target=lo if target_soc is None else float(target_soc)
+    if not (lo-1e-7<=initial<=hi+1e-7 and lo<=target<=hi):raise ValueError("Invalid boundary SOC")
+    initial=float(np.clip(initial,lo,hi))
     t=np.arange(n); C=t; D=n+t; G=2*n+t; K=3*n+t; E=4*n+np.arange(n+1); Z=5*n+1+t; nv=6*n+1
     net=load-pv; deficit=np.maximum(net,0);surplus=np.maximum(-net,0)
     # Same power conventions as EXP04: no discharge into PV surplus, no export,
@@ -28,7 +32,7 @@ def solve_dispatch(load,pv,price,cfg,wear=WEAR,terminal_intervals=96,time_limit=
     gridmax=np.where(net>=0,limit,np.minimum(limit,np.maximum(chmax-surplus,0)))
     lower=np.zeros(nv);upper=np.zeros(nv)
     upper[C]=chmax;upper[D]=dismax;upper[G]=gridmax;upper[K]=surplus
-    lower[E]=lo;upper[E]=hi;lower[E[[0,-1]]]=lo;upper[E[[0,-1]]]=lo;upper[Z]=1
+    lower[E]=lo;upper[E]=hi;lower[E[[0,-1]]]=[initial,target];upper[E[[0,-1]]]=[initial,target];upper[Z]=1
     objective=np.zeros(nv);objective[G]=price*DT/1000;objective[D]=wear*DT/ed/1000
     integer=np.zeros(nv,dtype=np.uint8);integer[Z]=1
     rr=[];cc=[];vv=[];lb=[];ub=[]
@@ -57,7 +61,7 @@ def solve_dispatch(load,pv,price,cfg,wear=WEAR,terminal_intervals=96,time_limit=
     loss=DT*((1-ec)*ch+(1/ed-1)*dis)
     balance=float((pv.sum()+imp.sum()-curt.sum()-load.sum())*DT-loss.sum()-(soc[-1]-soc[0]))
     tol=1e-5
-    if max(np.max(np.abs(residual)),np.max(np.abs(np.diff(soc)-DT*(ec*ch-dis/ed))),np.max(lower-x),np.max(x-upper),np.max(np.abs(x[Z]-np.rint(x[Z]))),abs(soc[-1]-soc[0]))>tol or abs(balance)>1e-3:
+    if max(np.max(np.abs(residual)),np.max(np.abs(np.diff(soc)-DT*(ec*ch-dis/ed))),np.max(lower-x),np.max(x-upper),np.max(np.abs(x[Z]-np.rint(x[Z]))),abs(soc[-1]-target),abs(soc[0]-initial))>tol or abs(balance)>1e-3:
         raise AssertionError("Invalid MILP incumbent")
     if ((ch>tol)&(dis>tol)).any() or ((imp>tol)&(curt>tol)).any():raise AssertionError("Opposing flows")
     if (dis>deficit+tol).any() or (curt>surplus+tol).any():raise AssertionError("Invalid PV allocation")

@@ -1,4 +1,4 @@
-name: EXP01 to EXP05 - workload and VPP optimization
+name: EXP01 to EXP05b - workload and predictive VPP control
 on:
   push:
     branches: [main]
@@ -15,7 +15,7 @@ permissions:
 jobs:
   characterize:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
         with:
@@ -43,6 +43,17 @@ jobs:
         run: python -m experiments.exp04
       - name: Run EXP05
         run: python -m experiments.exp05
+      - name: Run EXP05b
+        run: python -m experiments.exp05b
+      - name: Publish EXP05b summary
+        if: always()
+        run: |
+          if test -f results/exp05b/summary.json; then
+            echo '### EXP05b results' >> "$GITHUB_STEP_SUMMARY"
+            echo '~~~json' >> "$GITHUB_STEP_SUMMARY"
+            cat results/exp05b/summary.json >> "$GITHUB_STEP_SUMMARY"
+            echo '~~~' >> "$GITHUB_STEP_SUMMARY"
+          fi
       - name: Publish EXP05 summary
         if: always()
         run: |
@@ -147,6 +158,12 @@ jobs:
         with:
           name: exp05-results
           path: results/exp05/
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: exp05b-results
+          path: results/exp05b/
           if-no-files-found: error
   archive:
     name: Permanent manuscript results archive
