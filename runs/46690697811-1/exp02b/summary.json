@@ -1,0 +1,68 @@
+{
+  "market_intervals": 35040,
+  "utc_first": "2025-09-30 21:00:00+00:00",
+  "utc_last": "2026-09-30 20:45:00+00:00",
+  "negative_price_intervals": 2052,
+  "price_min": -499.99,
+  "price_median": 103.96,
+  "price_max": 747.1,
+  "max_abs_replay_adjustment_pct": 0.36579496059417144,
+  "scenarios": [
+    {
+      "case": "H100_llm25",
+      "mean_facility_kw": 183.33949818241751,
+      "peak_quarterhour_facility_kw": 329.4861052602967,
+      "annual_facility_mwh": 1606.0540040779774,
+      "annual_energy_only_cost_eur": 162839.86029692774
+    },
+    {
+      "case": "H100_llm75",
+      "mean_facility_kw": 248.51005336680242,
+      "peak_quarterhour_facility_kw": 430.9624121943202,
+      "annual_facility_mwh": 2176.9480674931892,
+      "annual_energy_only_cost_eur": 220693.44303863638
+    },
+    {
+      "case": "B200_llm25",
+      "mean_facility_kw": 268.7359136727462,
+      "peak_quarterhour_facility_kw": 473.82758514522084,
+      "annual_facility_mwh": 2354.1266037732566,
+      "annual_energy_only_cost_eur": 238584.50691369135
+    },
+    {
+      "case": "B200_llm75",
+      "mean_facility_kw": 327.0973487892917,
+      "peak_quarterhour_facility_kw": 559.9585556680938,
+      "annual_facility_mwh": 2865.3727753941953,
+      "annual_energy_only_cost_eur": 290559.45095730294
+    }
+  ],
+  "sources": [
+    {
+      "file": "Day-ahead_prices_202509302300_202609302300_Quarterhour.csv",
+      "sha256": "7b68192894f6cd571569ee92553a898ed10a80d24a1a2fa8aeb6a4d64e8424b5"
+    },
+    {
+      "file": "Actual_consumption_202509302300_202609302300_Quarterhour.csv",
+      "sha256": "01616e36dc90520158785f11dfe85c2de71ebf9ac1b3668464242795dbe3a358"
+    },
+    {
+      "file": "Actual_generation_202509302300_202609302300_Quarterhour (5).csv",
+      "sha256": "67a4b99dc1df18981ccd8a3616c927593d41c657e3ab5451f98b819b85738583"
+    },
+    {
+      "file": "Forecasted_consumption_202509302300_202609302300_Quarterhour (1).csv",
+      "sha256": "ba110b0653ed798acec4f1071eede05d42609f9049f71e6c22b3562ffe0bc0dc"
+    },
+    {
+      "file": "Forecasted_generation_Day-Ahead_202509302300_202609302300_Quarterhour.csv",
+      "sha256": "8bd3c67261fe7e9c0b009607c5bdeb8dcc6e2b39f3e80ac46def454d6035a005"
+    }
+  ],
+  "limitations": [
+    "Synthetic independent session-mean replay, not actual annual data center traces or a validated scheduling policy.",
+    "Assumed 64 active nodes on weekday daytime and 32 otherwise; inactive nodes off, 30% non-GPU overhead, PUE 1.4; no dynamic thermal model.",
+    "National renewable generation is not local PV availability. No storage, tariff, demand charge, taxes, balancing, or export modeled.",
+    "Day-ahead energy prices applied as a hypothetical energy-only settlement; no forecast/controller results."
+  ]
+}
