@@ -40,7 +40,7 @@ def lag_features(ix,load,pv,price,limit):
     day=np.asarray(ix.dayofweek)
     z=np.column_stack([load/600,pv/500,(load-pv)/limit,price/150,prior/150,
         (price-prior)/150,pmin/150,pmax/150,pmean/150,lmean/600,lmax/600,
-        np.sin(2*np.pi*hour/24),np.cos(2*np.pi*hour/24),limit/600])
+        np.sin(2*np.pi*hour/24),np.cos(2*np.pi*hour/24),np.broadcast_to(limit, (n,))/600])
     if not np.isfinite(z).all():raise ValueError("Nonfinite observation")
     return np.clip(z,-10,10).astype(np.float32)
 
