@@ -1,4 +1,4 @@
-name: EXP01 to EXP07 - workload flexibility
+name: EXP01 to EXP07b - joint workload optimization
 on:
   push:
     branches: [main]
@@ -56,6 +56,8 @@ jobs:
         run: python -m experiments.exp06b
       - name: Run EXP07
         run: python -m experiments.exp07
+      - name: Run EXP07b
+        run: python -m experiments.exp07b
       - name: Publish EXP06b summary
         if: always()
         run: |
@@ -210,6 +212,11 @@ jobs:
         with:
           name: exp07-results
           path: results/exp07/
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: exp07b-results
+          path: results/exp07b/
           if-no-files-found: error
   archive:
     name: Permanent manuscript results archive
