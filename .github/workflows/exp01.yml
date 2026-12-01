@@ -1,4 +1,4 @@
-name: EXP01 to EXP06b - workload and continuous-action RL
+name: EXP01 to EXP07 - workload flexibility
 on:
   push:
     branches: [main]
@@ -54,6 +54,8 @@ jobs:
           OMP_NUM_THREADS: '1'
           MKL_NUM_THREADS: '1'
         run: python -m experiments.exp06b
+      - name: Run EXP07
+        run: python -m experiments.exp07
       - name: Publish EXP06b summary
         if: always()
         run: |
@@ -203,6 +205,11 @@ jobs:
         with:
           name: exp06b-results
           path: results/exp06b/
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: exp07-results
+          path: results/exp07/
           if-no-files-found: error
   archive:
     name: Permanent manuscript results archive
