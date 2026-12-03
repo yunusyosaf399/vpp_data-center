@@ -1,0 +1,2551 @@
+{
+  "source_commit": "0db24dba82c734775bb486fc8f170a5e54c0a6d8",
+  "workflow_run_id": "47043307070",
+  "run_attempt": "1",
+  "note": "No raw source files; inventory sample values redacted. Generated results and figures require source attribution and rights review before external publication.",
+  "files": [
+    {
+      "path": "exp01/exp01_example_gpu_power_traces.pdf",
+      "bytes": 56072,
+      "sha256": "424fb6b61820148cc4cf5a7e02c75f4dbc964f8f947bbd6da3970b79c9d43942"
+    },
+    {
+      "path": "exp01/exp01_example_gpu_power_traces.png",
+      "bytes": 989871,
+      "sha256": "7f08adf6b94f2ec7bb2ffaec0858d21ee17d2f3c8c71c7f71f96a7e5d1406d31",
+      "pixels": [
+        4323,
+        1869
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp01/exp01_example_gpu_power_traces.tiff",
+      "bytes": 4005242,
+      "sha256": "70efe2ae6b77867f9fd88717941bbb03952714e14f0bf2526ccf0bef7035e65b",
+      "pixels": [
+        7206,
+        3116
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp01/exp01_gpu_power_distribution.pdf",
+      "bytes": 14187,
+      "sha256": "b401483dcbd0025dade1bf44c607681abd3d0691ff7732c4eb8a213f7dbbb05b"
+    },
+    {
+      "path": "exp01/exp01_gpu_power_distribution.png",
+      "bytes": 99296,
+      "sha256": "2145a0cf9f45515692d7d0848225fae29681710e92d1de311f1414bfea729867",
+      "pixels": [
+        2193,
+        1749
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp01/exp01_gpu_power_distribution.tiff",
+      "bytes": 534190,
+      "sha256": "fb04756d6034854f6f910ead2cef9b895e25a5072211e733c83b8d302e1aa621",
+      "pixels": [
+        3656,
+        2916
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp01/hardware_summary.csv",
+      "bytes": 251,
+      "sha256": "ba9a524c9f7901a9ebed47698558e29436395dfe70c1d1d7de0018e055fa2a52"
+    },
+    {
+      "path": "exp01/inventory.json",
+      "bytes": 683578,
+      "sha256": "f798c9691c8e1e7c8c7b9209f77d2b26b6506d4ad22ce6004ea8fe194625586f"
+    },
+    {
+      "path": "exp01/summary.json",
+      "bytes": 647,
+      "sha256": "bfc5c0fe14fb499a000df6df697c280864ea7ad403cf55f124b09c229f4c6951"
+    },
+    {
+      "path": "exp01/workload_metrics.csv",
+      "bytes": 31980,
+      "sha256": "0412a4796178c0df8bf0708ebb18c828a66c6b7f0199c4fbadbf710a65a4a526"
+    },
+    {
+      "path": "exp01/methodology.md",
+      "bytes": 1494,
+      "sha256": "26d765fc690aa3248822b244f6674c7f4c6de76e169d79188eeccfd257645ac4"
+    },
+    {
+      "path": "exp02a/exp02a_facility_sizing_scenario.pdf",
+      "bytes": 17642,
+      "sha256": "bcf0ee9ec4cd7f7a94442ea5d97338bc3809dd75f42cd33d608cef045964d36c"
+    },
+    {
+      "path": "exp02a/exp02a_facility_sizing_scenario.png",
+      "bytes": 558539,
+      "sha256": "ac0cfcdd5d62013a15d1be38bf43af2c3a60db919d5f3a06279e4209e50964cf",
+      "pixels": [
+        4323,
+        1929
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp02a/exp02a_facility_sizing_scenario.tiff",
+      "bytes": 4009706,
+      "sha256": "78b3404a10c5e5aa0f39e83c823401cb5e10b038f0e46352f24e9cb0b297c6f8",
+      "pixels": [
+        7206,
+        3216
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp02a/exp02a_gpu_by_workload.pdf",
+      "bytes": 14083,
+      "sha256": "c41c7286c80521d5ac3582fb58991aa2c3a8db1b3b2ddb0ffc2e1096f50b4dce"
+    },
+    {
+      "path": "exp02a/exp02a_gpu_by_workload.png",
+      "bytes": 104159,
+      "sha256": "a88669771aa1a39e54b3f9c274bba99f38d95d378e97dff4cee4148c5f326944",
+      "pixels": [
+        4323,
+        1869
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp02a/exp02a_gpu_by_workload.tiff",
+      "bytes": 1373262,
+      "sha256": "f6142e99b9a494caf564d063d5c4ac1f04117d2219424922d6bd3e76f9d06d9f",
+      "pixels": [
+        7206,
+        3116
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp02a/exp02a_matched_gpu_power.pdf",
+      "bytes": 15431,
+      "sha256": "3b898a779727a33c559ca6155b083fccf998bc329a1aeb209ec62bc54cb31a1e"
+    },
+    {
+      "path": "exp02a/exp02a_matched_gpu_power.png",
+      "bytes": 131833,
+      "sha256": "ed962042f8b44248b1a5f6518f3e0367097bd9b2caa473354c3a86924d2dcef5",
+      "pixels": [
+        1934,
+        1959
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp02a/exp02a_matched_gpu_power.tiff",
+      "bytes": 677924,
+      "sha256": "22683afb008fa7c907afe22a390d250d29162115bcbd0b0ed0e4f6f27dbdadb0",
+      "pixels": [
+        3225,
+        3266
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp02a/facility_sizing_scenarios.csv",
+      "bytes": 27574,
+      "sha256": "69ad198b858ab3e51ad642e7979111f80a42298b61022e35f288966ae7efd5fe"
+    },
+    {
+      "path": "exp02a/matched_node_gpus.csv",
+      "bytes": 1885,
+      "sha256": "a64768ab391f4d0329e86a7df6ec5be861387f1e837cdb919114fdefcc2dbd0e"
+    },
+    {
+      "path": "exp02a/node_gpu_metrics.csv",
+      "bytes": 12257,
+      "sha256": "ef10dbf36dfe4cebcd16dbad19579b3a9e8c0f0df35b89dd7a0d2f1a3d0eb165"
+    },
+    {
+      "path": "exp02a/node_gpu_summary.csv",
+      "bytes": 307,
+      "sha256": "7884ad83e1b32a4ff4589e3ff869577e87481f9c0636f7f1174890ebd3b28da2"
+    },
+    {
+      "path": "exp02a/smard_audit.json",
+      "bytes": 18364,
+      "sha256": "6e634be65e6874885ab6eb3bb2c5605749372cff688758b59529c311003467e5"
+    },
+    {
+      "path": "exp02a/summary.json",
+      "bytes": 7111,
+      "sha256": "603780c7a7da8f594d5fb5a7af64f01c5947a39425b81426df4901d0998789ca"
+    },
+    {
+      "path": "exp02a/methodology.md",
+      "bytes": 581,
+      "sha256": "0189fbdba462dc3c67880616b86ab68b81cc556ce7699026ecfcd5e16529b3b8"
+    },
+    {
+      "path": "exp02b/aligned_market_utc.csv",
+      "bytes": 3231518,
+      "sha256": "6edce650abbaab95d578b17f34a098ee5c32b474e578acac6f83b4712449bf11"
+    },
+    {
+      "path": "exp02b/exp02b_annual_price_distribution.pdf",
+      "bytes": 15975,
+      "sha256": "dba7002e3cfc5a3923dae6d6dd1a20d506e5e0c25bc2d01bc7e464da0f6499b3"
+    },
+    {
+      "path": "exp02b/exp02b_annual_price_distribution.png",
+      "bytes": 125532,
+      "sha256": "34c6d0633233255576d93956373b7202168d653853564e81a156068803b77c13",
+      "pixels": [
+        4323,
+        1749
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp02b/exp02b_annual_price_distribution.tiff",
+      "bytes": 1186250,
+      "sha256": "aef5e442d4a37534561a5caed286b1991049648495c090877e695e4161bd4b78",
+      "pixels": [
+        7206,
+        2916
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp02b/exp02b_market_and_scenario_load.pdf",
+      "bytes": 29316,
+      "sha256": "de1028073c5d7b3af11e644f3a513714f6879a7cbfebe841417bec04fe83bd10"
+    },
+    {
+      "path": "exp02b/exp02b_market_and_scenario_load.png",
+      "bytes": 372099,
+      "sha256": "5e1f9ec71eee6637fc74894b9bf7e4d9b7662bb38476950e5568c8e6b0dbf312",
+      "pixels": [
+        4323,
+        2589
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp02b/exp02b_market_and_scenario_load.tiff",
+      "bytes": 2416294,
+      "sha256": "87ea30d99a90c06cab7383b494b59376cbbb9d6f2d5fd989af7cdc83c73ffc47",
+      "pixels": [
+        7206,
+        4316
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp02b/scenario_summary.csv",
+      "bytes": 442,
+      "sha256": "4c764be69e54c7adbea9f8879565732a71df09ce77933294ac76d3c21c457ebd"
+    },
+    {
+      "path": "exp02b/scenario_timeseries.csv",
+      "bytes": 19417565,
+      "sha256": "2c585e3d3fdeb878df2fee47de27181a2222fcea61a573a55ee89d94fea01b7a"
+    },
+    {
+      "path": "exp02b/session_energy_audit.csv",
+      "bytes": 5629,
+      "sha256": "6c380e32c25f01685791f680039d3725de180578ba99c6f36ba019d69c979e49"
+    },
+    {
+      "path": "exp02b/summary.json",
+      "bytes": 2750,
+      "sha256": "8238dda2b18e645f7fac1a2873c491577923de4205972f9b610c124e1fa3033f"
+    },
+    {
+      "path": "exp02b/methodology.md",
+      "bytes": 1506,
+      "sha256": "9d719aa0a0bb4ae450570efa997911857dcda274d60a17a8aee5f9cb794c6fee"
+    },
+    {
+      "path": "exp02c/exp02c_capacity_stress_window.pdf",
+      "bytes": 20687,
+      "sha256": "bf331007f5e55f7fb683f5decaf75a092bea7b2080e7f9fa492e598b9bdb7242"
+    },
+    {
+      "path": "exp02c/exp02c_capacity_stress_window.png",
+      "bytes": 336514,
+      "sha256": "21e699da9c71815ea3e2c8d43c366aaf61ec486d5e5a7c76e4e179ce1e55f4d9",
+      "pixels": [
+        4323,
+        2709
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp02c/exp02c_capacity_stress_window.tiff",
+      "bytes": 1954576,
+      "sha256": "2a1ecbc0cebe39dcc885b75a5573b0182c2fa44a0f0c36ee9bcbf478287aaeff",
+      "pixels": [
+        7206,
+        4516
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp02c/exp02c_energy_and_temperature.pdf",
+      "bytes": 19160,
+      "sha256": "ffb4fce6553b450094d425973a038cdda084a5c839a6d18b388718487ca35b9d"
+    },
+    {
+      "path": "exp02c/exp02c_energy_and_temperature.png",
+      "bytes": 361863,
+      "sha256": "6c45df2a84150410ce9553601e784c5542ddfbdc673e4e2421b324bcb1270fbe",
+      "pixels": [
+        4323,
+        1989
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp02c/exp02c_energy_and_temperature.tiff",
+      "bytes": 2063158,
+      "sha256": "93090772aee2357b401ff0f2de8b8397003c4d1899d721d232f3a4638d48be8b",
+      "pixels": [
+        7206,
+        3316
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp02c/summary.json",
+      "bytes": 7823,
+      "sha256": "53d01b64b4922d7af507481a1a143f0eeb1c24f3c6f50ec41809a45401d9664b"
+    },
+    {
+      "path": "exp02c/thermal_summary.csv",
+      "bytes": 2391,
+      "sha256": "57427a33f7bb0f6fa00f518d06c3d6ecf3de7dd929b3e860bf9629ac27d7bab6"
+    },
+    {
+      "path": "exp02c/thermal_timeseries.csv.gz",
+      "bytes": 30689204,
+      "sha256": "ca45a657b5b62165d241e53cb1ee96a70e73e00e52246a6442cada272af36d77"
+    },
+    {
+      "path": "exp02c/methodology.md",
+      "bytes": 1174,
+      "sha256": "3f4b73f8828b7ea9a67736fd6a9055a3eafb034478e25484f4aa3bec5dd145c0"
+    },
+    {
+      "path": "exp03/exp03_annual_grid_energy_and_cost.pdf",
+      "bytes": 15853,
+      "sha256": "eace0c39100abafcdd4e16122d6708e747c90c05584d887bc8ce2a1df904c545"
+    },
+    {
+      "path": "exp03/exp03_annual_grid_energy_and_cost.png",
+      "bytes": 229747,
+      "sha256": "5add2dc804198e46dfedc78e8205826129e20aa8054efb95dd4cc3ea5d41900a",
+      "pixels": [
+        4323,
+        2049
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp03/exp03_annual_grid_energy_and_cost.tiff",
+      "bytes": 2200456,
+      "sha256": "028b2c2a91caa871a23e14366cadff82fbe53cfa6665e62c852d4cd7c6d55bab",
+      "pixels": [
+        7206,
+        3416
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp03/exp03_grid_capacity_feasibility.pdf",
+      "bytes": 14751,
+      "sha256": "58c651c2038e946a1e2166b13c041f451c9ec5b0bda77c5269275fe24b741242"
+    },
+    {
+      "path": "exp03/exp03_grid_capacity_feasibility.png",
+      "bytes": 150951,
+      "sha256": "6f7918142005244975617d2f14b4bb47d2af195264a8e70f86c629acd94cdf94",
+      "pixels": [
+        4323,
+        1749
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp03/exp03_grid_capacity_feasibility.tiff",
+      "bytes": 1250086,
+      "sha256": "6cddd85c458384ef8755ca9bb6e190210152bd41299a1a7fef329fa412478c7d",
+      "pixels": [
+        7206,
+        2916
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp03/exp03_vpp_dispatch_and_soc.pdf",
+      "bytes": 22273,
+      "sha256": "6b097b65384961488e0ea9420bda8f95745b6b236788044e0b732401fe50bacf"
+    },
+    {
+      "path": "exp03/exp03_vpp_dispatch_and_soc.png",
+      "bytes": 445616,
+      "sha256": "fc625d7e91e177bbabc152d325a0092de4800e2459a7e329983938d0e89f1a38",
+      "pixels": [
+        4323,
+        3429
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp03/exp03_vpp_dispatch_and_soc.tiff",
+      "bytes": 2522078,
+      "sha256": "399f6e1943e4847a842de925999a6834f7db64acd7a6015a4891d95cec2a5c5d",
+      "pixels": [
+        7206,
+        5716
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp03/summary.json",
+      "bytes": 15930,
+      "sha256": "53c44df65cb69b59751701eb8daea5075cc3905b8ebe46662ff88a72f54d23e7"
+    },
+    {
+      "path": "exp03/vpp_summary.csv",
+      "bytes": 4229,
+      "sha256": "32be716794ee44873e54cce3caa0a3ad4b61a44fed16bb6f5928b99189b421f0"
+    },
+    {
+      "path": "exp03/vpp_timeseries_grid_only.csv.gz",
+      "bytes": 4324817,
+      "sha256": "3a8bd002d8cd7f2952e5dc4bf561183efe7b1bac55cafa730e958232be899cd4"
+    },
+    {
+      "path": "exp03/vpp_timeseries_pv_battery.csv.gz",
+      "bytes": 5748028,
+      "sha256": "b0d842a8721ff102d778a5a25ec3e6ad1049b5435e1e02da1a06f5baffcbe46f"
+    },
+    {
+      "path": "exp03/vpp_timeseries_pv_only.csv.gz",
+      "bytes": 5144420,
+      "sha256": "523b93c68470ffa47c0e8b477cdd3c93e7d2930561240438ffc3870df1e309df"
+    },
+    {
+      "path": "exp03/vpp_timeseries_restricted_grid.csv.gz",
+      "bytes": 5771147,
+      "sha256": "026b7f2cca1872838bd9a4ade076f932f8bb56ae6abb8e1f4379fc3b30c297f4"
+    },
+    {
+      "path": "exp03/methodology.md",
+      "bytes": 2140,
+      "sha256": "8f3e45c5aa950b65de6384920f7e018941ea0229ef6da1de98328f3443b47564"
+    },
+    {
+      "path": "exp04/chronological_splits.csv",
+      "bytes": 228,
+      "sha256": "10b5bdce32cb50e0e98b5da0711bb8423c2bc8d63a9794a332f88e8ed7cefdaa"
+    },
+    {
+      "path": "exp04/exp04_heldout_cost_comparison.pdf",
+      "bytes": 16671,
+      "sha256": "998a12fcc7181413e4f12b8859a6ff7ac940312b3545dcc554a12d5fe9031c04"
+    },
+    {
+      "path": "exp04/exp04_heldout_cost_comparison.png",
+      "bytes": 213020,
+      "sha256": "d9d7ced50486c0c50195d3ac8d1bde2b1036a096a26743365ccc55d2be20a919",
+      "pixels": [
+        4323,
+        2049
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp04/exp04_heldout_cost_comparison.tiff",
+      "bytes": 2268316,
+      "sha256": "1980b6742aa58c1804a84b40d231c0d6b128b885226fa49c9db917ec8511fdd9",
+      "pixels": [
+        7206,
+        3416
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp04/exp04_price_thresholds_and_soc.pdf",
+      "bytes": 18606,
+      "sha256": "1c37774ad74bd00193bdf1c6d6b81dae31cfb717bd36d5314b20b57edd7be9ea"
+    },
+    {
+      "path": "exp04/exp04_price_thresholds_and_soc.png",
+      "bytes": 297256,
+      "sha256": "20c1896151da460c39cc3f028b8dfbe526bb5f4a3df475310c71e785b8c97258",
+      "pixels": [
+        4323,
+        2589
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp04/exp04_price_thresholds_and_soc.tiff",
+      "bytes": 1816234,
+      "sha256": "5508cda7e3f0755edfade2e3279ec490bf1c0efb4fc2c98a48ce6f5161b24853",
+      "pixels": [
+        7206,
+        4316
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp04/exp04_restricted_grid_reliability.pdf",
+      "bytes": 14852,
+      "sha256": "77b3b107bbdf6a98a334a1431f706211f0e86a8cb479bfcaed1843633ba24f3c"
+    },
+    {
+      "path": "exp04/exp04_restricted_grid_reliability.png",
+      "bytes": 134167,
+      "sha256": "f5b30e276c7ee9f3b0f734412020181b9a6bc11defd7c5dfb97f97cdec8d4ae7",
+      "pixels": [
+        4323,
+        1929
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp04/exp04_restricted_grid_reliability.tiff",
+      "bytes": 2014684,
+      "sha256": "4fa106f9271ede5b1329b3fcfbb05a2611831002780888180fa198e323674cff",
+      "pixels": [
+        7206,
+        3216
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp04/exp04_wear_cost_sensitivity.pdf",
+      "bytes": 17648,
+      "sha256": "063c139f394c26cb2de3f96ccaba83fdb09dd917b7d4864e022510ed22dd99fc"
+    },
+    {
+      "path": "exp04/exp04_wear_cost_sensitivity.png",
+      "bytes": 349345,
+      "sha256": "0b899d4993b742b3c712bed57b7f685aa6243ebd2b8f19fb6869ae96d4a960f1",
+      "pixels": [
+        4323,
+        1929
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp04/exp04_wear_cost_sensitivity.tiff",
+      "bytes": 1863582,
+      "sha256": "0ee031aab21a920c6930c45a50692312adf9735048cb839337e9f07cd82c581a",
+      "pixels": [
+        7206,
+        3216
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp04/selected_thresholds.csv",
+      "bytes": 309,
+      "sha256": "6d8719df5dbd0acb7ca9f7aa05258ea1e6923d3f75973b86df74c3357e8312ff"
+    },
+    {
+      "path": "exp04/summary.json",
+      "bytes": 27220,
+      "sha256": "62f661b8c56f4b4484fb60571acff68099e74058f7bd40c0b946259ed2097cc0"
+    },
+    {
+      "path": "exp04/test_summary.csv",
+      "bytes": 7965,
+      "sha256": "d03922a981fe912674e744520c1c1cde479ab8662928c1e6914840e047cfb39f"
+    },
+    {
+      "path": "exp04/test_timeseries_grid350.csv.gz",
+      "bytes": 3595626,
+      "sha256": "9a03021581799893f691145a84b44597035fee540f9d96808b79b02351ff074d"
+    },
+    {
+      "path": "exp04/test_timeseries_grid600.csv.gz",
+      "bytes": 3583829,
+      "sha256": "c7e595d07911e33c41f0c3cccd709ea6a125df450ff626c92e2c42b188a0118b"
+    },
+    {
+      "path": "exp04/validation_candidates.csv",
+      "bytes": 13507,
+      "sha256": "913ab6f3e605b7d7ab8a4cad6e979775b04beaaa258820dfc2d9f9bde4d44bf9"
+    },
+    {
+      "path": "exp04/wear_sensitivity.csv",
+      "bytes": 2825,
+      "sha256": "b078065ff2662a1fc92261d8826bfaf9e94b26523cb35409cbafdd6b42a1f4aa"
+    },
+    {
+      "path": "exp04/methodology.md",
+      "bytes": 1681,
+      "sha256": "d8fe16bf80a980d99bd5f7d9436b5eb45ebc3d0cb409dda3ceee0e524fa6bba8"
+    },
+    {
+      "path": "exp05/exp05_grid_feasibility.pdf",
+      "bytes": 14007,
+      "sha256": "f0f2dbcf0448578ecbaee0f3842cc5875d93efe9a9f53ac53ad555565889cf48"
+    },
+    {
+      "path": "exp05/exp05_grid_feasibility.png",
+      "bytes": 129044,
+      "sha256": "8e1a38374aee15cbd8caa9a8eb975fee4c6e3a43c9d3bc88bd9a24203a2b20a4",
+      "pixels": [
+        4323,
+        1809
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp05/exp05_grid_feasibility.tiff",
+      "bytes": 1323004,
+      "sha256": "8ca1ccf2ebe7c9c1c25dc9d114533753bec47c98c4ea695074772ed89540a934",
+      "pixels": [
+        7206,
+        3016
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp05/exp05_oracle_cost_comparison.pdf",
+      "bytes": 15950,
+      "sha256": "1b797c8d73dbc9cf0c516c60e2155c8d06d55406fad46537f91f6d07309d9a0b"
+    },
+    {
+      "path": "exp05/exp05_oracle_cost_comparison.png",
+      "bytes": 153560,
+      "sha256": "8c82045baf243532b504f06d793468060d2bf2234b27a1725b270b52a4cee2ec",
+      "pixels": [
+        4323,
+        2050
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp05/exp05_oracle_cost_comparison.tiff",
+      "bytes": 2081864,
+      "sha256": "9c7651f7e34ba32d7500cc00489bb3b2080f0d373ba22aa750f5ef8e6a7c71f3",
+      "pixels": [
+        7206,
+        3416
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp05/exp05_oracle_dispatch.pdf",
+      "bytes": 20482,
+      "sha256": "554142fcf33034267f7c3e4f17969e0a0449b7bf604d0cc5f3b6c9699c498929"
+    },
+    {
+      "path": "exp05/exp05_oracle_dispatch.png",
+      "bytes": 366343,
+      "sha256": "cb041f2ecfde52f1f254318d5f3520607bce1055c059f927ea5ba8a7eaef448b",
+      "pixels": [
+        4323,
+        3249
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp05/exp05_oracle_dispatch.tiff",
+      "bytes": 2356716,
+      "sha256": "5e5fa684052c87e3b1408fb82b2530c67400537023cfb9f84bc60221a3bdb1b9",
+      "pixels": [
+        7206,
+        5416
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp05/optimization_summary.csv",
+      "bytes": 3444,
+      "sha256": "524848b04eaaaea28f7c8e5f1c0b4f5a3278549785ecc5199b9270790ecb94bf"
+    },
+    {
+      "path": "exp05/oracle_timeseries_grid350.csv.gz",
+      "bytes": 1376128,
+      "sha256": "2227d85f0fa8889594c945463b6e1f38a0607db8c14a491b175c2ca8fe50b1a5"
+    },
+    {
+      "path": "exp05/oracle_timeseries_grid600.csv.gz",
+      "bytes": 1341798,
+      "sha256": "c1b43c888f810b7d0dc0593e0a8f57df272f0778d8d9b8e1d449e890c09c8e1a"
+    },
+    {
+      "path": "exp05/summary.json",
+      "bytes": 9500,
+      "sha256": "6287d8edab8772c3dfbb5ab68653cce35f08bf432883b676acfc0ce43e7530c8"
+    },
+    {
+      "path": "exp05/methodology.md",
+      "bytes": 1480,
+      "sha256": "4fafb6e5e86995eff9aea00cab0a010a71fc7ce042d90dac5ccf32c770b14b28"
+    },
+    {
+      "path": "exp05b/exp05b_cost_comparison.pdf",
+      "bytes": 15994,
+      "sha256": "6175ca77c9222b0b0f5dc2dcda6a779515b2213911b1b163510321750edac4e0"
+    },
+    {
+      "path": "exp05b/exp05b_cost_comparison.png",
+      "bytes": 146977,
+      "sha256": "468f65ed7df492011e4b291f8bf68e6ef8d4a3436aaabe9cb6e9dd01bd82220b",
+      "pixels": [
+        4323,
+        1990
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp05b/exp05b_cost_comparison.tiff",
+      "bytes": 2041242,
+      "sha256": "c6dcb7953370ea0467f2d5c8a4ea1ea38ed70f97cb3460e3d772f73ef085a09e",
+      "pixels": [
+        7206,
+        3316
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp05b/exp05b_grid_reliability.pdf",
+      "bytes": 13533,
+      "sha256": "a02d1ecdac4f034d9f6ebf34a7fb7a36e642166a733c83255d9d97ec480dafc5"
+    },
+    {
+      "path": "exp05b/exp05b_grid_reliability.png",
+      "bytes": 145635,
+      "sha256": "6b8a6a0a7f9cf1dab88237fd28c2d1ace61da56615119f1e810ee18f04d9a905",
+      "pixels": [
+        4323,
+        1749
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp05b/exp05b_grid_reliability.tiff",
+      "bytes": 1395458,
+      "sha256": "f65cbe6119f5abda17dd560b5055cdd493165ea91bf827b15e5497a13947a0ac",
+      "pixels": [
+        7206,
+        2916
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp05b/exp05b_mpc_dispatch.pdf",
+      "bytes": 19824,
+      "sha256": "d2819654aa5b69cf942a861a77321cade45d0d3454a064514ddeb49250393d40"
+    },
+    {
+      "path": "exp05b/exp05b_mpc_dispatch.png",
+      "bytes": 342190,
+      "sha256": "dc6283c8eb0038fefd0770f141bf1089f82290dd8de1b7aaa11f4a64a7cd88dd",
+      "pixels": [
+        4323,
+        3189
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp05b/exp05b_mpc_dispatch.tiff",
+      "bytes": 2388566,
+      "sha256": "399c99bde3d6f0ad087f21acd0baaf6e23ca31c14cffdbc1222de36be8abb02c",
+      "pixels": [
+        7206,
+        5316
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp05b/forecast_solver_log.csv",
+      "bytes": 279210,
+      "sha256": "66cb1c861b00c0d493341f31f5e9f0aa5a92180510d97950c6880e7e1c2a79d7"
+    },
+    {
+      "path": "exp05b/mpc_summary.csv",
+      "bytes": 3077,
+      "sha256": "9138188ee9dfe542fb2cf3eb81954b51cc6e8ca93b54cb1fe8289783b1ce4f7e"
+    },
+    {
+      "path": "exp05b/mpc_timeseries_grid350.csv.gz",
+      "bytes": 1576294,
+      "sha256": "a5826ac6f0454886767fb6c78376f7af7a4bda66313a1cab3cc92e9073618187"
+    },
+    {
+      "path": "exp05b/mpc_timeseries_grid600.csv.gz",
+      "bytes": 1520199,
+      "sha256": "c234624352d51aef413f7a395afea3807b0f2d5f6f91df200cd66eaedb06b15f"
+    },
+    {
+      "path": "exp05b/summary.json",
+      "bytes": 9670,
+      "sha256": "d2c487d1dc8edeb8b9c176d0463061b04cc8f8b7bdae930ab9350c515e7e8cf8"
+    },
+    {
+      "path": "exp05b/methodology.md",
+      "bytes": 1337,
+      "sha256": "22c43fad76c6a858f474a50c07778e57c0753624a16dc2a19799efcb0299db91"
+    },
+    {
+      "path": "exp06/all_seed_test_summary.csv",
+      "bytes": 9294,
+      "sha256": "9a5a917b13fdc364ce57361e5b0ffa818344a018731d0ec84421411005f0c32b"
+    },
+    {
+      "path": "exp06/exp06_controller_cost_comparison.pdf",
+      "bytes": 15376,
+      "sha256": "12b0dd028330d2aaf1b4ebfd068f30a9a71b4355eea73708c4b0203a76832994"
+    },
+    {
+      "path": "exp06/exp06_controller_cost_comparison.png",
+      "bytes": 144443,
+      "sha256": "aeb741dc93718a458d092288d332fb563848f5774adba4c9c571ae57a0900a76",
+      "pixels": [
+        4323,
+        2050
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp06/exp06_controller_cost_comparison.tiff",
+      "bytes": 2211784,
+      "sha256": "d5f3a6a44e73ddf33c1ef6859295b93720c885aad88668b5a61f8e32d6342030",
+      "pixels": [
+        7206,
+        3416
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp06/exp06_grid_reliability.pdf",
+      "bytes": 14138,
+      "sha256": "638bec9e9341dc43bd5603d9e4386301ea5cb3b1bcf14bfe88cedd49109552ee"
+    },
+    {
+      "path": "exp06/exp06_grid_reliability.png",
+      "bytes": 152565,
+      "sha256": "21908620d86d031bfb27ffb77ba6b47917e1b35d155a55cf0a47265d574ce928",
+      "pixels": [
+        4323,
+        1809
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp06/exp06_grid_reliability.tiff",
+      "bytes": 1482408,
+      "sha256": "71a76aee20878fdceae68fba8549684978b05c9dddbf559f73f072c94e5b87eb",
+      "pixels": [
+        7206,
+        3016
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp06/exp06_learning_curves.pdf",
+      "bytes": 17336,
+      "sha256": "3bdd6de80bce5a3c2736fa94eac74ee34ba82b17bb8c435565e87635e627e25c"
+    },
+    {
+      "path": "exp06/exp06_learning_curves.png",
+      "bytes": 724587,
+      "sha256": "9561ebb9387c89b84268d15c7560980fa3e8dde712e3ed53fd52d032cae79187",
+      "pixels": [
+        4323,
+        2829
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp06/exp06_learning_curves.tiff",
+      "bytes": 2912326,
+      "sha256": "23849b541ed37e88eaa0734ea88e9e3c74a4f352515c57786882f785f6bbcf7a",
+      "pixels": [
+        7206,
+        4716
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp06/exp06_rl_dispatch.pdf",
+      "bytes": 20772,
+      "sha256": "9e0c0d07f5d92f8a9463112ca050271050e40b70749000f105e417819520ae31"
+    },
+    {
+      "path": "exp06/exp06_rl_dispatch.png",
+      "bytes": 362048,
+      "sha256": "95936821abb972167541a5e771107446426278ed3d63a3e491c4b4eac4858a02",
+      "pixels": [
+        4323,
+        3249
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp06/exp06_rl_dispatch.tiff",
+      "bytes": 2757004,
+      "sha256": "24cb05b48f9a7e9edcb6ec839528df149365ca94dccdb8fea947747b46671103",
+      "pixels": [
+        7206,
+        5416
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp06/q_tables_B200_llm25_grid350.npz",
+      "bytes": 235345,
+      "sha256": "361cf0e83322288de13b978c3e46ed3e5a48b4deaf0e932e45e1bfed6c1c8e4c"
+    },
+    {
+      "path": "exp06/q_tables_B200_llm25_grid600.npz",
+      "bytes": 171144,
+      "sha256": "e201d07a026faa00afff2a3a66e457e241bc6ceb9843270eefcd819fe28363a3"
+    },
+    {
+      "path": "exp06/q_tables_B200_llm75_grid350.npz",
+      "bytes": 213922,
+      "sha256": "d1efa515d9d7ee218b7349386807d647c6bcf15739e2b1b21b749f4834f51d8f"
+    },
+    {
+      "path": "exp06/q_tables_B200_llm75_grid600.npz",
+      "bytes": 185288,
+      "sha256": "6dc57050b702d459a26e8bced2b1fd8b5de6d7bc235143aafb0ff487119baa8f"
+    },
+    {
+      "path": "exp06/q_tables_H100_llm25_grid350.npz",
+      "bytes": 196648,
+      "sha256": "518d8a22e17a12832b01ca60f75a448f0f7df111efcaff91851b90f1a9f2827d"
+    },
+    {
+      "path": "exp06/q_tables_H100_llm25_grid600.npz",
+      "bytes": 144774,
+      "sha256": "b719f6d37fc3481ccc0d9be3af59507166d37f6c3e3eba646651d0c3721894f8"
+    },
+    {
+      "path": "exp06/q_tables_H100_llm75_grid350.npz",
+      "bytes": 231020,
+      "sha256": "aac8c96c8d2f54152aea7bf62d887d3ccc595ace71917244918e5a218d70d1fd"
+    },
+    {
+      "path": "exp06/q_tables_H100_llm75_grid600.npz",
+      "bytes": 182736,
+      "sha256": "e0136c4630ef9c1bb8d97891b6a80c01f7d92d0fd58bc4154eb5cb7dfbb695e4"
+    },
+    {
+      "path": "exp06/rl_timeseries_grid350.csv.gz",
+      "bytes": 3901024,
+      "sha256": "4cddf82616e7927d1476891e1d5a9299d42a4f85f428743ced2fb0ae1ab5930a"
+    },
+    {
+      "path": "exp06/rl_timeseries_grid600.csv.gz",
+      "bytes": 3805340,
+      "sha256": "edb7c54d2a2ad04bdd7ef500e15b2c1154d1be314e9f96228b096b1c9ac82d9f"
+    },
+    {
+      "path": "exp06/selected_test_summary.csv",
+      "bytes": 3420,
+      "sha256": "3d4ad64a8136c6cbf9403e12522fdce61d7998062b0c4ffe2f31b3aca9f4ef96"
+    },
+    {
+      "path": "exp06/summary.json",
+      "bytes": 40783,
+      "sha256": "4790a93e953ea450f81553d02391e067c519d063ba3e54a161965f813263011c"
+    },
+    {
+      "path": "exp06/training_log.csv",
+      "bytes": 78920,
+      "sha256": "e2666db653fa1a69192d43ad86c397b4a91002ea04aba13a66bf438c9f0302f4"
+    },
+    {
+      "path": "exp06/validation_seed_summary.csv",
+      "bytes": 6817,
+      "sha256": "d98e32885fd9f2fa75b3d722df8a3c0dd0db55aa4736e4332c6f899dbda424ee"
+    },
+    {
+      "path": "exp06/methodology.md",
+      "bytes": 1758,
+      "sha256": "0d25c395e715f8ae22673c233972102ea0f4b349d8f3f5104c4d309177d19be2"
+    },
+    {
+      "path": "exp06b/all_seed_test_summary.csv",
+      "bytes": 14213,
+      "sha256": "678143f9653a843ddb90c4aae791713607639adc79d4ede26d40b0a2b350968d"
+    },
+    {
+      "path": "exp06b/exp06b_cost_comparison.pdf",
+      "bytes": 15962,
+      "sha256": "d7960f1880993f63d6cd7df57edbd4fab2cab41d496ebcc5925d51b37ee13d87"
+    },
+    {
+      "path": "exp06b/exp06b_cost_comparison.png",
+      "bytes": 148730,
+      "sha256": "d64e3ea3c58579bd368616140178aa4a42fdcc4bf6355072c8d999409a9e8572",
+      "pixels": [
+        4323,
+        2050
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp06b/exp06b_cost_comparison.tiff",
+      "bytes": 2426020,
+      "sha256": "de7828dfe76e9db30a1e18989434da896e58cd04b472cbc2e6b93ac7b46d8f18",
+      "pixels": [
+        7206,
+        3416
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp06b/exp06b_grid_reliability.pdf",
+      "bytes": 14720,
+      "sha256": "470728ab283dddee427f6a61af71fb56ef34234814baa28bf349cbcd98e17998"
+    },
+    {
+      "path": "exp06b/exp06b_grid_reliability.png",
+      "bytes": 159230,
+      "sha256": "d3a1cbb0c7e011922189e75367391de56915adda8403dbd1621161f28a6d73c2",
+      "pixels": [
+        4323,
+        1929
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp06b/exp06b_grid_reliability.tiff",
+      "bytes": 1631202,
+      "sha256": "7218a58482094327b54f35bf5bba8b7cebe7ddddbf4a6518c63c76155cb802b6",
+      "pixels": [
+        7206,
+        3216
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp06b/exp06b_seed_variability.pdf",
+      "bytes": 17774,
+      "sha256": "f63947c891cdf8f263919a3be20e15fa6973b859d8eaa09399782fc43b4a2215"
+    },
+    {
+      "path": "exp06b/exp06b_seed_variability.png",
+      "bytes": 209319,
+      "sha256": "7465a5c256220e9b8135ea0a0ec1155ab4a54c9d2bce9ddbe72dbf5165a5f035",
+      "pixels": [
+        4323,
+        2049
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp06b/exp06b_seed_variability.tiff",
+      "bytes": 1198304,
+      "sha256": "960e4868f920ea8b39c0626fe839777cc75759ea7fca495694bbdab539ce9a4d",
+      "pixels": [
+        7206,
+        3416
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp06b/exp06b_training_history.pdf",
+      "bytes": 19473,
+      "sha256": "60b2e23a6a2a55cd9da38e90e3a3cde9f17dd98478f679adb97d70954227e249"
+    },
+    {
+      "path": "exp06b/exp06b_training_history.png",
+      "bytes": 528845,
+      "sha256": "3a8f8b7cae454b3142ba0ad2a7ac54bd220d0b414af958c93ef36dd772b7cabc",
+      "pixels": [
+        4323,
+        1929
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp06b/exp06b_training_history.tiff",
+      "bytes": 1950948,
+      "sha256": "73bcba992ae22112ab4ea9d12f39085fb5338f5ca501656ef05fce0ee0cbb65c",
+      "pixels": [
+        7206,
+        3216
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp06b/sac_seed109.zip",
+      "bytes": 883088,
+      "sha256": "29a233abdc33e6dd6d1fe62b8a0ab673354ac4cbc9a633d571fe3d29cee94111"
+    },
+    {
+      "path": "exp06b/sac_seed137.zip",
+      "bytes": 883088,
+      "sha256": "92561d7a8bed09b977dc4b3e882bafe597c93e8c68971db9b5023f2b7b6f0e61"
+    },
+    {
+      "path": "exp06b/sac_seed17.zip",
+      "bytes": 883083,
+      "sha256": "32ea793579dc3d8c9aaa572f9b0637b409559804d6abcda4734b80af5a9f7c2d"
+    },
+    {
+      "path": "exp06b/sac_seed41.zip",
+      "bytes": 883083,
+      "sha256": "7c65053d7715a77e922157282d1633c30b4a6d79943e6fb1c53d45fc2590c3af"
+    },
+    {
+      "path": "exp06b/sac_seed83.zip",
+      "bytes": 883087,
+      "sha256": "5c271804d070e912274109d6992920cbcc526d32a6f1b26e3bd257ffa5c85ddd"
+    },
+    {
+      "path": "exp06b/sac_timeseries_grid350_seed109.csv.gz",
+      "bytes": 1820194,
+      "sha256": "2aaebb8a372362579e7ce03842878cb0eea903071faccd3a43ba75987480671b"
+    },
+    {
+      "path": "exp06b/sac_timeseries_grid350_seed137.csv.gz",
+      "bytes": 1686994,
+      "sha256": "d02361301852fe9043bed8dde25f8c091f26196f35ab286d6514190c3279c46b"
+    },
+    {
+      "path": "exp06b/sac_timeseries_grid350_seed17.csv.gz",
+      "bytes": 2034555,
+      "sha256": "6c03321bbff0530c24884a23f99fa56c2778d0d51aa7c0d21b9192286dffe9e9"
+    },
+    {
+      "path": "exp06b/sac_timeseries_grid350_seed41.csv.gz",
+      "bytes": 1605096,
+      "sha256": "d0054426cefd693e87b81da5a292f9ce1a24a77f2906840cc1554dbf1ada84f1"
+    },
+    {
+      "path": "exp06b/sac_timeseries_grid350_seed83.csv.gz",
+      "bytes": 1672107,
+      "sha256": "3b6862c77127b2bffda472964c4ba0b46aee4538a53c14c7ef2fc4f51a2fcdd9"
+    },
+    {
+      "path": "exp06b/sac_timeseries_grid600_seed109.csv.gz",
+      "bytes": 1630593,
+      "sha256": "2ac0b4ecaf0a527790d9e644eb83f7cd9c400fb57f665290f9037efa90a9c80d"
+    },
+    {
+      "path": "exp06b/sac_timeseries_grid600_seed137.csv.gz",
+      "bytes": 1530517,
+      "sha256": "63c4943b79bf45cb3beb85d6dd8f93f8772ab0e62d187a9247dc89e510279b91"
+    },
+    {
+      "path": "exp06b/sac_timeseries_grid600_seed17.csv.gz",
+      "bytes": 1973358,
+      "sha256": "5316ff7624ab35cec2c3fc6d8a2789dedb21dc0fe7f863421676b1bcb5129420"
+    },
+    {
+      "path": "exp06b/sac_timeseries_grid600_seed41.csv.gz",
+      "bytes": 1543264,
+      "sha256": "42c6e91433849d43c2c5584ca0cb427dcb775e8d52f8fdf563145418e5199cd4"
+    },
+    {
+      "path": "exp06b/sac_timeseries_grid600_seed83.csv.gz",
+      "bytes": 1882892,
+      "sha256": "76102c832989fd5327ced5560bcaa7efa8f8f92b43bc1a6af1bae8b405810095"
+    },
+    {
+      "path": "exp06b/selected_test_summary.csv",
+      "bytes": 3214,
+      "sha256": "c8b6f455cab688fd0075798f0b6275cc3c00dc68878e0283ce3602c3bd232ed3"
+    },
+    {
+      "path": "exp06b/summary.json",
+      "bytes": 55788,
+      "sha256": "f20b552dd59850e14cb67d3cda9ac74ed84e6c50b36061188f97450036baa3f8"
+    },
+    {
+      "path": "exp06b/training_log.csv",
+      "bytes": 52716,
+      "sha256": "782b8757f2c8f13aa94a9121b5296bb0bb8e135ad5f403600ed3ea7a2e388afe"
+    },
+    {
+      "path": "exp06b/validation_seed_summary.csv",
+      "bytes": 10630,
+      "sha256": "18b6cad1886c6e22fdb39a39ae5dad8bf047be88f1430f73ad55a72443180bf0"
+    },
+    {
+      "path": "exp06b/methodology.md",
+      "bytes": 2074,
+      "sha256": "1c4aef888a376764619e9165b2700e36f2df52d023804479e82572dd1f0cce54"
+    },
+    {
+      "path": "exp07/exp07_max_overdue_kwh.pdf",
+      "bytes": 21164,
+      "sha256": "8f58d7e9a843f108bb196e00670a07ab7ae88032767dac5e073ced7aa3fda808"
+    },
+    {
+      "path": "exp07/exp07_max_overdue_kwh.png",
+      "bytes": 513039,
+      "sha256": "feed4501ba1ff19daeea134388a7ec25f987bf796ff98f09b28e8c6d3eaec826",
+      "pixels": [
+        4254,
+        3000
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp07/exp07_max_overdue_kwh.tiff",
+      "bytes": 2753862,
+      "sha256": "cba8760a23946b92fc89ac7d6a83b04d30c3ebf1ad59221053480a0586219a51",
+      "pixels": [
+        7090,
+        5000
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp07/exp07_objective_eur.pdf",
+      "bytes": 20473,
+      "sha256": "df180b62613de17fabd57bd3b624cb6a54da181bc85e9c6dfb2b734238924cd5"
+    },
+    {
+      "path": "exp07/exp07_objective_eur.png",
+      "bytes": 531067,
+      "sha256": "642279c06a238ba5cbd3eaed9572f5be761290b5ccc2bd4324e8376357f45e2f",
+      "pixels": [
+        4254,
+        3000
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp07/exp07_objective_eur.tiff",
+      "bytes": 2608606,
+      "sha256": "ce65e93e3819e22d128864e3b70b31fbb07871469db6cb5ab94f517c92079c1e",
+      "pixels": [
+        7090,
+        5000
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp07/exp07_unserved_mwh.pdf",
+      "bytes": 21278,
+      "sha256": "2c8eaa635ab08724dc60f35408438f2a0725197381da9f81a1c138ccbe98167d"
+    },
+    {
+      "path": "exp07/exp07_unserved_mwh.png",
+      "bytes": 552906,
+      "sha256": "a11fe23dfe7bdd96bfdc93e09ea2589dd8de8f197162cf7216927af19c301abd",
+      "pixels": [
+        4254,
+        3000
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp07/exp07_unserved_mwh.tiff",
+      "bytes": 2898318,
+      "sha256": "e22f9686a9aed9f146d3bc69b96fa1eea4779bdce104c23be3e9cf13bfa2fbd2",
+      "pixels": [
+        7090,
+        5000
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp07/flex_summary.csv",
+      "bytes": 14725,
+      "sha256": "029fd4992c15f54e2399a0ac5025631b7161199baaa88e5b7dfb6df32052a4b3"
+    },
+    {
+      "path": "exp07/summary.json",
+      "bytes": 47493,
+      "sha256": "34cda726c1312ba18c9e67c3b2babc2fec242b1f243ecc0471b493221fbc20d4"
+    },
+    {
+      "path": "exp07/timeseries_B200_llm25_350.csv.gz",
+      "bytes": 4626952,
+      "sha256": "41e0a4226783c11a42b51fb27ca132129d671525d96d04eded4a336396872f65"
+    },
+    {
+      "path": "exp07/timeseries_B200_llm25_600.csv.gz",
+      "bytes": 4580852,
+      "sha256": "6249a217b8ffcfc611d78644179fa8e1a63ec1240a4e64dedb4610dcc55c856b"
+    },
+    {
+      "path": "exp07/timeseries_B200_llm75_350.csv.gz",
+      "bytes": 4614516,
+      "sha256": "923090a96a47a65169736dc13a6b52c80f013b25a136042c47cd18b38864f5dd"
+    },
+    {
+      "path": "exp07/timeseries_B200_llm75_600.csv.gz",
+      "bytes": 4519762,
+      "sha256": "3b5c815728ff6a3419c3bc5aa375a0ba7818d300cd6e6d813b9e5f8fbc49bdd5"
+    },
+    {
+      "path": "exp07/timeseries_H100_llm25_350.csv.gz",
+      "bytes": 4742267,
+      "sha256": "9b6adf00317ffacc550e397d94fedcd2b795f9d8f537557fd4c38ee61736b870"
+    },
+    {
+      "path": "exp07/timeseries_H100_llm25_600.csv.gz",
+      "bytes": 4741857,
+      "sha256": "b7387520e8d709a52c4ca6cd3ccfd27d0fcaed92abb5d73b0370a97b9e530b35"
+    },
+    {
+      "path": "exp07/timeseries_H100_llm75_350.csv.gz",
+      "bytes": 4635415,
+      "sha256": "57d24032bd5995748d54d8b59977d883088f8778a5178efe03b06395317c1612"
+    },
+    {
+      "path": "exp07/timeseries_H100_llm75_600.csv.gz",
+      "bytes": 4611217,
+      "sha256": "5750741c2bef6365a333f5117a713c7616b69477066cf22d0c1bdf181f475f10"
+    },
+    {
+      "path": "exp07b/exp07b_max_overdue_kwh.pdf",
+      "bytes": 16186,
+      "sha256": "8fabd83758a7af3785233b21b7f4cce63713de4379ee85d3b7ef6d0656e71b9e"
+    },
+    {
+      "path": "exp07b/exp07b_max_overdue_kwh.png",
+      "bytes": 369107,
+      "sha256": "8eddef18d810c90be47b5a6e72d1f1d24b861bc9be24ec5ad372359cccd3754c",
+      "pixels": [
+        4254,
+        3000
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp07b/exp07b_max_overdue_kwh.tiff",
+      "bytes": 2494504,
+      "sha256": "e93ddbaf90622f623217d385c7b5d30c6cce5a450f46113bb3aef24898e199d9",
+      "pixels": [
+        7090,
+        5000
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp07b/exp07b_objective_eur.pdf",
+      "bytes": 15178,
+      "sha256": "4553869f2b9058499b60236975ab2d258b96b1a66d39b8d44e6136afb6ae4a04"
+    },
+    {
+      "path": "exp07b/exp07b_objective_eur.png",
+      "bytes": 401688,
+      "sha256": "da11005a5d597ea5e69d9884137d0a72a4eada1abcbb36a6428cfa00a58e12e6",
+      "pixels": [
+        4254,
+        3000
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp07b/exp07b_objective_eur.tiff",
+      "bytes": 2976576,
+      "sha256": "b8f7f1ac1ce545e33d91f823b7e605f56cd97986555efb1f5bc7d8da7d095445",
+      "pixels": [
+        7090,
+        5000
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp07b/exp07b_unserved_mwh.pdf",
+      "bytes": 16461,
+      "sha256": "e968312cc6290c69bce313fea3f0a645d8a54baa3e823c41d761b7e19ef18c00"
+    },
+    {
+      "path": "exp07b/exp07b_unserved_mwh.png",
+      "bytes": 396265,
+      "sha256": "df94eab016c83b906893ebe210f49d1306fde72762ceef9160ff1a2a20eeb5c0",
+      "pixels": [
+        4254,
+        3000
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp07b/exp07b_unserved_mwh.tiff",
+      "bytes": 2913852,
+      "sha256": "26bd71053792f71179911b9a36d158dadbf2ec2c9354125b690030a02afa6f40",
+      "pixels": [
+        7090,
+        5000
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp07b/joint_summary.csv",
+      "bytes": 7323,
+      "sha256": "a82eb91653c45bb61442a9ccb561830efa6363a66911efb8c05d48c1dea8f9c9"
+    },
+    {
+      "path": "exp07b/summary.json",
+      "bytes": 31057,
+      "sha256": "6ad021a8e67c14e77fafb30a25805b60fbfc7cc760535dd8207bd8c3e969f16c"
+    },
+    {
+      "path": "exp07b/timeseries_B200_llm25_350.csv.gz",
+      "bytes": 3031432,
+      "sha256": "5f328acfc5c62030c5488de53317d0e6942bb8e48d9086120feae2d3c468bf97"
+    },
+    {
+      "path": "exp07b/timeseries_B200_llm25_600.csv.gz",
+      "bytes": 2915846,
+      "sha256": "2ef8e20d9993ae91e25a7b651bd21604355250da46c4577627488deab4d15dc4"
+    },
+    {
+      "path": "exp07b/timeseries_B200_llm75_350.csv.gz",
+      "bytes": 3055380,
+      "sha256": "d0c014457d7563142fc67c34d2d8afa5bf8b03a1a471024129de40a58d1e8a0f"
+    },
+    {
+      "path": "exp07b/timeseries_B200_llm75_600.csv.gz",
+      "bytes": 2875098,
+      "sha256": "128317e756cff5c17805ac445d7d58be3798aec9084cd6005ca3671aeb166307"
+    },
+    {
+      "path": "exp07b/timeseries_H100_llm25_350.csv.gz",
+      "bytes": 3004141,
+      "sha256": "fc0eeeebc74f79d62336df9425c44da5b6eccb3c3bf01bafd6bbb7ef93e1fbe4"
+    },
+    {
+      "path": "exp07b/timeseries_H100_llm25_600.csv.gz",
+      "bytes": 2947491,
+      "sha256": "d011e4adc6c82fe8a787632b7d8647dee4c0c1f3ff58015fe84d5de95cad8cf8"
+    },
+    {
+      "path": "exp07b/timeseries_H100_llm75_350.csv.gz",
+      "bytes": 2987804,
+      "sha256": "6729b12c93c6b80389053c01a5c2d1bfa851c74db5973e216453466c99738946"
+    },
+    {
+      "path": "exp07b/timeseries_H100_llm75_600.csv.gz",
+      "bytes": 2918987,
+      "sha256": "f529738b8724588f51ae9f01921eaf892f3dfdefbcfba45822865b85971ebbd1"
+    },
+    {
+      "path": "exp08/exp08_max_overdue_kwh.pdf",
+      "bytes": 20934,
+      "sha256": "e122aa12facaa7e3b1ee23c253e99ef5b8e6d405d2a7d4adfe0f63962c83a7db"
+    },
+    {
+      "path": "exp08/exp08_max_overdue_kwh.png",
+      "bytes": 612793,
+      "sha256": "e7d72c9b55702b784ad30e97b0c7bf45bb5a9ce9ea6b864c457b9f105f70612c",
+      "pixels": [
+        4254,
+        4200
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp08/exp08_max_overdue_kwh.tiff",
+      "bytes": 3666152,
+      "sha256": "6e13bac3f038e66ce78ee7fb3b9ebb82b969ac178db2163888f707750c5d4e64",
+      "pixels": [
+        7090,
+        7000
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp08/exp08_max_room_c.pdf",
+      "bytes": 20960,
+      "sha256": "7928e76ce5a2d83a0db706bbb454bff38464e16dab04c2f1eb000a31ceb64ac1"
+    },
+    {
+      "path": "exp08/exp08_max_room_c.png",
+      "bytes": 607702,
+      "sha256": "e12ee7363f7790127d2b5edf7b74c01b4f6cd372ab8605f7c0a32c15feea1470",
+      "pixels": [
+        4254,
+        4200
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp08/exp08_max_room_c.tiff",
+      "bytes": 3644604,
+      "sha256": "3b5eb577abc920e324fc0472bc23153ae647dbf6bbc99f838e0aa8c91e8dc4e1",
+      "pixels": [
+        7090,
+        7000
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp08/exp08_objective_eur.pdf",
+      "bytes": 22392,
+      "sha256": "83d1ff39698f413c5026790922fb54b8fa7aea8b5d7a8390df3d72c97db3412c"
+    },
+    {
+      "path": "exp08/exp08_objective_eur.png",
+      "bytes": 838147,
+      "sha256": "7310036ee0b38378b4295ae5504602ac31ad60cd841dc2e349bf859e91ba3ca1",
+      "pixels": [
+        4254,
+        4200
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp08/exp08_objective_eur.tiff",
+      "bytes": 4260598,
+      "sha256": "11322350f7983edf3e0d28f258b81de3ee5b6e19529a34878b64c64846ae48f7",
+      "pixels": [
+        7090,
+        7000
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp08/exp08_unserved_mwh.pdf",
+      "bytes": 21452,
+      "sha256": "d9da64d1df4f034b343b5754355d67b7d2cca7cf1761c301b7aca8b1b6193e87"
+    },
+    {
+      "path": "exp08/exp08_unserved_mwh.png",
+      "bytes": 743763,
+      "sha256": "dcc26e7de5adcfb3730917edcb17cd275d5821200d968ae31f7e3d3e79938c32",
+      "pixels": [
+        4254,
+        4200
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp08/exp08_unserved_mwh.tiff",
+      "bytes": 4104860,
+      "sha256": "d47d03b9a648bb229e9f8665f37c3b1d5080709014c13d44dd04ba0a04788108",
+      "pixels": [
+        7090,
+        7000
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp08/sensitivity_summary.csv",
+      "bytes": 18317,
+      "sha256": "1168638fb3c930200e05976cef124b4627ea504b5689da7b82c6be84ccef02bf"
+    },
+    {
+      "path": "exp08/summary.json",
+      "bytes": 73680,
+      "sha256": "f4a174d87ca491ff0645548ba294c8fd241ba4fed50a2d5979e92d3aff45a547"
+    },
+    {
+      "path": "exp08/ts_B200_llm25_350_ambient_offset_10.csv.gz",
+      "bytes": 531290,
+      "sha256": "de2879643d299f45b9e16ab91947426cb8e6fd4c40c788de5c189fd6b1108ab7"
+    },
+    {
+      "path": "exp08/ts_B200_llm25_350_ambient_offset_5.csv.gz",
+      "bytes": 530044,
+      "sha256": "b17fbc7e925dd22d921a002b8f941e2f541265b721856677e039ad839ab9d648"
+    },
+    {
+      "path": "exp08/ts_B200_llm25_350_battery_kwh_1500.csv.gz",
+      "bytes": 534410,
+      "sha256": "0547da0489f223e2e3cfb79adee737baac71229f42fb065390b6474a2597a667"
+    },
+    {
+      "path": "exp08/ts_B200_llm25_350_battery_kwh_500.csv.gz",
+      "bytes": 503297,
+      "sha256": "d176ddc5baf84b4748774c302e1507d78afdf8eae26e9bf3fa5e82ae276f8b60"
+    },
+    {
+      "path": "exp08/ts_B200_llm25_350_cop_scale_0.8.csv.gz",
+      "bytes": 527737,
+      "sha256": "09be9d6fdc9257230166c5664a2ec954b061b9bafc4a1bfec97069dac83496e8"
+    },
+    {
+      "path": "exp08/ts_B200_llm25_350_cop_scale_1.2.csv.gz",
+      "bytes": 521882,
+      "sha256": "6468604b1b2288fa569d928fd8f8e41aa31ea6bcf335dd08dce2c30d7b4b2da5"
+    },
+    {
+      "path": "exp08/ts_B200_llm25_350_grid_limit_300.csv.gz",
+      "bytes": 531695,
+      "sha256": "3638841797dfa3f1c5f8b0ac305448dedf7230a9f922015d3b9f91b88bb14513"
+    },
+    {
+      "path": "exp08/ts_B200_llm25_350_grid_limit_450.csv.gz",
+      "bytes": 513098,
+      "sha256": "fc08035bcc080ccaab15adac761b196e7926aa376b4de907f5941f46a9da42d8"
+    },
+    {
+      "path": "exp08/ts_B200_llm25_350_it_bias_-0.2.csv.gz",
+      "bytes": 546474,
+      "sha256": "d28523aa6a1891941e196abe264a128e6cf5b75c2434d64d26a94107c8a830d5"
+    },
+    {
+      "path": "exp08/ts_B200_llm25_350_it_bias_0.2.csv.gz",
+      "bytes": 504668,
+      "sha256": "98aa673d61dd3b61d3c04d7b1394ef4ff7e0a0a2e5f826ea4fc6ba48eaec1c68"
+    },
+    {
+      "path": "exp08/ts_B200_llm25_350_price_bias_-0.2.csv.gz",
+      "bytes": 518495,
+      "sha256": "12961dd67d50e9b95a5d79382b1f184e87cb802742f965f69aa53daacc677a0b"
+    },
+    {
+      "path": "exp08/ts_B200_llm25_350_price_bias_0.2.csv.gz",
+      "bytes": 536621,
+      "sha256": "cbcc6d5b6cda001eaa77749fa6f46b7c9417cfa65bba528882978735570fba11"
+    },
+    {
+      "path": "exp08/ts_B200_llm25_350_pv_kwp_250.csv.gz",
+      "bytes": 529996,
+      "sha256": "6494fa0ed6167d7a5c9e24495a4d514e0321e8f6bcc9ad2b41385b5353f9987c"
+    },
+    {
+      "path": "exp08/ts_B200_llm25_350_pv_kwp_750.csv.gz",
+      "bytes": 509397,
+      "sha256": "477020365b04999eeede370632c6dcdf4d7629f8e9edb22b5e57079dde270768"
+    },
+    {
+      "path": "exp08/ts_B200_llm25_350_reference_0.csv.gz",
+      "bytes": 525459,
+      "sha256": "4f708bfe459ea15d3ffb075749a66061648a166daed05572ad7f42c49ec133ec"
+    },
+    {
+      "path": "exp08/ts_B200_llm25_600_ambient_offset_10.csv.gz",
+      "bytes": 527814,
+      "sha256": "c836199b059924c0fdf90060fbab79ba6284e02828e313c8e683f5499c58981f"
+    },
+    {
+      "path": "exp08/ts_B200_llm25_600_ambient_offset_5.csv.gz",
+      "bytes": 523403,
+      "sha256": "7f85b559533ac328619ceaba7464e4e88dde59b010c706f071ff0b0a237b86ba"
+    },
+    {
+      "path": "exp08/ts_B200_llm25_600_battery_kwh_1500.csv.gz",
+      "bytes": 524210,
+      "sha256": "75925767b21c5d19526965cac2d639463c2331d2c06bc0439409cb31e9e9203f"
+    },
+    {
+      "path": "exp08/ts_B200_llm25_600_battery_kwh_500.csv.gz",
+      "bytes": 495965,
+      "sha256": "798a9e84e2df3082c7b2880195a803506dc61c0abe3f51e369aeab56ff2ce1c2"
+    },
+    {
+      "path": "exp08/ts_B200_llm25_600_cop_scale_0.8.csv.gz",
+      "bytes": 514701,
+      "sha256": "8f11ce41d7957c15ddb6dee4a6fabf4063e721dbfde3fc4146e6a76801f799e3"
+    },
+    {
+      "path": "exp08/ts_B200_llm25_600_cop_scale_1.2.csv.gz",
+      "bytes": 517003,
+      "sha256": "ee3d88960f808e5236c3452f8f28cc75433b97bf6a2c75655eedfb87fb9c1ffd"
+    },
+    {
+      "path": "exp08/ts_B200_llm25_600_grid_limit_300.csv.gz",
+      "bytes": 538320,
+      "sha256": "7b02cb9653db2e7d4662c4638bc50d498706a3b98462a28c72fd720c8953cee5"
+    },
+    {
+      "path": "exp08/ts_B200_llm25_600_grid_limit_450.csv.gz",
+      "bytes": 517630,
+      "sha256": "8b3d22efa81b85a8fe1c42cc860d3fbbc704d2186a2778c931940bbc1477d3b4"
+    },
+    {
+      "path": "exp08/ts_B200_llm25_600_it_bias_-0.2.csv.gz",
+      "bytes": 533487,
+      "sha256": "5142ef786adbb0185848373f62a59c90f2f2646b36cf8a19e67dc01e00d87117"
+    },
+    {
+      "path": "exp08/ts_B200_llm25_600_it_bias_0.2.csv.gz",
+      "bytes": 502741,
+      "sha256": "e3e1ca503bbd192653a2b4c606e1286e447849f0298d4a02126a3535126dd7c1"
+    },
+    {
+      "path": "exp08/ts_B200_llm25_600_price_bias_-0.2.csv.gz",
+      "bytes": 508482,
+      "sha256": "1465839e7bfdd78a8553b8345057f23370247c61fa797b600800b6837bced72f"
+    },
+    {
+      "path": "exp08/ts_B200_llm25_600_price_bias_0.2.csv.gz",
+      "bytes": 526906,
+      "sha256": "34256eaf860c597fd7b616d42376517975e569f1ba6c643c75a50735bcacfcd1"
+    },
+    {
+      "path": "exp08/ts_B200_llm25_600_pv_kwp_250.csv.gz",
+      "bytes": 515605,
+      "sha256": "b4114ab4b4b99104683dbd329da1394c79bac0f0cf5793a2431609ba33dcc4f5"
+    },
+    {
+      "path": "exp08/ts_B200_llm25_600_pv_kwp_750.csv.gz",
+      "bytes": 510424,
+      "sha256": "44c5fd1c7796f9651aa9a090f62faa18130701dbfef48ea3a7f6abb641635ef9"
+    },
+    {
+      "path": "exp08/ts_B200_llm25_600_reference_0.csv.gz",
+      "bytes": 515879,
+      "sha256": "7bd32a5e41a12f1649853470821d042448a73f4592e0c12bdd9760a87065de29"
+    },
+    {
+      "path": "exp08/ts_B200_llm75_350_ambient_offset_10.csv.gz",
+      "bytes": 526306,
+      "sha256": "1b50e5af9fd3a7b3c4eaa7a63ae981682d19f9004c0785a2383e21f5c87d20be"
+    },
+    {
+      "path": "exp08/ts_B200_llm75_350_ambient_offset_5.csv.gz",
+      "bytes": 527937,
+      "sha256": "b37fcbed77f704bb932ec7b35aa41ab0abb31096917c2b77e89cf68c28eb31d9"
+    },
+    {
+      "path": "exp08/ts_B200_llm75_350_battery_kwh_1500.csv.gz",
+      "bytes": 530128,
+      "sha256": "e09a5a7abaf570290d04d3b295b086b158702e7db685b72bfdc8bd80ec7feb58"
+    },
+    {
+      "path": "exp08/ts_B200_llm75_350_battery_kwh_500.csv.gz",
+      "bytes": 505457,
+      "sha256": "88b5c94ed6f9b774b744bf840a3cee4ad2871e7813f17c4d740f06e81cb7f438"
+    },
+    {
+      "path": "exp08/ts_B200_llm75_350_cop_scale_0.8.csv.gz",
+      "bytes": 527698,
+      "sha256": "edd3f60efa27b828461f9c675647d2052a0be80cc1badcbec79f39ec59d2a58a"
+    },
+    {
+      "path": "exp08/ts_B200_llm75_350_cop_scale_1.2.csv.gz",
+      "bytes": 525405,
+      "sha256": "5e44ffd8d51640ea19527228783482365eb283c5689a3d6f7936132dc30f1d08"
+    },
+    {
+      "path": "exp08/ts_B200_llm75_350_grid_limit_300.csv.gz",
+      "bytes": 527752,
+      "sha256": "9810ccc69d11077bdecbfe391ab784ff71803cbc6a986f36ea03a60d1b954304"
+    },
+    {
+      "path": "exp08/ts_B200_llm75_350_grid_limit_450.csv.gz",
+      "bytes": 512289,
+      "sha256": "87ac191da2fb2241295176eba1a76864395b7d14fce81f438a5eb0731595ad6c"
+    },
+    {
+      "path": "exp08/ts_B200_llm75_350_it_bias_-0.2.csv.gz",
+      "bytes": 537795,
+      "sha256": "4dbc2e9515dffbeee02646cb731478e97cee2ef79a964d2351ebd16890d8ef99"
+    },
+    {
+      "path": "exp08/ts_B200_llm75_350_it_bias_0.2.csv.gz",
+      "bytes": 523332,
+      "sha256": "907a1de5613d514d8e036ec30fc0e84ec60019c83af1a04b2d0b7c6be0e85cc7"
+    },
+    {
+      "path": "exp08/ts_B200_llm75_350_price_bias_-0.2.csv.gz",
+      "bytes": 517448,
+      "sha256": "620e2ef88bb0eead5a31aca159eb04398719f1c657ed7a17790dffd030f9eab5"
+    },
+    {
+      "path": "exp08/ts_B200_llm75_350_price_bias_0.2.csv.gz",
+      "bytes": 538591,
+      "sha256": "d92f03d68c627408953d7dda10a676990801e77ef2205392f983d208d00f5ffc"
+    },
+    {
+      "path": "exp08/ts_B200_llm75_350_pv_kwp_250.csv.gz",
+      "bytes": 515820,
+      "sha256": "0fb15536be88106e1f51ea9b49ee130b5f6e6cd133438f9838ecd94276fd8873"
+    },
+    {
+      "path": "exp08/ts_B200_llm75_350_pv_kwp_750.csv.gz",
+      "bytes": 511272,
+      "sha256": "5ccd0062c7bb9a4ffbb6bf7b5708ca03cbf41e2f85d2f57dff1f0e889a77a1d1"
+    },
+    {
+      "path": "exp08/ts_B200_llm75_350_reference_0.csv.gz",
+      "bytes": 526572,
+      "sha256": "e482330937abfb756fcbaded3dc3e6aa1b325938547762fafcdf268ffb46dc04"
+    },
+    {
+      "path": "exp08/ts_B200_llm75_600_ambient_offset_10.csv.gz",
+      "bytes": 520052,
+      "sha256": "516d9668cc5d4c96c32ada451a318cb1340b4fdda21088907180a7149bdfab14"
+    },
+    {
+      "path": "exp08/ts_B200_llm75_600_ambient_offset_5.csv.gz",
+      "bytes": 518143,
+      "sha256": "4fa3a8df39076cbc86ca656193e65d8c58516f18a0fa67ea2f6f3c97bede77c7"
+    },
+    {
+      "path": "exp08/ts_B200_llm75_600_battery_kwh_1500.csv.gz",
+      "bytes": 520879,
+      "sha256": "f4fef828bd7ed397e2c2550fe0fd7fa0f8e4aeefabb685c3ff8a9d2bdf9afbc1"
+    },
+    {
+      "path": "exp08/ts_B200_llm75_600_battery_kwh_500.csv.gz",
+      "bytes": 492611,
+      "sha256": "3bc493bbfacb6772582e8f4e1916176627795049460e1465f417663ffb6e2421"
+    },
+    {
+      "path": "exp08/ts_B200_llm75_600_cop_scale_0.8.csv.gz",
+      "bytes": 511738,
+      "sha256": "cbca72f8d3aabfff0676947494bfe915de481769b1ee788c6dbee9f6be233c85"
+    },
+    {
+      "path": "exp08/ts_B200_llm75_600_cop_scale_1.2.csv.gz",
+      "bytes": 511291,
+      "sha256": "fcba308fa73ea8b1fb71f5fcc6c77d738d9b3d82e18453aa5ca426ee79b7f306"
+    },
+    {
+      "path": "exp08/ts_B200_llm75_600_grid_limit_300.csv.gz",
+      "bytes": 529058,
+      "sha256": "ea963abbdce84f07a3ff29f24c0a35f59b9c4ef7dc797a2e28c1f61c158d6c78"
+    },
+    {
+      "path": "exp08/ts_B200_llm75_600_grid_limit_450.csv.gz",
+      "bytes": 524036,
+      "sha256": "8f71023062ea6a3468a4d19c3b2961be166543a2f3e79e64d2c588339c25d466"
+    },
+    {
+      "path": "exp08/ts_B200_llm75_600_it_bias_-0.2.csv.gz",
+      "bytes": 525699,
+      "sha256": "2c6413b793762d60fa9af12742351981732d819df7ec900d183fdcda41445457"
+    },
+    {
+      "path": "exp08/ts_B200_llm75_600_it_bias_0.2.csv.gz",
+      "bytes": 504296,
+      "sha256": "259b7b15ebc56557f8b40e1d5c2340d5e28046295c72caaaeb895f6c939bc920"
+    },
+    {
+      "path": "exp08/ts_B200_llm75_600_price_bias_-0.2.csv.gz",
+      "bytes": 504905,
+      "sha256": "2a996d38d38666ecfa65b549f7f14f8227e7810c9359c2041b63fa898b0c9525"
+    },
+    {
+      "path": "exp08/ts_B200_llm75_600_price_bias_0.2.csv.gz",
+      "bytes": 522229,
+      "sha256": "d6ce42a554d696f7ee0f9746878a3c0e1934ea2ff6c6ba8c15c999c50f80ceaf"
+    },
+    {
+      "path": "exp08/ts_B200_llm75_600_pv_kwp_250.csv.gz",
+      "bytes": 526125,
+      "sha256": "54bea4432355a489494c9f71344e8ea10861c2ca27208a6fbee549c0317f6f39"
+    },
+    {
+      "path": "exp08/ts_B200_llm75_600_pv_kwp_750.csv.gz",
+      "bytes": 510420,
+      "sha256": "044501805102dc3393725ab7e2077cfff214384220795a90e717b7e7875a9b9f"
+    },
+    {
+      "path": "exp08/ts_B200_llm75_600_reference_0.csv.gz",
+      "bytes": 510676,
+      "sha256": "82a8eb2543b30e1798f9d489fcd5bf49d486ff3b27e29a3b067d741a9db5977c"
+    },
+    {
+      "path": "exp08/ts_H100_llm25_350_ambient_offset_10.csv.gz",
+      "bytes": 538432,
+      "sha256": "993ca23ebd8f730cea5391b1b564fab24a517bb7794a73ad32f4c387de0c78d4"
+    },
+    {
+      "path": "exp08/ts_H100_llm25_350_ambient_offset_5.csv.gz",
+      "bytes": 529326,
+      "sha256": "ef9b17dcc034d1b153a5d0b02e4c8ff1e7190adc5977b32919eea7ac4a0c7695"
+    },
+    {
+      "path": "exp08/ts_H100_llm25_350_battery_kwh_1500.csv.gz",
+      "bytes": 522029,
+      "sha256": "3114ee34be15f718ff2b43008a5d49fd0acd7bdc8f2fb5d9050a81f0c94c5fef"
+    },
+    {
+      "path": "exp08/ts_H100_llm25_350_battery_kwh_500.csv.gz",
+      "bytes": 502292,
+      "sha256": "7221853f4773fb71f4763e875c13f819e385c329b68cd37ab1dab2c1b0c4e9d8"
+    },
+    {
+      "path": "exp08/ts_H100_llm25_350_cop_scale_0.8.csv.gz",
+      "bytes": 521155,
+      "sha256": "e369f918f89a0ff2274f9b28860c0aa2e9e194dd7935e6463ae9eec07cf97165"
+    },
+    {
+      "path": "exp08/ts_H100_llm25_350_cop_scale_1.2.csv.gz",
+      "bytes": 518697,
+      "sha256": "bc7cd7721d4b478f2616d5cf053212969e1081b48e6584fd28c193638998fdbe"
+    },
+    {
+      "path": "exp08/ts_H100_llm25_350_grid_limit_300.csv.gz",
+      "bytes": 518162,
+      "sha256": "3b32efb29d9c0b7649ec507d66fc4602e19cd7a764f6686c24c09a7bb1e88354"
+    },
+    {
+      "path": "exp08/ts_H100_llm25_350_grid_limit_450.csv.gz",
+      "bytes": 515564,
+      "sha256": "33dde382c935addd76e3bf97cc65f648efa571fdd1457403b9d03d908dde7e77"
+    },
+    {
+      "path": "exp08/ts_H100_llm25_350_it_bias_-0.2.csv.gz",
+      "bytes": 537161,
+      "sha256": "399ecc008f8038b211d5313459a4a91eb255bc240735701341bc5afb36e40389"
+    },
+    {
+      "path": "exp08/ts_H100_llm25_350_it_bias_0.2.csv.gz",
+      "bytes": 481720,
+      "sha256": "e5080239de4fb75e278c0e89b62072af796c21e96838701fade7742f4c788886"
+    },
+    {
+      "path": "exp08/ts_H100_llm25_350_price_bias_-0.2.csv.gz",
+      "bytes": 515134,
+      "sha256": "51be92bb4b676dda3cb225f43c37a266c4da528cd1fea9237cb7b0263645277e"
+    },
+    {
+      "path": "exp08/ts_H100_llm25_350_price_bias_0.2.csv.gz",
+      "bytes": 528645,
+      "sha256": "d40cd7c125c1f35b5dde3707afe2663aa0bc2996f8a7dbc0e5844ef0440fd94c"
+    },
+    {
+      "path": "exp08/ts_H100_llm25_350_pv_kwp_250.csv.gz",
+      "bytes": 539890,
+      "sha256": "cca9dcd0242fdbb6c111f4751606fc3ccfadd2c1b311077da44451bb9dd042e9"
+    },
+    {
+      "path": "exp08/ts_H100_llm25_350_pv_kwp_750.csv.gz",
+      "bytes": 496325,
+      "sha256": "7fc5e74e0c674ec2cad3787bdc8d855c2e9c49382d03713cc8c62a25088ce9ec"
+    },
+    {
+      "path": "exp08/ts_H100_llm25_350_reference_0.csv.gz",
+      "bytes": 519211,
+      "sha256": "e1fb74980408055746c22b73cb4fe5192eefaea324c77c216f534d2ec04e890f"
+    },
+    {
+      "path": "exp08/ts_H100_llm25_600_ambient_offset_10.csv.gz",
+      "bytes": 535172,
+      "sha256": "1499933c560fdf894380be00f21f51ca60fb5aa4cb9f2ae5db6959167c00768f"
+    },
+    {
+      "path": "exp08/ts_H100_llm25_600_ambient_offset_5.csv.gz",
+      "bytes": 525331,
+      "sha256": "21ef33a1a2e5335e308cacd731cf966bbfe20fd32a8e9a47b57a0fa4e16d4df0"
+    },
+    {
+      "path": "exp08/ts_H100_llm25_600_battery_kwh_1500.csv.gz",
+      "bytes": 519055,
+      "sha256": "ca4666ef34d4cf5052a2d2ec69ce71b2804f6bbac3ee3d465f3c21383ecf538f"
+    },
+    {
+      "path": "exp08/ts_H100_llm25_600_battery_kwh_500.csv.gz",
+      "bytes": 497290,
+      "sha256": "4eed1baeaa70bcd18f7b77e2bcb0094f2eb05bb2dbab8ef350ceee5e6023c57c"
+    },
+    {
+      "path": "exp08/ts_H100_llm25_600_cop_scale_0.8.csv.gz",
+      "bytes": 516967,
+      "sha256": "20701fa3a43adeda1dcc74f961b6502df085ee01fe7b47eadc65a757d1203ddf"
+    },
+    {
+      "path": "exp08/ts_H100_llm25_600_cop_scale_1.2.csv.gz",
+      "bytes": 514619,
+      "sha256": "b02f7ae26797d2509e885dd1a4e0917af1be3c7e6c46c44446fcdbefcb57862d"
+    },
+    {
+      "path": "exp08/ts_H100_llm25_600_grid_limit_300.csv.gz",
+      "bytes": 523339,
+      "sha256": "3a1568b23e76d74e2c9826297af9a9ae383acae1511ea813cdfcd39a403b2326"
+    },
+    {
+      "path": "exp08/ts_H100_llm25_600_grid_limit_450.csv.gz",
+      "bytes": 524253,
+      "sha256": "548c6bc6359b0bc78f14e86c9f72c63bd8d36bd7e44053e30a895d02147aa9c5"
+    },
+    {
+      "path": "exp08/ts_H100_llm25_600_it_bias_-0.2.csv.gz",
+      "bytes": 525767,
+      "sha256": "188a4a776203c9610daca317eba23a8029e71a1309aec5a45e54076b69873060"
+    },
+    {
+      "path": "exp08/ts_H100_llm25_600_it_bias_0.2.csv.gz",
+      "bytes": 500328,
+      "sha256": "32aa53778b56d81c8fc7df915cad3133843b9031e2399442c8bf7e52253c7a91"
+    },
+    {
+      "path": "exp08/ts_H100_llm25_600_price_bias_-0.2.csv.gz",
+      "bytes": 510320,
+      "sha256": "8d19ddcb3fab3f008ca108a4e2657148bdf2f00b43e74d27852ed9d6e2755808"
+    },
+    {
+      "path": "exp08/ts_H100_llm25_600_price_bias_0.2.csv.gz",
+      "bytes": 525604,
+      "sha256": "ab81d6c2755aa515ce82542742d30b685496b4daa13cdfd4766b2b34083cd0ea"
+    },
+    {
+      "path": "exp08/ts_H100_llm25_600_pv_kwp_250.csv.gz",
+      "bytes": 524934,
+      "sha256": "b27deeee15005b1f4d9d8814f1de01b4b1a5acba811b3c4b05a8cd76b62c2732"
+    },
+    {
+      "path": "exp08/ts_H100_llm25_600_pv_kwp_750.csv.gz",
+      "bytes": 493697,
+      "sha256": "d4afe80485fbfef0741c208151bf7271e605f50e1d7f5b6b59332f7faf4dbc8c"
+    },
+    {
+      "path": "exp08/ts_H100_llm25_600_reference_0.csv.gz",
+      "bytes": 516518,
+      "sha256": "d2afc137cf910aaa6769d5f0b56897fa0c77c133a25e88d7d6d88a520bc609bc"
+    },
+    {
+      "path": "exp08/ts_H100_llm75_350_ambient_offset_10.csv.gz",
+      "bytes": 530170,
+      "sha256": "3a05acdefe7166e9a377993a39e1bdcc93889abbe2396f4b41b860cc5fae8ad1"
+    },
+    {
+      "path": "exp08/ts_H100_llm75_350_ambient_offset_5.csv.gz",
+      "bytes": 526847,
+      "sha256": "f2dfb6b10c9381a3e7d8af762530e3cd47a9bb22618280b24fa7b3daa9059d47"
+    },
+    {
+      "path": "exp08/ts_H100_llm75_350_battery_kwh_1500.csv.gz",
+      "bytes": 526593,
+      "sha256": "6f10a87798e27380a1a54703794fe154479f8746e6a16ca326a75ece3e7075c5"
+    },
+    {
+      "path": "exp08/ts_H100_llm75_350_battery_kwh_500.csv.gz",
+      "bytes": 497591,
+      "sha256": "8c0b52229b49b9fd20b202fd238cf9581452e57bc03603261369b57f77eb653a"
+    },
+    {
+      "path": "exp08/ts_H100_llm75_350_cop_scale_0.8.csv.gz",
+      "bytes": 521674,
+      "sha256": "860fd7a0bc4b7faea786f5e569ec6d4f5ec1fa9c62a040c3ff35946622e5c933"
+    },
+    {
+      "path": "exp08/ts_H100_llm75_350_cop_scale_1.2.csv.gz",
+      "bytes": 517905,
+      "sha256": "8e9a9cb6f3e01fba682248eb69a83433449d48d0e4ec85303a480e6a8b69ac7e"
+    },
+    {
+      "path": "exp08/ts_H100_llm75_350_grid_limit_300.csv.gz",
+      "bytes": 529030,
+      "sha256": "b4892ef764ed63f70048b36b903f3ee4d4b982a299207f29e2b6e6720396a5ca"
+    },
+    {
+      "path": "exp08/ts_H100_llm75_350_grid_limit_450.csv.gz",
+      "bytes": 513062,
+      "sha256": "245a1a0b83d58935301421068a8a699aeb6a03e854b0f7ed51606cbe73aaadff"
+    },
+    {
+      "path": "exp08/ts_H100_llm75_350_it_bias_-0.2.csv.gz",
+      "bytes": 545515,
+      "sha256": "b8d61792614e443358889e35e38ff4e0e7ea6bc1b9c3962c242b05d8aa5e82a6"
+    },
+    {
+      "path": "exp08/ts_H100_llm75_350_it_bias_0.2.csv.gz",
+      "bytes": 498678,
+      "sha256": "deb0d0faa4f8e429693e84bb91bbb1abf617697a1d0db05723cf3de5b2b7eb46"
+    },
+    {
+      "path": "exp08/ts_H100_llm75_350_price_bias_-0.2.csv.gz",
+      "bytes": 513108,
+      "sha256": "8e3002959b690c1dfc9ace7dc92d8a18583766c79ed900f97efc7f6693f93014"
+    },
+    {
+      "path": "exp08/ts_H100_llm75_350_price_bias_0.2.csv.gz",
+      "bytes": 530707,
+      "sha256": "7a87dfd078db502b220aa0d6178bcd1e0ad1ddc4ab3accf1dfc8c8bc119c4ba5"
+    },
+    {
+      "path": "exp08/ts_H100_llm75_350_pv_kwp_250.csv.gz",
+      "bytes": 531623,
+      "sha256": "743efc4284960d5221a126cf3ac20b33cba2a1389b546a6e6dcc64892ba46e12"
+    },
+    {
+      "path": "exp08/ts_H100_llm75_350_pv_kwp_750.csv.gz",
+      "bytes": 503829,
+      "sha256": "be4195361255240e53a73c363d94496680eb0ccccdf7b3b42a66fd23e29f4488"
+    },
+    {
+      "path": "exp08/ts_H100_llm75_350_reference_0.csv.gz",
+      "bytes": 518833,
+      "sha256": "87bf9b962ad81c07601f372d2d3077597289a176e92ea4004efeb6c0cf5426af"
+    },
+    {
+      "path": "exp08/ts_H100_llm75_600_ambient_offset_10.csv.gz",
+      "bytes": 530190,
+      "sha256": "df34e6959fdc07b7846ec15f676a87d6522bf0fa4d165b0f8e808fa5dad9a116"
+    },
+    {
+      "path": "exp08/ts_H100_llm75_600_ambient_offset_5.csv.gz",
+      "bytes": 523370,
+      "sha256": "74b6e457018a1eb6ad83429ee52e1d9fda2ad6c550920928f6de46d3ded44353"
+    },
+    {
+      "path": "exp08/ts_H100_llm75_600_battery_kwh_1500.csv.gz",
+      "bytes": 522708,
+      "sha256": "a3690911eea987f97553b2df959e432a95da55e26ed9514a61801c0217c8170e"
+    },
+    {
+      "path": "exp08/ts_H100_llm75_600_battery_kwh_500.csv.gz",
+      "bytes": 496117,
+      "sha256": "bc7163d7642f7d49ffdec2b2cea66c291b9c5b6d0c490daba43c82ad5fc23ecf"
+    },
+    {
+      "path": "exp08/ts_H100_llm75_600_cop_scale_0.8.csv.gz",
+      "bytes": 513350,
+      "sha256": "82134bfde41308f4711db56171ac6f3acdecb8d7bbac56ffd5f940f4938392d0"
+    },
+    {
+      "path": "exp08/ts_H100_llm75_600_cop_scale_1.2.csv.gz",
+      "bytes": 516523,
+      "sha256": "9812ea8af180cb3020c85000abc44c87893fc37e7b96d4efa7e34ef6b0b61081"
+    },
+    {
+      "path": "exp08/ts_H100_llm75_600_grid_limit_300.csv.gz",
+      "bytes": 533238,
+      "sha256": "68bd0dc9e3f4a6b74d820e88d47100c0a6f863061f1efe1aaf6419eb6ef2bda3"
+    },
+    {
+      "path": "exp08/ts_H100_llm75_600_grid_limit_450.csv.gz",
+      "bytes": 519808,
+      "sha256": "b08150530861a686af42c152e04aca2a36175ee01cc9c8a64d90f1e32b4bd067"
+    },
+    {
+      "path": "exp08/ts_H100_llm75_600_it_bias_-0.2.csv.gz",
+      "bytes": 532643,
+      "sha256": "3dc3ff357a7b00138098ce6605e1c348c685012bfd5e17c644c852182c301307"
+    },
+    {
+      "path": "exp08/ts_H100_llm75_600_it_bias_0.2.csv.gz",
+      "bytes": 502601,
+      "sha256": "b922e39a24fb3b07aae8a80d1a371831f520c5658a6ea1377fc6c674cd8f67f6"
+    },
+    {
+      "path": "exp08/ts_H100_llm75_600_price_bias_-0.2.csv.gz",
+      "bytes": 507457,
+      "sha256": "1b8547c5b8b4c3c47b322e98cc1aef9f58b81b15f70d283cc881942e5039a7a5"
+    },
+    {
+      "path": "exp08/ts_H100_llm75_600_price_bias_0.2.csv.gz",
+      "bytes": 526435,
+      "sha256": "0a6dd5bb1671eb858c89f580dc9f5ce221b4d635ff301828c124c55fffc40913"
+    },
+    {
+      "path": "exp08/ts_H100_llm75_600_pv_kwp_250.csv.gz",
+      "bytes": 514293,
+      "sha256": "86e1d14f154dde0ec7d6f366ab52890d26e0fc35645a338f2eaf628a4c023d58"
+    },
+    {
+      "path": "exp08/ts_H100_llm75_600_pv_kwp_750.csv.gz",
+      "bytes": 505206,
+      "sha256": "fccdc4263b3c1e522839a45021592e78d5213cdf744b2516e9857484ed5e3454"
+    },
+    {
+      "path": "exp08/ts_H100_llm75_600_reference_0.csv.gz",
+      "bytes": 515108,
+      "sha256": "35e454705c09d70ee8a9f315a634b03f9f8935c3077a02fdffbbadb5523f69b0"
+    },
+    {
+      "path": "exp09/aggregate_comparison.csv",
+      "bytes": 931,
+      "sha256": "212669d3b44cc87fcf6cdd7143f124f0d2af60e0a22fc408710c944f2df390f5"
+    },
+    {
+      "path": "exp09/aggregate_comparison.tex",
+      "bytes": 1162,
+      "sha256": "0b786a4a1e3221b1a5d2a19d823019f5cd8e820c243bb8868fe9a3500f1cf4f2"
+    },
+    {
+      "path": "exp09/controller_comparison.csv",
+      "bytes": 8855,
+      "sha256": "ad0c787a300e98b861dd07d666efe981f8a2b79b82c827425a51ca8fde41d5ab"
+    },
+    {
+      "path": "exp09/controller_comparison.tex",
+      "bytes": 11133,
+      "sha256": "a616ec3dac4aa3500305d515b2c7e2344e8c42ebd74480ef6f424bef9ed9b806"
+    },
+    {
+      "path": "exp09/exp06_all_seeds.csv",
+      "bytes": 9294,
+      "sha256": "9a5a917b13fdc364ce57361e5b0ffa818344a018731d0ec84421411005f0c32b"
+    },
+    {
+      "path": "exp09/exp06b_all_seeds.csv",
+      "bytes": 14213,
+      "sha256": "678143f9653a843ddb90c4aae791713607639adc79d4ede26d40b0a2b350968d"
+    },
+    {
+      "path": "exp09/exp09_objective_eur.pdf",
+      "bytes": 20383,
+      "sha256": "831c8306fc54c7f6cf6e8895d81ad44ee51da3afbd69c39c5c320c2930797b73"
+    },
+    {
+      "path": "exp09/exp09_objective_eur.png",
+      "bytes": 382433,
+      "sha256": "58be2de2738d457d0e8bcb9c56288379dbdfd45ce102d0e1e332c90c3714b718",
+      "pixels": [
+        4254,
+        3600
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp09/exp09_objective_eur.tiff",
+      "bytes": 3069720,
+      "sha256": "2f4c4b83fd632ab3cb9afb9fd8f750ac4b506a40fcc7f029c5869529937ad396",
+      "pixels": [
+        7090,
+        6000
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp09/exp09_sac_seeds.pdf",
+      "bytes": 18279,
+      "sha256": "70796074ecc0a057312a57cf676998dfb2efeca498ec53f5c16e18a66b318dd1"
+    },
+    {
+      "path": "exp09/exp09_sac_seeds.png",
+      "bytes": 365742,
+      "sha256": "a7e3325825e588ff1fabfc6329a524909f6b012e39dbf12d7e041c0da37b5ef9",
+      "pixels": [
+        4254,
+        3000
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp09/exp09_sac_seeds.tiff",
+      "bytes": 1911846,
+      "sha256": "c2aa32087fcb9e4264ae1c5e70794cd7378e1e6bdc7d24d4217c881dbe73f96f",
+      "pixels": [
+        7090,
+        5000
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp09/exp09_unserved_mwh.pdf",
+      "bytes": 19544,
+      "sha256": "b611b76b256f391db21c33114390b965c381f74d30e0a442f36bce51f9589c4b"
+    },
+    {
+      "path": "exp09/exp09_unserved_mwh.png",
+      "bytes": 353269,
+      "sha256": "cc313f2057824059fba9105a988b5662da62870bb3888955ff10229bec1637b5",
+      "pixels": [
+        4254,
+        3600
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "exp09/exp09_unserved_mwh.tiff",
+      "bytes": 2654902,
+      "sha256": "6ced05a60c90c190928486b7b2ff520b9e32b8445e65a45bae992e6290d3ed46",
+      "pixels": [
+        7090,
+        6000
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "exp09/figure_captions.md",
+      "bytes": 417,
+      "sha256": "81ac6afbfdc0c948b89b971f156f613246f6d1d11a5b2621ae18060406a1dc3a"
+    },
+    {
+      "path": "exp09/joint_ablation.csv",
+      "bytes": 7323,
+      "sha256": "a82eb91653c45bb61442a9ccb561830efa6363a66911efb8c05d48c1dea8f9c9"
+    },
+    {
+      "path": "exp09/rl_seed_statistics.csv",
+      "bytes": 1707,
+      "sha256": "a66aaebfabe8fb95eb347e15248a292d57b18fc6453b071a82a9f8b5aaf4c775"
+    },
+    {
+      "path": "exp09/rl_seed_statistics.tex",
+      "bytes": 1723,
+      "sha256": "c38bc92ad405c8988bc38c9c411655e1e6a2f3b948838498e53f676c45693621"
+    },
+    {
+      "path": "exp09/sensitivity_full.csv",
+      "bytes": 18317,
+      "sha256": "1168638fb3c930200e05976cef124b4627ea504b5689da7b82c6be84ccef02bf"
+    },
+    {
+      "path": "exp09/summary.json",
+      "bytes": 52655,
+      "sha256": "ef717b98b3b8106ac7cf8a39a7a95d46cbd3bd7446b6fb9e03e141ff084ce371"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1613,
+      "sha256": "3afc9de3528c426225d31f9fb2e9897e676cf0c5ea287f5565819f8a94f5dfdf"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 129,
+      "sha256": "5669ea6e4b89d91be95367a3ffe0b834107c97bacd10a4385ec6feae9ea25cfc"
+    }
+  ]
+}
