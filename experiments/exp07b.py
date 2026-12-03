@@ -32,12 +32,12 @@ def plan(arr,mandatory,pv,price,factor,cap,soc,cfg,queue,deadline,terminal):
     ans=linprog(obj,A_ub=a,b_ub=b,A_eq=eq,b_eq=rhs,bounds=bounds,method="highs")
     return None if not ans.success else np.column_stack([ans.x[X],ans.x[C],ans.x[D]])
 
-def run(d,cfg,frac,deadline,forecast_price_bias=0.,forecast_it_bias=0.):
+def run(d,cfg,frac,deadline,forecast_price_bias=0.,forecast_it_bias=0.,start_index=VAL,capacity_ceiling=None):
     it=d.it_kw_assumed.to_numpy();price=d.price_eur_mwh.to_numpy();ambient=d.ambient_synthetic_c.to_numpy();cop=d.cop_assumed.to_numpy()
-    ix=pd.DatetimeIndex(pd.to_datetime(d.utc_start,utc=True));pv=pv_profile(ix,cfg["pv_kwp"]);n=len(it)-VAL
-    cap=float(it[:VAL].max());soc=cfg["min_soc"]*cfg["battery_kwh"];initial=soc;temp=float(d.room_start_c.iloc[VAL]);q=deque();rows=[];fallback=0
+    ix=pd.DatetimeIndex(pd.to_datetime(d.utc_start,utc=True));pv=pv_profile(ix,cfg["pv_kwp"]);n=len(it)-start_index
+    cap=float(it[:start_index].max()) if capacity_ceiling is None else float(capacity_ceiling);soc=cfg["min_soc"]*cfg["battery_kwh"];initial=soc;temp=float(d.room_start_c.iloc[start_index]);q=deque();rows=[];fallback=0
     for k in range(n):
-        i=VAL+k
+        i=start_index+k
         if k%4==0:
             h=min(32,n-k); a=it[i-672:i-672+h].copy();a*=1+forecast_it_bias;a[0]=it[i]
             b=price[i-96:i-96+h].copy();b*=1+forecast_price_bias;b[0]=price[i]
@@ -75,7 +75,7 @@ def run(d,cfg,frac,deadline,forecast_price_bias=0.,forecast_it_bias=0.):
     if f.grid_import_kw.max()>cfg["grid_import_kw"]+1e-6 or f.soc_end_kwh.min()<initial-1e-6 or f.soc_end_kwh.max()>cfg["max_soc"]*cfg["battery_kwh"]+1e-6:raise AssertionError("Bounds")
     feasible=bool(f.unserved_kw.max()<1e-6 and f.overdue_kwh.max()<1e-6 and f.backlog_kwh.iloc[-1]<1e-6 and abs(soc-initial)<1e-6 and f[["room_start_c","room_end_c"]].max().max()<=27+1e-6)
     s=dict(feasible=feasible,objective_eur=float(f.import_cost_eur.sum()+f.wear_cost_eur.sum()) if feasible else None,unserved_mwh=float(f.unserved_kw.sum()*DT/1000),max_overdue_kwh=float(f.overdue_kwh.max()),terminal_backlog_kwh=float(f.backlog_kwh.iloc[-1]),terminal_soc_kwh=float(soc),workload_residual_kwh=residual,peak_grid_kw=float(f.grid_import_kw.max()),max_room_c=float(f[["room_start_c","room_end_c"]].max().max()),fallback_intervals=fallback)
-    f.insert(0,"utc_start",ix[VAL:]);return s,f
+    f.insert(0,"utc_start",ix[start_index:]);return s,f
 
 def main():
     OUT.mkdir(parents=True,exist_ok=True)
