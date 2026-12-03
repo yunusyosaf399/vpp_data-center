@@ -66,6 +66,8 @@ jobs:
         run: python -m experiments.exp10a
       - name: Run EXP10b
         run: python -m experiments.exp10b
+      - name: Run EXP10c
+        run: python -m experiments.exp10c
       - name: Publish EXP06b summary
         if: always()
         run: |
@@ -245,6 +247,11 @@ jobs:
         with:
           name: exp10b-results
           path: results/exp10b/
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: exp10c-results
+          path: results/exp10c/
           if-no-files-found: error
   archive:
     name: Permanent manuscript results archive
