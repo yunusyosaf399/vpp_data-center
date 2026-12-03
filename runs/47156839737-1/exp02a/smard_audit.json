@@ -1,0 +1,660 @@
+[
+  {
+    "file": "Actual_consumption_202509302300_202609302300_Quarterhour.csv",
+    "sha256": "01616e36dc90520158785f11dfe85c2de71ebf9ac1b3668464242795dbe3a358",
+    "rows": 35040,
+    "first_label": "2025-09-30 23:00:00",
+    "last_label": "2026-09-30 22:45:00",
+    "invalid_timestamps": 0,
+    "duplicate_start_labels": 4,
+    "non_900s_start_steps": 2,
+    "non_900s_interval_labels": 0,
+    "timezone": "unverified; labels only, no UTC conversion or joining performed",
+    "numeric_summary": {
+      "grid load [MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": 8399.27,
+        "median": 13380.970000000001,
+        "max": 19593.14
+      },
+      "Grid load incl. hydro pumped storage [MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": 8415.36,
+        "median": 13805.81,
+        "max": 19596.56
+      },
+      "Hydro pumped storage [MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": 0.0,
+        "median": 73.935,
+        "max": 1599.27
+      },
+      "Residual load [MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": -4042.89,
+        "median": 7478.0599999999995,
+        "max": 17127.23
+      }
+    }
+  },
+  {
+    "file": "Actual_consumption_202611172200_202611282200_Quarterhour.csv",
+    "sha256": "0808d9f561adb3086133e5dd888d3f1d5906e111fdcefc2949e13a6ed0302636",
+    "rows": 1056,
+    "first_label": "2026-11-17 22:00:00",
+    "last_label": "2026-11-28 21:45:00",
+    "invalid_timestamps": 0,
+    "duplicate_start_labels": 0,
+    "non_900s_start_steps": 0,
+    "non_900s_interval_labels": 0,
+    "timezone": "unverified; labels only, no UTC conversion or joining performed",
+    "numeric_summary": {
+      "grid load [MWh] Original resolutions": {
+        "valid": 1037,
+        "missing": 19,
+        "min": 10312.15,
+        "median": 15059.4,
+        "max": 19098.72
+      },
+      "Grid load incl. hydro pumped storage [MWh] Original resolutions": {
+        "valid": 1037,
+        "missing": 19,
+        "min": 10329.76,
+        "median": 15352.05,
+        "max": 19217.21
+      },
+      "Hydro pumped storage [MWh] Original resolutions": {
+        "valid": 1038,
+        "missing": 18,
+        "min": 0.75,
+        "median": 120.21000000000001,
+        "max": 1240.5
+      },
+      "Residual load [MWh] Original resolutions": {
+        "valid": 1037,
+        "missing": 19,
+        "min": 1116.27,
+        "median": 9280.75,
+        "max": 15885.81
+      }
+    }
+  },
+  {
+    "file": "Actual_generation_202509302300_202609302300_Quarterhour (5).csv",
+    "sha256": "67a4b99dc1df18981ccd8a3616c927593d41c657e3ab5451f98b819b85738583",
+    "rows": 35040,
+    "first_label": "2025-09-30 23:00:00",
+    "last_label": "2026-09-30 22:45:00",
+    "invalid_timestamps": 0,
+    "duplicate_start_labels": 4,
+    "non_900s_start_steps": 2,
+    "non_900s_interval_labels": 0,
+    "timezone": "unverified; labels only, no UTC conversion or joining performed",
+    "numeric_summary": {
+      "Biomass [MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": 635.82,
+        "median": 1001.695,
+        "max": 1272.41
+      },
+      "Hydropower [MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": 198.39,
+        "median": 349.82,
+        "max": 663.71
+      },
+      "Wind offshore [MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": 0.01,
+        "median": 780.625,
+        "max": 2121.6
+      },
+      "Wind onshore [MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": 15.99,
+        "median": 2779.935,
+        "max": 11602.86
+      },
+      "Photovoltaics [MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": 0.0,
+        "median": 54.64,
+        "max": 14461.48
+      },
+      "Other renewable [MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": 12.49,
+        "median": 26.27,
+        "max": 31.93
+      },
+      "Nuclear [MWh] Original resolutions": {
+        "valid": 0,
+        "missing": 35040,
+        "min": null,
+        "median": null,
+        "max": null
+      },
+      "Lignite [MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": 338.11,
+        "median": 1925.71,
+        "max": 3418.56
+      },
+      "Hard coal [MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": 32.83,
+        "median": 871.6800000000001,
+        "max": 2202.31
+      },
+      "Fossil gas [MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": 247.75,
+        "median": 1479.37,
+        "max": 4850.34
+      },
+      "Hydro pumped storage [MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": 0.0,
+        "median": 59.065,
+        "max": 1721.36
+      },
+      "Other conventional [MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": 293.87,
+        "median": 444.235,
+        "max": 682.59
+      }
+    }
+  },
+  {
+    "file": "Actual_generation_202611172200_202611282200_Quarterhour.csv",
+    "sha256": "a1157095b4045ed792ef819f1f6afb4b3b38b06f9ee0d4cc5975581124efe7e6",
+    "rows": 1056,
+    "first_label": "2026-11-17 22:00:00",
+    "last_label": "2026-11-28 21:45:00",
+    "invalid_timestamps": 0,
+    "duplicate_start_labels": 0,
+    "non_900s_start_steps": 0,
+    "non_900s_interval_labels": 0,
+    "timezone": "unverified; labels only, no UTC conversion or joining performed",
+    "numeric_summary": {
+      "Biomass [MWh] Original resolutions": {
+        "valid": 1038,
+        "missing": 18,
+        "min": 996.96,
+        "median": 1077.95,
+        "max": 1209.47
+      },
+      "Hydropower [MWh] Original resolutions": {
+        "valid": 1038,
+        "missing": 18,
+        "min": 231.88,
+        "median": 300.585,
+        "max": 529.89
+      },
+      "Wind offshore [MWh] Original resolutions": {
+        "valid": 1038,
+        "missing": 18,
+        "min": 40.17,
+        "median": 1231.57,
+        "max": 2225.2
+      },
+      "Wind onshore [MWh] Original resolutions": {
+        "valid": 1038,
+        "missing": 18,
+        "min": 535.55,
+        "median": 3479.825,
+        "max": 11954.18
+      },
+      "Photovoltaics [MWh] Original resolutions": {
+        "valid": 1038,
+        "missing": 18,
+        "min": 0.0,
+        "median": 0.0,
+        "max": 6552.31
+      },
+      "Other renewable [MWh] Original resolutions": {
+        "valid": 1038,
+        "missing": 18,
+        "min": 19.05,
+        "median": 24.07,
+        "max": 26.16
+      },
+      "Nuclear [MWh] Original resolutions": {
+        "valid": 0,
+        "missing": 1056,
+        "min": null,
+        "median": null,
+        "max": null
+      },
+      "Lignite [MWh] Original resolutions": {
+        "valid": 1038,
+        "missing": 18,
+        "min": 1042.99,
+        "median": 2352.1949999999997,
+        "max": 3257.29
+      },
+      "Hard coal [MWh] Original resolutions": {
+        "valid": 1038,
+        "missing": 18,
+        "min": 406.14,
+        "median": 1342.675,
+        "max": 1797.4
+      },
+      "Fossil gas [MWh] Original resolutions": {
+        "valid": 1038,
+        "missing": 18,
+        "min": 950.22,
+        "median": 3390.245,
+        "max": 4660.63
+      },
+      "Hydro pumped storage [MWh] Original resolutions": {
+        "valid": 1038,
+        "missing": 18,
+        "min": 2.18,
+        "median": 134.95499999999998,
+        "max": 1225.29
+      },
+      "Other conventional [MWh] Original resolutions": {
+        "valid": 1038,
+        "missing": 18,
+        "min": 313.42,
+        "median": 417.54499999999996,
+        "max": 658.69
+      }
+    }
+  },
+  {
+    "file": "Day-ahead_prices_202509302300_202609302300_Quarterhour.csv",
+    "sha256": "7b68192894f6cd571569ee92553a898ed10a80d24a1a2fa8aeb6a4d64e8424b5",
+    "rows": 35040,
+    "first_label": "2025-09-30 23:00:00",
+    "last_label": "2026-09-30 22:45:00",
+    "invalid_timestamps": 0,
+    "duplicate_start_labels": 4,
+    "non_900s_start_steps": 2,
+    "non_900s_interval_labels": 0,
+    "timezone": "unverified; labels only, no UTC conversion or joining performed",
+    "numeric_summary": {
+      "Germany/Luxembourg [€/MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": -499.99,
+        "median": 103.96,
+        "max": 747.1
+      },
+      "∅ DE/LU neighbours [€/MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": -305.34,
+        "median": 101.455,
+        "max": 606.69
+      },
+      "Belgium [€/MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": -499.29,
+        "median": 100.0,
+        "max": 1038.25
+      },
+      "Denmark 1 [€/MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": -42.09,
+        "median": 99.89500000000001,
+        "max": 786.83
+      },
+      "Denmark 2 [€/MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": -15.81,
+        "median": 101.71,
+        "max": 911.14
+      },
+      "France [€/MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": -498.65,
+        "median": 77.705,
+        "max": 487.38
+      },
+      "Netherlands [€/MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": -499.62,
+        "median": 101.7,
+        "max": 902.47
+      },
+      "Norway 2 [€/MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": -34.94,
+        "median": 98.65,
+        "max": 398.07
+      },
+      "Austria [€/MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": -498.65,
+        "median": 120.095,
+        "max": 645.2
+      },
+      "Poland [€/MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": -490.0,
+        "median": 112.93,
+        "max": 705.18
+      },
+      "Sweden 4 [€/MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": -15.59,
+        "median": 81.33,
+        "max": 797.48
+      },
+      "Switzerland [€/MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": -463.68,
+        "median": 121.74,
+        "max": 318.91
+      },
+      "Czech Republic [€/MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": -500.0,
+        "median": 112.255,
+        "max": 692.19
+      },
+      "DE/AT/LU [€/MWh] Original resolutions": {
+        "valid": 0,
+        "missing": 35040,
+        "min": null,
+        "median": null,
+        "max": null
+      },
+      "Northern Italy [€/MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": 0.0,
+        "median": 134.4,
+        "max": 349.99
+      },
+      "Slovenia [€/MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": -485.77,
+        "median": 120.05,
+        "max": 1096.86
+      },
+      "Hungary [€/MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": -500.0,
+        "median": 122.005,
+        "max": 999.0
+      }
+    }
+  },
+  {
+    "file": "Day-ahead_prices_202611172200_202611282200_Quarterhour.csv",
+    "sha256": "47278907e8038bc63fcaae1a850894038404f0346f251a96d02fdf9c5db1c8a7",
+    "rows": 1056,
+    "first_label": "2026-11-17 22:00:00",
+    "last_label": "2026-11-28 21:45:00",
+    "invalid_timestamps": 0,
+    "duplicate_start_labels": 0,
+    "non_900s_start_steps": 0,
+    "non_900s_interval_labels": 0,
+    "timezone": "unverified; labels only, no UTC conversion or joining performed",
+    "numeric_summary": {
+      "Germany/Luxembourg [€/MWh] Original resolutions": {
+        "valid": 960,
+        "missing": 96,
+        "min": 78.45,
+        "median": 219.235,
+        "max": 426.32
+      },
+      "∅ DE/LU neighbours [€/MWh] Original resolutions": {
+        "valid": 960,
+        "missing": 96,
+        "min": 111.0,
+        "median": 215.85500000000002,
+        "max": 426.9
+      },
+      "Belgium [€/MWh] Original resolutions": {
+        "valid": 1056,
+        "missing": 0,
+        "min": 59.47,
+        "median": 210.025,
+        "max": 426.33
+      },
+      "Denmark 1 [€/MWh] Original resolutions": {
+        "valid": 1056,
+        "missing": 0,
+        "min": 95.25,
+        "median": 214.0,
+        "max": 426.29
+      },
+      "Denmark 2 [€/MWh] Original resolutions": {
+        "valid": 1056,
+        "missing": 0,
+        "min": 105.67,
+        "median": 216.05,
+        "max": 436.08
+      },
+      "France [€/MWh] Original resolutions": {
+        "valid": 960,
+        "missing": 96,
+        "min": -0.01,
+        "median": 206.865,
+        "max": 426.34
+      },
+      "Netherlands [€/MWh] Original resolutions": {
+        "valid": 960,
+        "missing": 96,
+        "min": 67.09,
+        "median": 210.85,
+        "max": 426.32
+      },
+      "Norway 2 [€/MWh] Original resolutions": {
+        "valid": 1056,
+        "missing": 0,
+        "min": 164.79,
+        "median": 207.265,
+        "max": 391.25
+      },
+      "Austria [€/MWh] Original resolutions": {
+        "valid": 1056,
+        "missing": 0,
+        "min": 146.53,
+        "median": 227.5,
+        "max": 426.44
+      },
+      "Poland [€/MWh] Original resolutions": {
+        "valid": 1056,
+        "missing": 0,
+        "min": -170.04,
+        "median": 212.525,
+        "max": 535.58
+      },
+      "Sweden 4 [€/MWh] Original resolutions": {
+        "valid": 1056,
+        "missing": 0,
+        "min": 42.33,
+        "median": 212.87,
+        "max": 447.57
+      },
+      "Switzerland [€/MWh] Original resolutions": {
+        "valid": 1056,
+        "missing": 0,
+        "min": 156.99,
+        "median": 234.67000000000002,
+        "max": 466.86
+      },
+      "Czech Republic [€/MWh] Original resolutions": {
+        "valid": 1056,
+        "missing": 0,
+        "min": 117.26,
+        "median": 219.885,
+        "max": 426.47
+      },
+      "DE/AT/LU [€/MWh] Original resolutions": {
+        "valid": 0,
+        "missing": 1056,
+        "min": null,
+        "median": null,
+        "max": null
+      },
+      "Northern Italy [€/MWh] Original resolutions": {
+        "valid": 1056,
+        "missing": 0,
+        "min": 154.55,
+        "median": 231.515,
+        "max": 402.52
+      },
+      "Slovenia [€/MWh] Original resolutions": {
+        "valid": 1056,
+        "missing": 0,
+        "min": 146.57,
+        "median": 222.18,
+        "max": 426.47
+      },
+      "Hungary [€/MWh] Original resolutions": {
+        "valid": 960,
+        "missing": 96,
+        "min": 141.96,
+        "median": 230.485,
+        "max": 426.52
+      }
+    }
+  },
+  {
+    "file": "Forecasted_consumption_202509302300_202609302300_Quarterhour (1).csv",
+    "sha256": "ba110b0653ed798acec4f1071eede05d42609f9049f71e6c22b3562ffe0bc0dc",
+    "rows": 35040,
+    "first_label": "2025-09-30 23:00:00",
+    "last_label": "2026-09-30 22:45:00",
+    "invalid_timestamps": 0,
+    "duplicate_start_labels": 4,
+    "non_900s_start_steps": 2,
+    "non_900s_interval_labels": 0,
+    "timezone": "unverified; labels only, no UTC conversion or joining performed",
+    "numeric_summary": {
+      "grid load [MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": 8582.38,
+        "median": 13478.494999999999,
+        "max": 18615.55
+      },
+      "Residual load [MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": -7314.42,
+        "median": 7544.74,
+        "max": 16815.88
+      }
+    }
+  },
+  {
+    "file": "Forecasted_consumption_202509302300_202609302300_Quarterhour.csv",
+    "sha256": "ba110b0653ed798acec4f1071eede05d42609f9049f71e6c22b3562ffe0bc0dc",
+    "rows": 35040,
+    "first_label": "2025-09-30 23:00:00",
+    "last_label": "2026-09-30 22:45:00",
+    "invalid_timestamps": 0,
+    "duplicate_start_labels": 4,
+    "non_900s_start_steps": 2,
+    "non_900s_interval_labels": 0,
+    "timezone": "unverified; labels only, no UTC conversion or joining performed",
+    "numeric_summary": {
+      "grid load [MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": 8582.38,
+        "median": 13478.494999999999,
+        "max": 18615.55
+      },
+      "Residual load [MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": -7314.42,
+        "median": 7544.74,
+        "max": 16815.88
+      }
+    }
+  },
+  {
+    "file": "Forecasted_generation_Day-Ahead_202509302300_202609302300_Quarterhour.csv",
+    "sha256": "8bd3c67261fe7e9c0b009607c5bdeb8dcc6e2b39f3e80ac46def454d6035a005",
+    "rows": 35040,
+    "first_label": "2025-09-30 23:00:00",
+    "last_label": "2026-09-30 22:45:00",
+    "invalid_timestamps": 0,
+    "duplicate_start_labels": 4,
+    "non_900s_start_steps": 2,
+    "non_900s_interval_labels": 0,
+    "timezone": "unverified; labels only, no UTC conversion or joining performed",
+    "numeric_summary": {
+      "Total [MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": 6149.67,
+        "median": 12971.75,
+        "max": 21076.72
+      },
+      "Photovoltaics and wind [MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": 213.53,
+        "median": 5930.485000000001,
+        "max": 18966.59
+      },
+      "Wind offshore [MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": 6.34,
+        "median": 776.8,
+        "max": 1885.48
+      },
+      "Wind onshore [MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": 60.26,
+        "median": 2767.835,
+        "max": 11700.36
+      },
+      "Photovoltaics [MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": 0.0,
+        "median": 64.89,
+        "max": 14512.98
+      },
+      "Other [MWh] Original resolutions": {
+        "valid": 35040,
+        "missing": 0,
+        "min": -2367.58,
+        "median": 6514.1849999999995,
+        "max": 12064.47
+      }
+    }
+  }
+]
