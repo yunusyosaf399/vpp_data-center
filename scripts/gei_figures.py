@@ -46,7 +46,7 @@ def main():
             if dpi:
                 with Image.open(p) as im:
                     assert abs(im.info["dpi"][0]-dpi)<1 and abs(im.info["dpi"][1]-dpi)<1
-                    entry.update(pixels=list(im.size),dpi=list(im.info["dpi"]))
+                    entry.update(pixels=list(im.size),dpi=[float(v) for v in im.info["dpi"]])
             produced.append(entry)
         plt.close(fig)
     def panel(ax,label,title):
