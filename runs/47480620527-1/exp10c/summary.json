@@ -1,0 +1,227 @@
+{
+  "results": [
+    {
+      "case": "B200_llm25",
+      "grid_limit_kw": 350.0,
+      "flex_fraction": 0.1,
+      "deadline_hours": 2,
+      "lp_lower_bound_eur": 24799.21238358488,
+      "lp": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "objective_eur": 24799.21238358488,
+        "valid_incumbent": true,
+        "max_constraint_violation": 7.275957614183426e-12,
+        "dual_bound_eur": null,
+        "mip_gap": null
+      },
+      "milp": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "objective_eur": 24902.227090786622,
+        "valid_incumbent": true,
+        "max_constraint_violation": 3.328182174300309e-11,
+        "dual_bound_eur": 24799.212383584836,
+        "mip_gap": 0.0041367668372078985
+      },
+      "causal_objective_eur": null,
+      "causal_feasible": false
+    },
+    {
+      "case": "B200_llm25",
+      "grid_limit_kw": 600.0,
+      "flex_fraction": 0.3,
+      "deadline_hours": 4,
+      "lp_lower_bound_eur": 22466.5177433393,
+      "lp": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "objective_eur": 22466.5177433393,
+        "valid_incumbent": true,
+        "max_constraint_violation": 3.402833570476105e-13,
+        "dual_bound_eur": null,
+        "mip_gap": null
+      },
+      "milp": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "objective_eur": 22556.009025689425,
+        "valid_incumbent": true,
+        "max_constraint_violation": 6.613731784455013e-11,
+        "dual_bound_eur": 22466.517743339336,
+        "mip_gap": 0.0039675140335406625
+      },
+      "causal_objective_eur": 28016.29774529561,
+      "causal_feasible": true
+    },
+    {
+      "case": "B200_llm75",
+      "grid_limit_kw": 350.0,
+      "flex_fraction": 0.1,
+      "deadline_hours": 2,
+      "lp_lower_bound_eur": 37029.72528517534,
+      "lp": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "objective_eur": 37029.72528517534,
+        "valid_incumbent": true,
+        "max_constraint_violation": 1.8189894035458565e-12,
+        "dual_bound_eur": null,
+        "mip_gap": null
+      },
+      "milp": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "objective_eur": 37029.72528517537,
+        "valid_incumbent": true,
+        "max_constraint_violation": 1.8947048374684528e-09,
+        "dual_bound_eur": 37029.72528517537,
+        "mip_gap": 0.0
+      },
+      "causal_objective_eur": null,
+      "causal_feasible": false
+    },
+    {
+      "case": "B200_llm75",
+      "grid_limit_kw": 600.0,
+      "flex_fraction": 0.3,
+      "deadline_hours": 4,
+      "lp_lower_bound_eur": 33423.486486675545,
+      "lp": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "objective_eur": 33423.486486675545,
+        "valid_incumbent": true,
+        "max_constraint_violation": 1.8189894035458565e-12,
+        "dual_bound_eur": null,
+        "mip_gap": null
+      },
+      "milp": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "objective_eur": 33488.05168743811,
+        "valid_incumbent": true,
+        "max_constraint_violation": 1.0226131053059362e-10,
+        "dual_bound_eur": 33423.48648667547,
+        "mip_gap": 0.0019280070804135038
+      },
+      "causal_objective_eur": 39244.18775045314,
+      "causal_feasible": true
+    },
+    {
+      "case": "H100_llm25",
+      "grid_limit_kw": 350.0,
+      "flex_fraction": 0.1,
+      "deadline_hours": 2,
+      "lp_lower_bound_eur": 9440.367446838485,
+      "lp": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "objective_eur": 9440.367446838485,
+        "valid_incumbent": true,
+        "max_constraint_violation": 1.1368683772161603e-13,
+        "dual_bound_eur": null,
+        "mip_gap": null
+      },
+      "milp": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "objective_eur": 9440.367446838527,
+        "valid_incumbent": true,
+        "max_constraint_violation": 5.944684744463302e-10,
+        "dual_bound_eur": 9440.367446838525,
+        "mip_gap": 1.926820554167111e-16
+      },
+      "causal_objective_eur": 14607.321361871658,
+      "causal_feasible": true
+    },
+    {
+      "case": "H100_llm25",
+      "grid_limit_kw": 600.0,
+      "flex_fraction": 0.3,
+      "deadline_hours": 4,
+      "lp_lower_bound_eur": 8307.16450906573,
+      "lp": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "objective_eur": 8307.16450906573,
+        "valid_incumbent": true,
+        "max_constraint_violation": 7.275957614183426e-12,
+        "dual_bound_eur": null,
+        "mip_gap": null
+      },
+      "milp": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "objective_eur": 8307.16450906573,
+        "valid_incumbent": true,
+        "max_constraint_violation": 2.0139047987047293e-10,
+        "dual_bound_eur": 8307.16450906573,
+        "mip_gap": 0.0
+      },
+      "causal_objective_eur": 13417.41132891379,
+      "causal_feasible": true
+    },
+    {
+      "case": "H100_llm75",
+      "grid_limit_kw": 350.0,
+      "flex_fraction": 0.1,
+      "deadline_hours": 2,
+      "lp_lower_bound_eur": 20878.011014275125,
+      "lp": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "objective_eur": 20878.011014275125,
+        "valid_incumbent": true,
+        "max_constraint_violation": 9.094947017729282e-13,
+        "dual_bound_eur": null,
+        "mip_gap": null
+      },
+      "milp": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "objective_eur": 20878.011014275133,
+        "valid_incumbent": true,
+        "max_constraint_violation": 3.4222580325149465e-10,
+        "dual_bound_eur": 20878.01101427513,
+        "mip_gap": 1.742493001179222e-16
+      },
+      "causal_objective_eur": 25818.855301650052,
+      "causal_feasible": true
+    },
+    {
+      "case": "H100_llm75",
+      "grid_limit_kw": 600.0,
+      "flex_fraction": 0.3,
+      "deadline_hours": 4,
+      "lp_lower_bound_eur": 19026.894595713038,
+      "lp": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "objective_eur": 19026.894595713038,
+        "valid_incumbent": true,
+        "max_constraint_violation": 2.7613467068476893e-12,
+        "dual_bound_eur": null,
+        "mip_gap": null
+      },
+      "milp": {
+        "status": 0,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "objective_eur": 19116.022601198245,
+        "valid_incumbent": true,
+        "max_constraint_violation": 1.3088197192701045e-10,
+        "dual_bound_eur": 19026.89459571291,
+        "mip_gap": 0.004662476465148338
+      },
+      "causal_objective_eur": 24439.45860392972,
+      "causal_feasible": true
+    }
+  ],
+  "limitations": [
+    "Full 73-day perfect foresight, same workload arrival/deadline/capacity and battery terminal restrictions.",
+    "Thermal dynamics exact linear RC but cooling dispatch optimized up to 27 C rather than causal 24 C thermostat; expanded feasible set, not identical-policy comparison.",
+    "LP relaxes battery mode; only optimal LP is a certified model lower bound within solver tolerance.",
+    "MILP incumbent is not a certified optimum unless solver gap supports it; no unserved energy permitted.",
+    "Synthetic fluid workload and thermal inputs; retrospective configurations."
+  ]
+}
