@@ -16,7 +16,7 @@ The GEI guide (https://www.keaipublishing.com/en/journals/global-energy-intercon
 | Fig07 | Grouped bars and feasibility counts visible; different y scales | Expand abbreviations and explain scales in caption |
 | Fig08 | Later-period results clear; legend overlaps tallest bars | Reserve headroom |
 
-Polished build 47510718643 started from commit 952257fc06ad657a577cc5090ab5beda249c6ca0; check actual outcome and inspect corrected figures before selecting it as final. No simulated data changed. Do not mix figure versions; use one successful immutable publication-branch commit. This review concerns PNG previews, not a separate vector PDF font-embedding or Word-layout preflight.
+Polished build 47510718643 from commit 952257fc06ad657a577cc5090ab5beda249c6ca0 succeeded. Final immutable publication commit: 206606c5dd32f8a5a47078aee990ae93c19bcdaf. Artifact 15929360409. Re-inspected Fig04, Fig05 and Fig08 PNGs; legends clear of traces/bars, dispatch boundary coordinates corrected. Final manifest records 7 verified inputs and 32 graphics. No simulated data changed. Use this final immutable publication commit, not a mixture of figure versions. This review concerns PNG previews, not a separate vector PDF font-embedding or Word-layout preflight.
 
 Additional original PNGs directly reviewed: exp09_unserved_mwh (crowded tick labels, empty zero-only axes), exp10b_reliability (inconsistent panel scales and zero-only axes), exp09_sac_seeds (variable panel limits and ambiguous seed-count legends; supplementary only), exp10f_seed_feasibility (blank zero bars and experiment IDs; replace with count table if necessary). The other archived supplementary figures are candidates, not visually approved.
 
