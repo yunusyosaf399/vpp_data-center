@@ -14,7 +14,13 @@ def main():
     p=ROOT/"smard/Day-ahead_prices_202611172200_202611282200_Quarterhour.csv"
     raw=read_csv(p);ix=utc_index(raw["Start date"])
     price=market_values(raw["Germany/Luxembourg [€/MWh] Original resolutions"])
-    assert len(ix)==11*96 and price.notna().all()
+    # Select the longest contiguous valid whole-day segment; never impute prices.
+    valid=price.notna().to_numpy(); edges=np.flatnonzero(np.diff(np.r_[False,valid,False]))
+    segments=list(zip(edges[::2],edges[1::2])); segments.sort(key=lambda z:z[1]-z[0],reverse=True)
+    if not segments or segments[0][1]-segments[0][0]<8*96:
+        raise ValueError(f'Insufficient contiguous prices: rows={len(ix)}, valid={valid.sum()}, segments={segments}')
+    left,right=segments[0];right=left+((right-left)//96)*96
+    ix=ix[left:right];price=price.iloc[left:right].reset_index(drop=True)
     old=pd.read_csv(ROOT/"results/exp02c/thermal_timeseries.csv.gz")
     old=old[old.thermal_scenario=="reference"]
     assert ix[0]>pd.to_datetime(old.utc_start,utc=True).max()
@@ -35,7 +41,7 @@ def main():
                 s.update(case=case,grid_limit_kw=lim,flex_fraction=frac,deadline_hours=h,intervals=len(f))
                 rows.append(s);f.to_csv(OUT/f"ts_{case}_{int(lim)}_{frac}.csv.gz",index=False,compression="gzip")
     a=pd.DataFrame(rows);a.to_csv(OUT/"external_price_replay.csv",index=False)
-    (OUT/"summary.json").write_text(json.dumps({"results":rows,"price_file":p.name,"sha256":sha256(p),"warmup_intervals":start,"evaluation_first":str(ix[start]),"evaluation_last":str(ix[-1]),"limitations":["Later nonoverlapping SMARD market price file already present in repository; not prospectively blinded.","Seven days of history for persistence forecasts, four days evaluated; terminal 24h policy retained.","Synthetic workload from same measured session library, reordered deterministically; synthetic ambient and PV.","No independent measured facility load or weather validation; no claim of external site generalization.","Fixed controller settings from earlier exploratory evaluation."]},indent=2,allow_nan=False))
+    (OUT/"summary.json").write_text(json.dumps({"results":rows,"price_file":p.name,"sha256":sha256(p),"warmup_intervals":start,"evaluation_first":str(ix[start]),"evaluation_last":str(ix[-1]),"limitations":["Later nonoverlapping SMARD market price file already present in repository; not prospectively blinded.","Seven days of history for persistence forecasts; evaluation length determined by contiguous valid whole-day price coverage; terminal 24h policy retained.","Synthetic workload from same measured session library, reordered deterministically; synthetic ambient and PV.","No independent measured facility load or weather validation; no claim of external site generalization.","Fixed controller settings from earlier exploratory evaluation."]},indent=2,allow_nan=False))
     fig,axs=plt.subplots(2,2,figsize=(7,5),layout="constrained")
     for ax,(case,g) in zip(axs.flat,a.groupby("case")):
         ax.bar(np.arange(len(g)),g.unserved_mwh*1000);ax.set(title=case,ylabel="Unserved energy (kWh)",xticks=np.arange(len(g)),xticklabels=[f"{l:g} / {f:.0%}" for l,f in zip(g.grid_limit_kw,g.flex_fraction)])
