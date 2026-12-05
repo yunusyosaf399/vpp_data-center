@@ -1,0 +1,309 @@
+{
+  "run": "47480627524-1",
+  "source_commit": "9efc097165f3909cae6055bc184035b26b9d73ed",
+  "archive_commit": "8a7526f548bb09a0136576e3dca831c9fef17e82",
+  "inputs": {
+    "exp02a/node_gpu_metrics.csv": "ef10dbf36dfe4cebcd16dbad19579b3a9e8c0f0df35b89dd7a0d2f1a3d0eb165",
+    "exp09/summary.json": "b397c2c15591a891b6187e9694fc4ce0700f65929e6c1e26f9ed5ad290f289c4",
+    "exp07b/timeseries_B200_llm75_600.csv.gz": "fe72af91f2e209f83c4bbddf9613c885ad1745ca4b4abbe03f3dc866d462daea",
+    "exp10d/summary.json": "10b3b38bb1ca09a0af34bdd508945a854f832907241dfd6d2a261f6b692a0f10",
+    "exp10c/summary.json": "14892326ad66ff46d5037bc35e8df3cd2d06caf984053eb877ed08575f8ae362",
+    "exp10e/summary.json": "60ba6df7a3f2ceda0f731dd987da70b82efd0bbe2baa851faed0b751343dd3ed",
+    "exp10b/summary.json": "adf5fa5e5afd73403ca03619d8715ad65ff471f7d14de5c7a0d577b2dc01a0fe"
+  },
+  "outputs": [
+    {
+      "path": "Fig01_system.pdf",
+      "sha256": "1b97383dd058c05b8f7c511cd551ea860033eee3a1b9070055f2157ad76f0e57",
+      "bytes": 17191
+    },
+    {
+      "path": "Fig01_system.svg",
+      "sha256": "808061d7090f736cb78e842a51a8ce6e29b25dcf4fde4212b9ed75b13904e27e",
+      "bytes": 9903
+    },
+    {
+      "path": "Fig01_system.png",
+      "sha256": "c837264b03264d6efee5956d76ca9a93d19e8b7e945dc2f5a905a02c9798b809",
+      "bytes": 384967,
+      "pixels": [
+        4200,
+        2280
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "Fig01_system.tiff",
+      "sha256": "da3dd176220f739dea9c39a0cf5d418dd3ab1bc908c26ecd567b1b0a5b57509e",
+      "bytes": 2677358,
+      "pixels": [
+        7000,
+        3800
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "Fig02_gpu_sessions.pdf",
+      "sha256": "a16b0e49c90c838d47622043e2df339a6c0bdbbf33183790b060718bf9063c88",
+      "bytes": 16581
+    },
+    {
+      "path": "Fig02_gpu_sessions.svg",
+      "sha256": "61be305403be45268c19a71d803aafe318adff960a0c995a26324ffc7f8806a5",
+      "bytes": 14924
+    },
+    {
+      "path": "Fig02_gpu_sessions.png",
+      "sha256": "21645d88e3ce302a087a1d81efd5970b3c5b009392cf25e8b5aaa4b84ef9fa4b",
+      "bytes": 144186,
+      "pixels": [
+        4200,
+        1920
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "Fig02_gpu_sessions.tiff",
+      "sha256": "f1cff23886c7e9108d3210f9c2e291f2eebafe1fa2086bca6e0908cb08c85a84",
+      "bytes": 1033468,
+      "pixels": [
+        7000,
+        3200
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "Fig03_controller_comparison.pdf",
+      "sha256": "a599e695aa934f47e398c5204a70c6ee558500a97c744d92130844abfad44812",
+      "bytes": 18392
+    },
+    {
+      "path": "Fig03_controller_comparison.svg",
+      "sha256": "ea138e748713a04ec15ca898fd8979801cceec60a60f7146242e71915a7bff7a",
+      "bytes": 26106
+    },
+    {
+      "path": "Fig03_controller_comparison.png",
+      "sha256": "1604dff6bd6b543a8287d42d14585897de8cb9e18d35baea097295fec9efa559",
+      "bytes": 272455,
+      "pixels": [
+        4200,
+        2760
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "Fig03_controller_comparison.tiff",
+      "sha256": "327f7561ff0a210878ba6106c5b70a57e600ac0a551631c5667b6841ba5b4f6a",
+      "bytes": 2324678,
+      "pixels": [
+        7000,
+        4600
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "Fig04_dispatch.pdf",
+      "sha256": "b42c026d0bad368c9e3d2047308d171cfb7b165c68a1832ad4442032757953da",
+      "bytes": 21946
+    },
+    {
+      "path": "Fig04_dispatch.svg",
+      "sha256": "40cfec3224afad2c53179a1facc8f13c4d7bb43f91272336b04c0ae9ee978455",
+      "bytes": 42791
+    },
+    {
+      "path": "Fig04_dispatch.png",
+      "sha256": "4352d81116e952c7f5e47348f1bd7106e847155246efd514f4c771a98758ef30",
+      "bytes": 347685,
+      "pixels": [
+        4200,
+        3180
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "Fig04_dispatch.tiff",
+      "sha256": "4d377d8381cb533d5a310740925939853d12e5e0c69ad3657318e35a9820de77",
+      "bytes": 2364892,
+      "pixels": [
+        7000,
+        5300
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "Fig05_grid_tradeoffs.pdf",
+      "sha256": "33f7ddcc41b440fe8fa4dea6a85a8a09309d18e0b6256fe6c2b52e0acfd16fa6",
+      "bytes": 19500
+    },
+    {
+      "path": "Fig05_grid_tradeoffs.svg",
+      "sha256": "babf95be113de2b326186eb30c24219d869b141131762386bd544991a3ec0f2e",
+      "bytes": 38677
+    },
+    {
+      "path": "Fig05_grid_tradeoffs.png",
+      "sha256": "706094eb295a6ea9d34ac5a279d26ae04cb07ef9ee76b522b9268b44bbb14327",
+      "bytes": 451311,
+      "pixels": [
+        4200,
+        3000
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "Fig05_grid_tradeoffs.tiff",
+      "sha256": "535ed9b1a0ff085d63066cd68a7f5b4f998b10d159cdc75593735fb0c156790f",
+      "bytes": 3902946,
+      "pixels": [
+        7000,
+        5000
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "Fig06_benchmark.pdf",
+      "sha256": "275ac32eac20a68e28a5fc525b4522c26e33b021f1a2e2d56ce3fa95af9130fb",
+      "bytes": 15707
+    },
+    {
+      "path": "Fig06_benchmark.svg",
+      "sha256": "8fa792a812a447795895c6beacc20f878ee857067abbb8d0bb703fffa61ebd2c",
+      "bytes": 22730
+    },
+    {
+      "path": "Fig06_benchmark.png",
+      "sha256": "34cf9cade35b44d7582ca16707ed7c2b5888c790176cab5b2c9a0dd2cd3967e8",
+      "bytes": 144946,
+      "pixels": [
+        4200,
+        2100
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "Fig06_benchmark.tiff",
+      "sha256": "5ac02d28c85b5ea9f2d52056b020a89429d7db1534bf786cd2c04ece88c11d44",
+      "bytes": 2133854,
+      "pixels": [
+        7000,
+        3500
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "Fig07_compound_stress.pdf",
+      "sha256": "4ef4208a2de845312944b28553c7d99c09f282c458ed394301613fdb02bb1563",
+      "bytes": 18497
+    },
+    {
+      "path": "Fig07_compound_stress.svg",
+      "sha256": "a7b5d13c3b65ff817670b310a870ea942d0d40b6b305f04771c829cb2199bdd1",
+      "bytes": 42648
+    },
+    {
+      "path": "Fig07_compound_stress.png",
+      "sha256": "7d122002bb5f9640681e03833cd2e4815ce27f3ce45bfcffafdc41f16bddf6ac",
+      "bytes": 348227,
+      "pixels": [
+        4200,
+        3120
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "Fig07_compound_stress.tiff",
+      "sha256": "b7e7f7e62d1c327f294d06a42f60d7eeef784290ce674d8ee5e47c9c397ae512",
+      "bytes": 3534688,
+      "pixels": [
+        7000,
+        5200
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    },
+    {
+      "path": "Fig08_later_period.pdf",
+      "sha256": "27703df0e0f00e2752e6e2390ba39893f235ebd08e09f44b77905510d03707e0",
+      "bytes": 17441
+    },
+    {
+      "path": "Fig08_later_period.svg",
+      "sha256": "e2c9d27f202c2e09f1e5fb83174176100e004909f4f34ff84b39fc6d983fb03f",
+      "bytes": 20686
+    },
+    {
+      "path": "Fig08_later_period.png",
+      "sha256": "6136f37cd96430cbcd30cd0dde7b3dbe9cbb9613a9ac789aaa94703f08c79934",
+      "bytes": 245062,
+      "pixels": [
+        4200,
+        1980
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    {
+      "path": "Fig08_later_period.tiff",
+      "sha256": "b775a3bf96b93dc2eaf1af7ace0893dbd47a0cdfc17a9b08346c2e806e058137",
+      "bytes": 2221230,
+      "pixels": [
+        7000,
+        3300
+      ],
+      "dpi": [
+        1000.0,
+        1000.0
+      ]
+    }
+  ],
+  "notes": [
+    "Provisional 7-inch double-column layout; confirm current publisher template.",
+    "Dataset redistribution rights not resolved.",
+    "No new simulation; derived from frozen numerical evidence."
+  ]
+}
