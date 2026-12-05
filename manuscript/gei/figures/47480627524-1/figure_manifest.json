@@ -14,12 +14,12 @@
   "outputs": [
     {
       "path": "Fig01_system.pdf",
-      "sha256": "1b97383dd058c05b8f7c511cd551ea860033eee3a1b9070055f2157ad76f0e57",
+      "sha256": "95575043b997bec4d725124560f79105a42add31eccf03a39168a67017d232de",
       "bytes": 17191
     },
     {
       "path": "Fig01_system.svg",
-      "sha256": "808061d7090f736cb78e842a51a8ce6e29b25dcf4fde4212b9ed75b13904e27e",
+      "sha256": "3bc080a1791d1be60af9fd663675380f6187bb20b5f2da67758c1d0709b309a1",
       "bytes": 9903
     },
     {
@@ -50,12 +50,12 @@
     },
     {
       "path": "Fig02_gpu_sessions.pdf",
-      "sha256": "a16b0e49c90c838d47622043e2df339a6c0bdbbf33183790b060718bf9063c88",
+      "sha256": "154a34bce2c3cca6f6a13e7737500ebf968201295cf92f366e832c4e871542db",
       "bytes": 16581
     },
     {
       "path": "Fig02_gpu_sessions.svg",
-      "sha256": "61be305403be45268c19a71d803aafe318adff960a0c995a26324ffc7f8806a5",
+      "sha256": "d0430560c1440e2ddb026b00675b3ba760eecb1962cc51240bf14c2d18722c78",
       "bytes": 14924
     },
     {
@@ -86,12 +86,12 @@
     },
     {
       "path": "Fig03_controller_comparison.pdf",
-      "sha256": "a599e695aa934f47e398c5204a70c6ee558500a97c744d92130844abfad44812",
+      "sha256": "e4fa31251afe11073f0663c55f39d1d664fa4038a6dde916ad4b78b14b37b315",
       "bytes": 18392
     },
     {
       "path": "Fig03_controller_comparison.svg",
-      "sha256": "ea138e748713a04ec15ca898fd8979801cceec60a60f7146242e71915a7bff7a",
+      "sha256": "ca8823521a63616af322ac0d0e70fd97d11300cb05556402be80d068b6aa1791",
       "bytes": 26106
     },
     {
@@ -122,18 +122,18 @@
     },
     {
       "path": "Fig04_dispatch.pdf",
-      "sha256": "b42c026d0bad368c9e3d2047308d171cfb7b165c68a1832ad4442032757953da",
-      "bytes": 21946
+      "sha256": "eabcd5e8f9e04f645b6306015cd5ce6aa3e6748bdf73e171f9fbc4ab18db07fe",
+      "bytes": 21491
     },
     {
       "path": "Fig04_dispatch.svg",
-      "sha256": "40cfec3224afad2c53179a1facc8f13c4d7bb43f91272336b04c0ae9ee978455",
-      "bytes": 42791
+      "sha256": "48e21075d6ab450a485a2a4128ea565a48f42b96a8e14e37ffe96fdfd6f51bc3",
+      "bytes": 41482
     },
     {
       "path": "Fig04_dispatch.png",
-      "sha256": "4352d81116e952c7f5e47348f1bd7106e847155246efd514f4c771a98758ef30",
-      "bytes": 347685,
+      "sha256": "1de174fc1003506053d131a0ed6a938a8f98f98e5d2f498d4e0866a49bb704d3",
+      "bytes": 392269,
       "pixels": [
         4200,
         3180
@@ -145,8 +145,8 @@
     },
     {
       "path": "Fig04_dispatch.tiff",
-      "sha256": "4d377d8381cb533d5a310740925939853d12e5e0c69ad3657318e35a9820de77",
-      "bytes": 2364892,
+      "sha256": "c45c25bd48721976290d5d83596bb5a3796dd294c1da027d505be7c1007cc9af",
+      "bytes": 2263250,
       "pixels": [
         7000,
         5300
@@ -158,18 +158,18 @@
     },
     {
       "path": "Fig05_grid_tradeoffs.pdf",
-      "sha256": "33f7ddcc41b440fe8fa4dea6a85a8a09309d18e0b6256fe6c2b52e0acfd16fa6",
-      "bytes": 19500
+      "sha256": "c3ec5a9721e802a3ba15dab32b174b93c5658c9364b3660dd60283350c48bb45",
+      "bytes": 19556
     },
     {
       "path": "Fig05_grid_tradeoffs.svg",
-      "sha256": "babf95be113de2b326186eb30c24219d869b141131762386bd544991a3ec0f2e",
-      "bytes": 38677
+      "sha256": "9df66dbb20cb25612d502331ff1e4fe046116122adfb02e1b44df495589746fd",
+      "bytes": 39308
     },
     {
       "path": "Fig05_grid_tradeoffs.png",
-      "sha256": "706094eb295a6ea9d34ac5a279d26ae04cb07ef9ee76b522b9268b44bbb14327",
-      "bytes": 451311,
+      "sha256": "7b5cd36067acdeb979319e36a99a416ea3838535e56f12629273ef011dd224be",
+      "bytes": 452664,
       "pixels": [
         4200,
         3000
@@ -181,8 +181,8 @@
     },
     {
       "path": "Fig05_grid_tradeoffs.tiff",
-      "sha256": "535ed9b1a0ff085d63066cd68a7f5b4f998b10d159cdc75593735fb0c156790f",
-      "bytes": 3902946,
+      "sha256": "418d85f83ce3fa0f397b23f4e5df53820d7fc2300e8b2993e094848a688559ed",
+      "bytes": 3842022,
       "pixels": [
         7000,
         5000
@@ -194,12 +194,12 @@
     },
     {
       "path": "Fig06_benchmark.pdf",
-      "sha256": "275ac32eac20a68e28a5fc525b4522c26e33b021f1a2e2d56ce3fa95af9130fb",
+      "sha256": "c2d2cff1fb2a327dbd68855c24223a965e0c830ef9095b8493c22430b80ba95d",
       "bytes": 15707
     },
     {
       "path": "Fig06_benchmark.svg",
-      "sha256": "8fa792a812a447795895c6beacc20f878ee857067abbb8d0bb703fffa61ebd2c",
+      "sha256": "25aaf0b851b56843d7cae798c65ddb91d9dec89746dc5a58106f749f18390c29",
       "bytes": 22730
     },
     {
@@ -230,12 +230,12 @@
     },
     {
       "path": "Fig07_compound_stress.pdf",
-      "sha256": "4ef4208a2de845312944b28553c7d99c09f282c458ed394301613fdb02bb1563",
+      "sha256": "7a4fc5ad59b4f89fa87202006bd4c86536deaff6c1faab0496ad71917cf18eae",
       "bytes": 18497
     },
     {
       "path": "Fig07_compound_stress.svg",
-      "sha256": "a7b5d13c3b65ff817670b310a870ea942d0d40b6b305f04771c829cb2199bdd1",
+      "sha256": "d50f95cb65b8572285c1a9f8244e488a09b818aa221dd4037e21e24a96262293",
       "bytes": 42648
     },
     {
@@ -266,18 +266,18 @@
     },
     {
       "path": "Fig08_later_period.pdf",
-      "sha256": "27703df0e0f00e2752e6e2390ba39893f235ebd08e09f44b77905510d03707e0",
-      "bytes": 17441
+      "sha256": "809760eee1fa7529c176a789a1f2e98c56de9bff000a4d03a4a424e968563762",
+      "bytes": 17508
     },
     {
       "path": "Fig08_later_period.svg",
-      "sha256": "e2c9d27f202c2e09f1e5fb83174176100e004909f4f34ff84b39fc6d983fb03f",
-      "bytes": 20686
+      "sha256": "e310bb2c1a9fd66ff75f554ef5d8105088f9fc3b812dce76f33084d2b09583b6",
+      "bytes": 21326
     },
     {
       "path": "Fig08_later_period.png",
-      "sha256": "6136f37cd96430cbcd30cd0dde7b3dbe9cbb9613a9ac789aaa94703f08c79934",
-      "bytes": 245062,
+      "sha256": "78524e24984aaa086265c66f0414b990b3d43917cf1b8a28edbb208679b4da58",
+      "bytes": 243753,
       "pixels": [
         4200,
         1980
@@ -289,8 +289,8 @@
     },
     {
       "path": "Fig08_later_period.tiff",
-      "sha256": "b775a3bf96b93dc2eaf1af7ace0893dbd47a0cdfc17a9b08346c2e806e058137",
-      "bytes": 2221230,
+      "sha256": "286b05a71fb37c2c1d73dd1bf4a272f4a116ffc3c71f87bb127a93f89ecc284b",
+      "bytes": 2137502,
       "pixels": [
         7000,
         3300
