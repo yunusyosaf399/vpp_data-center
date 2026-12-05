@@ -1,0 +1,5 @@
+experiment,grid_limit_kw,pairs,both_feasible
+exp10d,350.0,20,7
+exp10d,600.0,20,20
+exp10e,350.0,24,10
+exp10e,600.0,24,22

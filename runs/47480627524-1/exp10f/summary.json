@@ -1,0 +1,230 @@
+{
+  "results": [
+    {
+      "experiment": "exp06",
+      "case": "B200_llm25",
+      "grid_limit_kw": 350.0,
+      "seeds": 3,
+      "feasible_seeds": 3,
+      "mean_cost_eur": 37287.584632331105,
+      "sd_cost_eur": 466.21678044741526,
+      "min_cost_eur": 36761.73904074523,
+      "max_cost_eur": 37650.371819816115,
+      "mean_unserved_mwh": 0.0
+    },
+    {
+      "experiment": "exp06",
+      "case": "B200_llm25",
+      "grid_limit_kw": 600.0,
+      "seeds": 3,
+      "feasible_seeds": 3,
+      "mean_cost_eur": 37453.602258862615,
+      "sd_cost_eur": 632.1584333481028,
+      "min_cost_eur": 36724.84914653063,
+      "max_cost_eur": 37854.22051480881,
+      "mean_unserved_mwh": 0.0
+    },
+    {
+      "experiment": "exp06",
+      "case": "B200_llm75",
+      "grid_limit_kw": 350.0,
+      "seeds": 3,
+      "feasible_seeds": 0,
+      "mean_cost_eur": null,
+      "sd_cost_eur": null,
+      "min_cost_eur": null,
+      "max_cost_eur": null,
+      "mean_unserved_mwh": 0.09616541064237137
+    },
+    {
+      "experiment": "exp06",
+      "case": "B200_llm75",
+      "grid_limit_kw": 600.0,
+      "seeds": 3,
+      "feasible_seeds": 3,
+      "mean_cost_eur": 50586.83820645905,
+      "sd_cost_eur": 194.52734914484674,
+      "min_cost_eur": 50382.33478339582,
+      "max_cost_eur": 50769.55514049012,
+      "mean_unserved_mwh": 0.0
+    },
+    {
+      "experiment": "exp06",
+      "case": "H100_llm25",
+      "grid_limit_kw": 350.0,
+      "seeds": 3,
+      "feasible_seeds": 3,
+      "mean_cost_eur": 20283.867250353094,
+      "sd_cost_eur": 993.2705356818011,
+      "min_cost_eur": 19187.868571937037,
+      "max_cost_eur": 21124.572123735496,
+      "mean_unserved_mwh": 0.0
+    },
+    {
+      "experiment": "exp06",
+      "case": "H100_llm25",
+      "grid_limit_kw": 600.0,
+      "seeds": 3,
+      "feasible_seeds": 3,
+      "mean_cost_eur": 20548.104925234915,
+      "sd_cost_eur": 529.359729387983,
+      "min_cost_eur": 20229.98965447015,
+      "max_cost_eur": 21159.184384180513,
+      "mean_unserved_mwh": 0.0
+    },
+    {
+      "experiment": "exp06",
+      "case": "H100_llm75",
+      "grid_limit_kw": 350.0,
+      "seeds": 3,
+      "feasible_seeds": 3,
+      "mean_cost_eur": 33209.08308129619,
+      "sd_cost_eur": 761.8214906380758,
+      "min_cost_eur": 32512.686733145005,
+      "max_cost_eur": 34022.733807528595,
+      "mean_unserved_mwh": 0.0
+    },
+    {
+      "experiment": "exp06",
+      "case": "H100_llm75",
+      "grid_limit_kw": 600.0,
+      "seeds": 3,
+      "feasible_seeds": 3,
+      "mean_cost_eur": 32921.5108606182,
+      "sd_cost_eur": 306.095305063814,
+      "min_cost_eur": 32670.951553226296,
+      "max_cost_eur": 33262.68252642107,
+      "mean_unserved_mwh": 0.0
+    },
+    {
+      "experiment": "exp06b",
+      "case": "B200_llm25",
+      "grid_limit_kw": 350.0,
+      "seeds": 5,
+      "feasible_seeds": 5,
+      "mean_cost_eur": 34604.29461021984,
+      "sd_cost_eur": 1874.2569600316117,
+      "min_cost_eur": 32638.364955134555,
+      "max_cost_eur": 37119.499644608244,
+      "mean_unserved_mwh": 0.0
+    },
+    {
+      "experiment": "exp06b",
+      "case": "B200_llm25",
+      "grid_limit_kw": 600.0,
+      "seeds": 5,
+      "feasible_seeds": 5,
+      "mean_cost_eur": 34712.051147251375,
+      "sd_cost_eur": 1176.070350361969,
+      "min_cost_eur": 33345.84328788208,
+      "max_cost_eur": 35887.97325340111,
+      "mean_unserved_mwh": 0.0
+    },
+    {
+      "experiment": "exp06b",
+      "case": "B200_llm75",
+      "grid_limit_kw": 350.0,
+      "seeds": 5,
+      "feasible_seeds": 0,
+      "mean_cost_eur": null,
+      "sd_cost_eur": null,
+      "min_cost_eur": null,
+      "max_cost_eur": null,
+      "mean_unserved_mwh": 0.12424478943472447
+    },
+    {
+      "experiment": "exp06b",
+      "case": "B200_llm75",
+      "grid_limit_kw": 600.0,
+      "seeds": 5,
+      "feasible_seeds": 5,
+      "mean_cost_eur": 46570.38019903893,
+      "sd_cost_eur": 1782.6346965253715,
+      "min_cost_eur": 44509.22396132682,
+      "max_cost_eur": 48999.16209168151,
+      "mean_unserved_mwh": 0.0
+    },
+    {
+      "experiment": "exp06b",
+      "case": "H100_llm25",
+      "grid_limit_kw": 350.0,
+      "seeds": 5,
+      "feasible_seeds": 5,
+      "mean_cost_eur": 18614.856544092137,
+      "sd_cost_eur": 1541.5719186924318,
+      "min_cost_eur": 15929.515183592375,
+      "max_cost_eur": 19655.481950066165,
+      "mean_unserved_mwh": 0.0
+    },
+    {
+      "experiment": "exp06b",
+      "case": "H100_llm25",
+      "grid_limit_kw": 600.0,
+      "seeds": 5,
+      "feasible_seeds": 5,
+      "mean_cost_eur": 18345.22615526087,
+      "sd_cost_eur": 916.7323407697328,
+      "min_cost_eur": 17367.75682075827,
+      "max_cost_eur": 19578.620751640112,
+      "mean_unserved_mwh": 0.0
+    },
+    {
+      "experiment": "exp06b",
+      "case": "H100_llm75",
+      "grid_limit_kw": 350.0,
+      "seeds": 5,
+      "feasible_seeds": 5,
+      "mean_cost_eur": 30595.395996243256,
+      "sd_cost_eur": 1700.4360719908982,
+      "min_cost_eur": 28462.493936517076,
+      "max_cost_eur": 32660.00899183182,
+      "mean_unserved_mwh": 0.0
+    },
+    {
+      "experiment": "exp06b",
+      "case": "H100_llm75",
+      "grid_limit_kw": 600.0,
+      "seeds": 5,
+      "feasible_seeds": 5,
+      "mean_cost_eur": 30671.874021775664,
+      "sd_cost_eur": 1065.623606527633,
+      "min_cost_eur": 29330.34684975781,
+      "max_cost_eur": 31842.510310566147,
+      "mean_unserved_mwh": 0.0
+    }
+  ],
+  "paired_coverage": [
+    {
+      "experiment": "exp10d",
+      "grid_limit_kw": 350.0,
+      "pairs": 20,
+      "both_feasible": 7
+    },
+    {
+      "experiment": "exp10d",
+      "grid_limit_kw": 600.0,
+      "pairs": 20,
+      "both_feasible": 20
+    },
+    {
+      "experiment": "exp10e",
+      "grid_limit_kw": 350.0,
+      "pairs": 24,
+      "both_feasible": 10
+    },
+    {
+      "experiment": "exp10e",
+      "grid_limit_kw": 600.0,
+      "pairs": 24,
+      "both_feasible": 22
+    }
+  ],
+  "files_hashed": 168,
+  "commit": "9efc097165f3909cae6055bc184035b26b9d73ed",
+  "limitations": [
+    "Seed variability is conditional on the same evaluation traces, not independent site samples.",
+    "No inferential confidence intervals or significance claims from small seed counts or dependent scenarios.",
+    "Paired coverage excludes infeasible costs; reliability failures retained.",
+    "Hashes identify inputs and code but do not establish licensing or independent validation."
+  ]
+}
