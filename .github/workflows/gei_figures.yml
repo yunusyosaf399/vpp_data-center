@@ -1,0 +1,66 @@
+name: GEI publication figures
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/gei_figures.py
+      - .github/workflows/gei_figures.yml
+permissions:
+  contents: write
+concurrency:
+  group: gei-publication-figures
+  cancel-in-progress: false
+jobs:
+  figures:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 8a7526f548bb09a0136576e3dca831c9fef17e82
+          path: frozen
+          lfs: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /runs/47480627524-1/manifest.json
+            /runs/47480627524-1/exp02a/node_gpu_metrics.csv
+            /runs/47480627524-1/exp07b/timeseries_B200_llm75_600.csv.gz
+            /runs/47480627524-1/exp09/summary.json
+            /runs/47480627524-1/exp10b/summary.json
+            /runs/47480627524-1/exp10c/summary.json
+            /runs/47480627524-1/exp10d/summary.json
+            /runs/47480627524-1/exp10e/summary.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 matplotlib==3.10.3 pillow==11.2.1
+      - name: Render and validate figures
+        run: python scripts/gei_figures.py --archive frozen/runs/47480627524-1 --out "$RUNNER_TEMP/gei-figures"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gei-figures-47480627524-1
+          path: ${{ runner.temp }}/gei-figures/
+          if-no-files-found: error
+      - name: Preserve figure package on publication branch
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin gei-publication >/dev/null; then
+            git fetch --depth=1 origin gei-publication
+            git switch -c gei-publication FETCH_HEAD
+          else
+            git switch -c gei-publication
+          fi
+          dest=manuscript/gei/figures/47480627524-1
+          mkdir -p "$dest"
+          cp -a "$RUNNER_TEMP/gei-figures/." "$dest/"
+          git add -f "$dest"
+          if ! git diff --cached --quiet; then
+            git commit -m "Archive GEI figures from frozen run 47480627524-1"
+            git push origin HEAD:gei-publication
+          fi
