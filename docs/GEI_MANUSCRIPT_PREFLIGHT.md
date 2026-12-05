@@ -1,0 +1,32 @@
+# GEI manuscript preflight — 5 December 2026
+Status: first anonymous scientific text draft, NOT submission-ready. No experiment reruns or new claims. Draft and tables in docs to avoid triggering simulation CI on editorial edits.
+
+## Immutable evidence and figures
+- Scientific archive: https://github.com/yunusyosaf399/vpp_data-center/tree/8a7526f548bb09a0136576e3dca831c9fef17e82/runs/47480627524-1 ; workflow 47480627524; source 9efc097165f3909cae6055bc184035b26b9d73ed.
+- Polished artwork: https://github.com/yunusyosaf399/vpp_data-center/tree/206606c5dd32f8a5a47078aee990ae93c19bcdaf/manuscript/gei/figures/47480627524-1 ; workflow 47510718643; 8 figures, 32 format exports.
+- Fig01_system: section 2.3; Fig02_gpu_sessions: section 2.1; Fig03_controller_comparison: section 4.1; Fig04_dispatch: section 4.1; Fig05_grid_tradeoffs: section 4.2; Fig06_benchmark: section 4.3; Fig07_compound_stress: section 4.4; Fig08_later_period: section 4.5. Use published caption and manifest files in this directory.
+- Source numerical tables: exp02a/summary.json, exp09/controller_comparison.csv and aggregate_comparison.csv, exp10d/summary.json. Derived percentage changes use unrounded values.
+- Main draft: GEI_MANUSCRIPT_DRAFT.md. Tables: GEI_MANUSCRIPT_TABLES.md. This is not yet a Word submission file.
+
+## Blocking source rights
+On 2026-12-05, Figshare https://doi.org/10.6084/m9.figshare.31654879 lists CC BY 4.0 and authors Ahmed Abdelaziz Elsayed, Abdullah Azhar Al-Obaidi, Hany E. Z. Farag. The upstream repository https://github.com/Ahmed-Elsayed95/High-resolution-AI-Data-Center-Training-Workloads-Dataset explicitly states CC BY-NC-ND 4.0. The journal article DOI https://doi.org/10.1038/s41597-026-07496-6 is now published and should replace the preprint-only citation. Verify exact dataset version and bytes, clarify permission to share derived material and source data, and review existing public raw-data copies with the authors. Do not presume permission or delete repository contents without author decision. SMARD wholesale price rights also need confirmation (https://www.smard.de/en/datennutzung).
+A new potentially relevant independent source surfaced in the publisher search: Measurement of generative AI workload power profiles for whole-facility data center infrastructure planning, https://www.sciencedirect.com/science/article/pii/S2666792426000594 ; associated dataset DOI 10.7799/3025227. This is a candidate for independent workload sensitivity, not used in frozen results. Verify compatibility, license, units, workload scale and coverage before using. Do not infer independently measured validation from its existence.
+
+## Editorial checklist
+- [x] Frozen evidence identified; final simulation and figure workflows checked successful.
+- [x] Anonymous narrative, abstract, equations, main results, limitations and working references drafted.
+- [x] Main figure placements and numerical tables mapped to immutable archive.
+- [ ] Full-text literature appraisal and verified complete author/title/volume/pages/DOI metadata; add algorithm references.
+- [ ] Reconcile data rights and author-approved data availability; confirm review anonymity implications of public repository links.
+- [ ] Actual publisher Word template, editable equation/table formatting, figure insertion, font embedding and page-level visual inspection.
+- [ ] Confirm target journal latest submission requirements: https://www.keaipublishing.com/en/journals/global-energy-interconnection/guide-for-authors/ . Word template and length guidance require final verification.
+- [ ] Separate author title page, affiliation, correspondence, CRediT, funding and conflicts; no invented values. Prepare cover letter and applicable AI-use disclosure accurately describing actual assistance, reviewed by authors.
+- [ ] Confirm manuscript scope with supervisor; no first/novelty or field-validation claims. Decide whether further independent and ramp-aware experiments are required before submission.
+- [ ] Explicit author approval; no submission performed.
+
+## Highlights candidates (author review)
+- GPU measurements inform four synthetic data-center load scenarios.
+- Coordinated workload deferral reduces modeled cost at 600 kW.
+- Cost savings coincide with higher quarter-hour grid-import ramps.
+- Reduced aggregate shortage does not ensure case-level feasibility.
+- Compound stresses reveal limitations of cost-oriented dispatch.
