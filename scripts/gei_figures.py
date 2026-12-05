@@ -105,11 +105,12 @@ def main():
     t=pd.read_csv(read("exp07b/timeseries_B200_llm75_600.csv.gz"))
     t=t[(t.flex_fraction==.3)&(t.deadline_hours==4)].sort_values("utc_start").iloc[:192]
     assert len(t)==192 and t.unserved_kw.max()<1e-6
-    h=np.arange(len(t))*.25
+    h=np.arange(len(t)+1)*.25
+    def interval(v): return np.r_[v.to_numpy(),v.iloc[-1]]
     fig,axs=plt.subplots(3,1,figsize=(7,5.3),sharex=True,layout="constrained")
-    axs[0].step(h,t.original_it_kw,where="post",color=BLUE,label="Original IT",lw=1);axs[0].step(h,t.scheduled_it_kw,where="post",color=ORANGE,label="Scheduled IT",lw=1);axs[0].legend(ncol=2,frameon=False);axs[0].set_ylabel("IT power (kW)");panel(axs[0],"a","Workload")
-    axs[1].step(h,t.facility_kw,where="post",color=GRAY,label="Facility demand",lw=1);axs[1].step(h,t.grid_import_kw,where="post",color=BLUE,label="Grid import",lw=1);axs[1].axhline(600,color=ORANGE,ls="--",lw=.8,label="Grid limit");axs[1].legend(ncol=3,frameon=False);axs[1].set_ylabel("Power (kW)");panel(axs[1],"b","Electrical operation")
-    axs[2].step(h,t.soc_end_kwh,where="post",color=TEAL,label="Stored energy",lw=1);axs[2].set(ylabel="Stored energy (kWh)",xlabel="Hours from evaluation start",xlim=(0,48));panel(axs[2],"c","Battery state")
+    axs[0].step(h,interval(t.original_it_kw),where="post",color=BLUE,label="Original IT",lw=1);axs[0].step(h,interval(t.scheduled_it_kw),where="post",color=ORANGE,label="Scheduled IT",lw=1);axs[0].set_ylim(0,480);axs[0].legend(ncol=2,frameon=False,loc="upper right");axs[0].set_ylabel("IT power (kW)");panel(axs[0],"a","Workload")
+    axs[1].step(h,interval(t.facility_kw),where="post",color=GRAY,label="Facility demand",lw=1);axs[1].step(h,interval(t.grid_import_kw),where="post",color=BLUE,label="Grid import",lw=1);axs[1].axhline(600,color=ORANGE,ls="--",lw=.8,label="Grid limit");axs[1].set_ylim(0,720);axs[1].legend(ncol=3,frameon=False,loc="upper right");axs[1].set_ylabel("Power (kW)");panel(axs[1],"b","Electrical operation")
+    axs[2].plot(h,np.r_[t.soc_start_kwh.iloc[0],t.soc_end_kwh.to_numpy()],color=TEAL,label="Stored energy",lw=1);axs[2].set(ylabel="Stored energy (kWh)",xlabel="Hours from evaluation start",xlim=(0,48));panel(axs[2],"c","Battery state")
     save(fig,"Fig04_dispatch","First 48 h of the 73-day evaluation, B200 75% LLM, 600 kW, 30% flexible IT and 4 h deadline. Window chosen by fixed position, not best performance. Requested facility demand and grid import are shown alongside IT scheduling and stored battery energy.")
     # Figure 5: grid tradeoffs matched by case.
     d=load("exp10d");g=d[d.grid_limit_kw==600]
@@ -118,7 +119,7 @@ def main():
     fig,axs=plt.subplots(2,2,figsize=(7,5),layout="constrained");x=np.arange(4)
     for ax,letter,col,lab,title,scale in zip(axs.flat,"abcd",["peak_grid_kw","ramp_abs_p95_kw_h","battery_efc","pv_utilization_fraction"],["Peak import (kW)","Absolute ramp P95 (kW/h)","Equivalent full cycles","Noncurtailed PV (%)"],["Peak demand","Grid variability","Battery cycling","PV utilization"],[1,1,1,100]):
         pair(ax,x,fixed[col]*scale,flex[col]*scale,lab);panel(ax,letter,title)
-    axs[0,0].legend(frameon=False,ncol=2,loc="upper left")
+    axs[0,0].set_ylim(0,740);axs[0,0].legend(frameon=False,ncol=2,loc="upper left")
     save(fig,"Fig05_grid_tradeoffs","Matched feasible fixed and 30%/4 h flexible cases at 600 kW. Ramps are calculated from successive 15-min averages. PV utilization is noncurtailed generation, not evidence of renewable battery discharge. All four alternatives show higher P95 ramps with flexible operation.")
     # Figure 6: expanded feasible-set benchmark, explicit failure marks.
     b=load("exp10c");fig,axs=plt.subplots(1,2,figsize=(7,3.5),sharey=True,layout="constrained")
@@ -140,14 +141,14 @@ def main():
         pair(axs[0,k],x,q[0].shortage,q[1].shortage,"Unserved energy (MWh)",sl);panel(axs[0,k],"ab"[k],f"{lim} kW reference")
         pair(axs[1,k],x,q[0].feasible,q[1].feasible,"Feasible cases (of 4)",sl);axs[1,k].set_ylim(0,4.4);axs[1,k].set_yticks(range(5));panel(axs[1,k],"cd"[k],f"{lim} kW reference")
     axs[0,0].legend(frameon=False,ncol=2)
-    save(fig,"Fig07_compound_stress","Aggregate shortage and feasible case counts for six deterministic stress environments, fixed and flexible control. The grid ratings identify reference regimes; actual capacity is reduced in Grid and Severe. Cost comparisons are confined to jointly feasible pairs and tabulated separately.")
+    save(fig,"Fig07_compound_stress","Aggregate shortage and feasible case counts for six deterministic stress environments, fixed and flexible control. Ref. = reference; Under/Over = forecast biases; Hot/PV = hot and low PV; Grid = grid and forecast stress; Severe = compound stress. Grid ratings identify reference regimes; actual capacity is reduced in Grid and Severe. Panels (a) and (b) have different scales. Cost comparisons are confined to jointly feasible pairs and tabulated separately.")
     # Figure 8: later-price replay, modified forecast protocol.
     d=load("exp10b");fig,axs=plt.subplots(1,2,figsize=(7,3.3),layout="constrained");x=np.arange(4)
     g=d[d.grid_limit_kw==600];f=g[g.flex_fraction==0].set_index("case").loc[CASES];v=g[g.flex_fraction>0].set_index("case").loc[CASES]
     pair(axs[0],x,f.objective_eur/1000,v.objective_eur/1000,"Objective (kEUR)");panel(axs[0],"a","600 kW: all feasible")
     g=d[d.grid_limit_kw==350];f=g[g.flex_fraction==0].set_index("case").loc[CASES];v=g[g.flex_fraction>0].set_index("case").loc[CASES]
     pair(axs[1],x,f.unserved_mwh*1000,v.unserved_mwh*1000,"Unserved energy (kWh)");panel(axs[1],"b","350 kW: 2/4 vs 1/4 feasible")
-    axs[0].legend(frameon=False,ncol=2)
+    axs[0].set_ylim(0,10.5);axs[0].legend(frameon=False,ncol=2,loc="upper right")
     save(fig,"Fig08_later_period","Five-day later SMARD price replay, 22–27 November 2026 UTC. Daily instead of weekly IT persistence is used due to missing price observations. Synthetic demand derives from the same empirical session library; no independent measured facility validation.")
     assert len(produced)==32
     (out/"captions.md").write_text("# Main manuscript figures\n\n"+ "\n\n".join(f"**{n[:5]}.** {c}" for n,c in caps.items())+"\n",encoding="utf-8")
