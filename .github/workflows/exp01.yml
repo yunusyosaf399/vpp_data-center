@@ -64,6 +64,8 @@ jobs:
         run: python -m experiments.exp09
       - name: Run EXP10a
         run: python -m experiments.exp10a
+      - name: Run EXP10d
+        run: python -m experiments.exp10d
       - name: Run EXP10b
         run: python -m experiments.exp10b
       - name: Run EXP10c
@@ -252,6 +254,11 @@ jobs:
         with:
           name: exp10c-results
           path: results/exp10c/
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: exp10d-results
+          path: results/exp10d/
           if-no-files-found: error
   archive:
     name: Permanent manuscript results archive
