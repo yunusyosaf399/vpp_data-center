@@ -1,0 +1,20 @@
+# GEI frozen experimental evidence — 2026-12-05
+
+Canonical run: 47480627524, attempt 1; both characterize and permanent archive jobs successful.
+Source commit: 9efc097165f3909cae6055bc184035b26b9d73ed.
+Archive commit: 8a7526f548bb09a0136576e3dca831c9fef17e82.
+Immutable reference: https://github.com/yunusyosaf399/vpp_data-center/tree/8a7526f548bb09a0136576e3dca831c9fef17e82/runs/47480627524-1
+Use this run consistently, not a mixture of reruns. This is a freeze of exploratory evidence, not certification of independent validation.
+
+## Verified numerical findings
+- EXP09, 600 kW, aggregate across four distinct modeled workloads (not a simultaneous fleet): price rule EUR 118069.48; causal joint fixed EUR 113092.75; joint flexible EUR 105117.36; MPC EUR 111110.38; SAC EUR 125468.39; Q-learning EUR 141529.05. All four feasible for each listed method. Joint flexible saves 10.97% versus price rule and 7.05% versus joint fixed.
+- EXP09, 350 kW: joint flexible 2/4 feasible, aggregate unserved 0.0630544 MWh vs price rule 3/4 feasible and 0.343052 MWh. Do not equate lower aggregate shortage with higher feasibility. No total feasible cost comparison.
+- EXP10a: 48 audited scenarios; 34 feasible. Maximum bus residual 1.99e-13 kW, SOC residual 1.49e-13 kWh, queue residual 3.78e-12 kWh, terminal SOC error zero. Thermal residual recorded, not independently recomputed.
+- EXP10b: 16 scenarios, five days (480 intervals), 2026-11-22 23:00 to 2026-11-27 22:45 UTC interval starts. Modified daily IT persistence due to 96 invalid prices out of 1056; no imputation. At 600 kW fixed/flex both 4/4 feasible, EUR 24824.40 vs 24355.39 (1.89% saving). At 350 kW fixed 2/4, flex 1/4 feasible; aggregate unserved 0.776794 vs 0.684040 MWh. Same empirical session library and synthetic workload/weather/PV; not independent site validation.
+- EXP10c: all eight MILP incumbents valid, gaps <=0.5%, eight optimal LP relaxations. At 600 kW aggregate LP lower bound EUR 83224.06, MILP EUR 83467.25, causal flexible EUR 105117.36. Optimized cooling to 27 C expands feasible set relative to causal thermostat at 24 C; do not attribute difference solely to perfect foresight. At 350 kW MILP all four feasible, causal two; aggregate MILP EUR 92250.33. No claim of identical thermal policy.
+- EXP10d: for 600 kW matched fixed vs 30%/4h flexible, each of four workloads has higher 95th percentile absolute ramp; peak increases in three and unchanged in one. Mean noncurtailed PV fraction 94.21% vs 94.07%; summed EFC 294.64 vs 254.30, shifted IT energy 163.96 MWh across four alternatives. Economic improvement is not grid peak shaving. 27/40 pairs jointly feasible overall; no benefit estimates from infeasible pairs.
+- EXP10e: 68/96 feasible, 32/48 jointly feasible pairs, all 32 lower flexible cost. 600 kW severe case: fixed 4/4 feasible vs flexible 3/4, shortage 0.515821 MWh in B200_llm75. 350 kW severe: both 1/4 feasible, summed shortages fixed 60.5724 vs flexible 62.2064 MWh. Deterministic engineering stresses, not probability estimates.
+- EXP10f: 168 files hashed; Q-learning 21/24 and SAC 35/40 feasible seed-case evaluations; all seeds fail B200_llm75 at 350 kW. Seed statistics conditional on shared traces, no inferential significance claims.
+
+## Remaining publication gates
+Verify GPU source citation, license and data availability; inspect actual figures and table formatting; verify literature and novelty; retain exact dependency manifest and all seeds. No measured facility validation, no network simulation, no ancillary services or emissions claims. Fluid workload is not job-level performance; shortage invalidates delivered service and modeled thermal safety. Original 73-day test reused, selected configurations retrospective. The short later price replay is not prospective blind validation. The MILP thermal policy differs. Manuscript must foreground cost/reliability/ramping tradeoffs rather than claim universal improvement. Author information and declarations must be confirmed before submission.
