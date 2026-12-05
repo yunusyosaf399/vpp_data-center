@@ -17,7 +17,7 @@ def main():
     # Select the longest contiguous valid whole-day segment; never impute prices.
     valid=price.notna().to_numpy(); edges=np.flatnonzero(np.diff(np.r_[False,valid,False]))
     segments=list(zip(edges[::2],edges[1::2])); segments.sort(key=lambda z:z[1]-z[0],reverse=True)
-    if not segments or segments[0][1]-segments[0][0]<8*96:
+    if not segments or segments[0][1]-segments[0][0]<3*96:
         raise ValueError(f'Insufficient contiguous prices: rows={len(ix)}, valid={valid.sum()}, segments={segments}')
     left,right=segments[0];right=left+((right-left)//96)*96
     ix=ix[left:right];price=price.iloc[left:right].reset_index(drop=True)
@@ -30,18 +30,18 @@ def main():
     # Rotate session ordering to avoid replaying the identical original draw sequence.
     lib=lib.sample(frac=1,random_state=20261203).reset_index(drop=True)
     synth,_=scenarios(m,lib)
-    start=7*96;rows=[]
+    start=96;rows=[]
     for case,d in synth.groupby("case"):
         d=d.reset_index(drop=True)
         thermal,_=simulate(d,ix,dict(name="reference",ambient_offset_c=0.,c_kwh_k=40.,ua_kw_k=2.,cap_kw_th=600.))
         cap=float(old[old.case==case].sort_values("utc_start").it_kw_assumed.iloc[:VAL].max())
         for lim in (350.,600.):
             for frac,h in [(0.,1),(.1,2) if lim==350 else (.3,4)]:
-                s,f=run(thermal,dict(CFG,grid_import_kw=lim),frac,int(h/DT),start_index=start,capacity_ceiling=cap)
+                s,f=run(thermal,dict(CFG,grid_import_kw=lim),frac,int(h/DT),start_index=start,capacity_ceiling=cap,it_lag=96)
                 s.update(case=case,grid_limit_kw=lim,flex_fraction=frac,deadline_hours=h,intervals=len(f))
                 rows.append(s);f.to_csv(OUT/f"ts_{case}_{int(lim)}_{frac}.csv.gz",index=False,compression="gzip")
     a=pd.DataFrame(rows);a.to_csv(OUT/"external_price_replay.csv",index=False)
-    (OUT/"summary.json").write_text(json.dumps({"results":rows,"price_file":p.name,"sha256":sha256(p),"warmup_intervals":start,"evaluation_first":str(ix[start]),"evaluation_last":str(ix[-1]),"limitations":["Later nonoverlapping SMARD market price file already present in repository; not prospectively blinded.","Seven days of history for persistence forecasts; evaluation length determined by contiguous valid whole-day price coverage; terminal 24h policy retained.","Synthetic workload from same measured session library, reordered deterministically; synthetic ambient and PV.","No independent measured facility load or weather validation; no claim of external site generalization.","Fixed controller settings from earlier exploratory evaluation."]},indent=2,allow_nan=False))
+    (OUT/"summary.json").write_text(json.dumps({"results":rows,"price_file":p.name,"sha256":sha256(p),"warmup_intervals":start,"evaluation_first":str(ix[start]),"evaluation_last":str(ix[-1]),"limitations":["Later nonoverlapping SMARD market price file already present in repository; not prospectively blinded.","One day of history for both price and IT persistence forecasts; modified forecast protocol due to missing market data; evaluation length determined by contiguous valid whole-day coverage; terminal 24h policy retained.","Synthetic workload from same measured session library, reordered deterministically; synthetic ambient and PV.","No independent measured facility load or weather validation; no claim of external site generalization.","Fixed controller settings from earlier exploratory evaluation."]},indent=2,allow_nan=False))
     fig,axs=plt.subplots(2,2,figsize=(7,5),layout="constrained")
     for ax,(case,g) in zip(axs.flat,a.groupby("case")):
         ax.bar(np.arange(len(g)),g.unserved_mwh*1000);ax.set(title=case,ylabel="Unserved energy (kWh)",xticks=np.arange(len(g)),xticklabels=[f"{l:g} / {f:.0%}" for l,f in zip(g.grid_limit_kw,g.flex_fraction)])
