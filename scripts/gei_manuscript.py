@@ -81,6 +81,7 @@ refs=[
 source="% "+title+"\n\n"+body+"\n\n## References\n\n"+"\n\n".join(f"[{i}] {r}" for i,r in enumerate(refs,1))+"\n"
 # Declarations are separate, not invented in the anonymous document.
 supp="# Supplementary numerical tables\n\n"+tables[tables.index("## Supplementary Table S1"):tables.index("These working tables")]
+supp=re.sub(r"(?m)^(Source: .+)$",r"\1\n",supp)
 def build(md,name,main=False):
     tmp=out/(name+".md");tmp.write_text(md,encoding="utf-8")
     target=out/(name+".docx")
@@ -123,7 +124,7 @@ def build(md,name,main=False):
         if txt.startswith("Table ") or txt.startswith("Supplementary Table "):
             p.paragraph_format.keep_with_next=True;p.paragraph_format.keep_together=True
         if re.match(r"^\[\d+\]",txt):
-            p.paragraph_format.left_indent=Inches(.28);p.paragraph_format.first_line_indent=Inches(-.28);p.paragraph_format.keep_together=True
+            p.paragraph_format.left_indent=Inches(.28);p.paragraph_format.first_line_indent=Inches(-.28);p.paragraph_format.keep_together=True;p.paragraph_format.space_after=Pt(2);p.paragraph_format.line_spacing=1.0
             for rr in p.runs:rr.font.size=Pt(10)
     for t in doc.tables:
         t.alignment=WD_TABLE_ALIGNMENT.CENTER
@@ -145,6 +146,8 @@ with zipfile.ZipFile(a) as z:
     x=etree.fromstring(z.read("word/document.xml"));ns={"w":"http://schemas.openxmlformats.org/wordprocessingml/2006/main","m":"http://schemas.openxmlformats.org/officeDocument/2006/math","wp":"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"}
     checks={"figures":len(x.xpath("//wp:inline",namespaces=ns)),"tables":len(x.xpath("//w:tbl",namespaces=ns)),"editable_equations":len(x.xpath("//m:oMath",namespaces=ns))}
 assert checks=={"figures":8,"tables":3,"editable_equations":7},checks
+assert len(Document(b).tables)==2,"Supplementary tables were not parsed"
+checks["supplementary_tables"]=2
 review=("# Word assembly review — author draft\n\n"
 "Frozen run 47480627524-1; artwork commit 206606c5dd32f8a5a47078aee990ae93c19bcdaf. "
 "All eight embedded PNG hashes verified against figure manifest; no simulations changed. "
