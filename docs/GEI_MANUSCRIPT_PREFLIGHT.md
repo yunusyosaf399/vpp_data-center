@@ -34,3 +34,6 @@ A new potentially relevant independent source surfaced in the publisher search: 
 
 ## Update 6 December 2026
 Word v0.1 was built, rendered and archived successfully in workflow 47613061038. Draft v0.2 adds methodological detail and AI disclosure. Targeted reference audit: GEI_REFERENCE_APPRAISAL.md. Separate editable cover letter, highlights, title page, declarations and unsent rights requests are built from docs/gei_submission. No author facts or signatures invented. Full-text appraisal and rights clearance remain open. Final author review and template check remain required.
+
+## Version 0.3 revision
+EXP11a/b/c successfully archived; see EXP11a_RESULTS_REVIEW.md, EXP11b_RESULTS_REVIEW.md and EXP11c_RESULTS_REVIEW.md. Main draft updated with corrected oracle, fixed-capacity grid-aware methodology, delivery-day information ablation, frozen-policy robustness, two additional tables, corrected Fig. 6 and new Figs. 9–10. Build verifies every embedded PNG hash against original/revision manifests. Original figures other than Fig. 6 retain historical comparison scope; new figures in original PDF/PNG/TIFF revision archives. Cover and highlights updated. Full text literature appraisal, rights, publisher template, independent measured workload/weather/market validation, author approval and page-level review of new build remain open. No submission.

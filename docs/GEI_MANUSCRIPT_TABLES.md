@@ -1,5 +1,5 @@
 # GEI manuscript working tables
-All values are from frozen run 47480627524-1, immutable archive commit 8a7526f548bb09a0136576e3dca831c9fef17e82. Round for presentation only. Four workload cases are alternatives, not a simultaneous fleet.
+Tables 1–3 and S1–S2 are historical frozen run 47480627524-1 (archive 8a7526f548bb09a0136576e3dca831c9fef17e82); Tables 4–5 are EXP11b and EXP11c revised experiments. Round for presentation only. Four workload cases are alternatives, not a simultaneous fleet.
 
 ## Table 1. Median session-mean GPU power by measured hardware and workload
 Source: exp02a/summary.json, gpu_summary. Eight GPU channels summed; CPU power unavailable.
@@ -28,6 +28,22 @@ Source: exp10d/summary.json, results. Fixed vs 30%/4 h, all jointly feasible.
 | H100 / 75% | 515.99 | 600.00 | 999.77 | 1308.24 | 74.22 | 65.39 |
 | B200 / 25% | 525.01 | 600.00 | 999.97 | 1447.15 | 76.46 | 66.99 |
 | B200 / 75% | 600.00 | 600.00 | 1000.51 | 1702.89 | 81.12 | 71.63 |
+
+## Table 4. Revised 600 kW 73-day comparison with 30%/4 h flexible setting
+Source: EXP11b run 47619719920-1 summary.json; all four workloads feasible per row; costs summed, ramp averaged.
+| Controller | Cost (EUR) | Mean P95 ramp (kW/h) | Feasible |
+|---|---:|---:|---:|
+| Delivery-day cost-only, fixed IT | 109,430.51 | 770.48 | 4/4 |
+| Delivery-day cost-only, flexible IT | 97,091.32 | 1,426.91 | 4/4 |
+| Selected ramp-aware, flexible IT | 100,254.66 | 326.48 | 4/4 |
+
+## Table 5. Robustness at 350 kW, 24 synthetic realizations per row
+Source: EXP11c run 47626671761-1 summary.json; 28-day evaluation.
+| Flexibility | Cost-only feasible | Ramp-aware feasible | Cost-only shortage (MWh) | Ramp-aware shortage (MWh) |
+|---|---:|---:|---:|---:|
+| 0% | 24/24 | 24/24 | 0 | 0 |
+| 10%/2 h | 10/24 | 24/24 | 0.319822 | 0 |
+| 30%/4 h | 0/24 | 22/24 | 1.598647 | 0.006910 |
 
 ## Supplementary Table S1. 350 kW matched joint service outcomes
 Source: exp09/controller_comparison.csv. Flexible setting 10%/2 h.

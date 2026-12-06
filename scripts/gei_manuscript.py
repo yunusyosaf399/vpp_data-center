@@ -12,6 +12,7 @@ from PIL import Image
 P=argparse.ArgumentParser()
 P.add_argument("--figures",type=Path,required=True)
 P.add_argument("--out",type=Path,required=True)
+P.add_argument("--revisions",type=Path,required=True)
 args=P.parse_args()
 out=args.out.resolve();out.mkdir(parents=True,exist_ok=True)
 fig=args.figures.resolve()
@@ -26,6 +27,23 @@ caps={int(n):s for n,s in re.findall(r"\*\*Fig(\d+)\.\*\* (.+)",(fig/"captions.m
 assert len(caps)==8
 names={int(x.name[3:5]):x for x in fig.glob("Fig*.png")}
 assert len(names)==8
+revision_specs={
+    6:("exp11a","47618045687-1","exp11a_corrected_benchmark","Corrected expanded and matched-thermostat perfect-foresight incumbents versus historical causal flexible dispatch. N/A denotes unavailable feasible cost, including the infeasible matched B200 75% LLM case at 350 kW. Original dynamic-capacity settings."),
+    9:("exp11b","47619719920-1","exp11b_cost_ramp_tradeoff","Revised 600 kW 30%/4 h cost–ramp trade-offs among predefined feasible policies; diamond indicates validation-selected ramp policy. All values use the common 440 kW IT capacity."),
+    10:("exp11c","47626671761-1","exp11c_robust_tradeoff","Paired cost and P95 import-ramp changes at 600 kW with 30%/4 h flexibility across new synthetic workload realizations, relative to matched flexible cost-only and fixed-IT cost-only references. Shared market period.")
+}
+revision_sources={}
+for n,(exp,run,stem,caption) in revision_specs.items():
+    root=args.revisions.resolve()/exp/run
+    manifest=json.loads((root/"manifest.json").read_text())
+    assert str(manifest["workflow_run_id"])==run.split("-")[0]
+    assert manifest["frozen_archive_commit"]==mf["archive_commit"]
+    f=root/(stem+".png"); rec=next(x for x in manifest["files"] if x["path"]==f.name)
+    assert hashlib.sha256(f.read_bytes()).hexdigest()==rec["sha256"] and f.stat().st_size==rec["bytes"]
+    assert min(Image.open(f).info["dpi"])>=599
+    names[n]=f;caps[n]=caption
+    revision_sources[exp]={"run":run,"source_commit":manifest["source_commit"],"figure_sha256":rec["sha256"]}
+assert len(names)==len(caps)==10
 draft=Path("docs/GEI_MANUSCRIPT_DRAFT.md").read_text()
 tables=Path("docs/GEI_MANUSCRIPT_TABLES.md").read_text()
 title=draft.splitlines()[0][2:]
@@ -41,7 +59,8 @@ r"P_{\mathrm{fac},t}=1.05P_{\mathrm{IT},t}+\frac{Q_t}{\mathrm{COP}_t}",
 r"v_t+g_t+d_t=P_{\mathrm{fac},t}-u_t+c_t+k_t",
 r"E_{t+1}=E_t+\Delta t\left(\eta_c c_t-\frac{d_t}{\eta_d}\right)",
 r"J=\sum_t\frac{\Delta t}{1000}\left(\lambda_t g_t+w\frac{d_t}{\eta_d}\right)",
-r"P_{\mathrm{IT},t}=(1-f)P^0_{\mathrm{IT},t}+\frac{X_t}{\Delta t}"]
+r"P_{\mathrm{IT},t}=(1-f)P^0_{\mathrm{IT},t}+\frac{X_t}{\Delta t}",
+r"J_{\mathrm{plan}}=J+\Pi_{\mathrm{shortage}}+\alpha\sum_i R_i+\beta\sum_i P_i+\gamma\sum_i S_i+\epsilon_{\mathrm{tie}}"]
 for n,eq in enumerate(eqs,1):
     body,nsub=re.subn(r"(?m)^.+?    \("+str(n)+r"\)$",lambda m:"$$"+eq+r"\qquad ("+str(n)+")$$",body)
     assert nsub==1,(n,nsub)
@@ -60,6 +79,8 @@ body=body.replace("27 of 40 pairs meet feasibility in both variants.","27 of 40 
 body=body.replace("imperfect forecasts or algorithmic quality.","imperfect forecasts or algorithmic quality."+figure(6))
 body=body.replace("under the assumed joint perturbations.","under the assumed joint perturbations."+figure(7))
 body=body.replace("the replay was not prospectively blinded.","the replay was not prospectively blinded."+figure(8))
+body=body.replace("comparisons here are internal to the revised experiment.","comparisons here are internal to the revised experiment."+table(4)+figure(9))
+body=body.replace("The results quantify conditional variability across new synthetic traces, not a probability of field success.","The results quantify conditional variability across new synthetic traces, not a probability of field success."+table(5)+figure(10))
 # Publisher records checked 6 December 2026. Use available-online status instead
 # of inventing final page numbers for articles in press.
 refs=[
@@ -147,12 +168,12 @@ from lxml import etree
 with zipfile.ZipFile(a) as z:
     x=etree.fromstring(z.read("word/document.xml"));ns={"w":"http://schemas.openxmlformats.org/wordprocessingml/2006/main","m":"http://schemas.openxmlformats.org/officeDocument/2006/math","wp":"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"}
     checks={"figures":len(x.xpath("//wp:inline",namespaces=ns)),"tables":len(x.xpath("//w:tbl",namespaces=ns)),"editable_equations":len(x.xpath("//m:oMath",namespaces=ns))}
-assert checks=={"figures":8,"tables":3,"editable_equations":7},checks
+assert checks=={"figures":10,"tables":5,"editable_equations":8},checks
 assert len(Document(b).tables)==2,"Supplementary tables were not parsed"
 checks["supplementary_tables"]=2
 review=("# Word assembly review — author draft\n\n"
 "Frozen run 47480627524-1; artwork commit 206606c5dd32f8a5a47078aee990ae93c19bcdaf. "
-"All eight embedded PNG hashes verified against figure manifest; no simulations changed. "
+"Ten embedded PNG hashes verified against original and revision manifests; superseded original Fig. 6 replaced; no simulations changed. "
 "Single-column A4 native Word layout, editable OMML equations and tables. "
 "Official legacy Word template was not applied; final template conformity, page-level visual review and author approval required. "
 "Publisher title/DOI records and algorithm references checked 6 December 2026; full-text appraisal and final issue metadata remain pending. "
@@ -161,5 +182,5 @@ review=("# Word assembly review — author draft\n\n"
 "Keep identity-bearing repository links outside anonymized review copy.\n\n"
 "Structural checks: "+json.dumps(checks)+"\n")
 (out/"GEI_WORD_REVIEW.md").write_text(review)
-(out/"build_manifest.json").write_text(json.dumps({"run":mf["run"],"archive_commit":mf["archive_commit"],"figure_commit":"206606c5dd32f8a5a47078aee990ae93c19bcdaf","checks":checks,"files":{p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in out.glob("*.docx")}},indent=2))
+(out/"build_manifest.json").write_text(json.dumps({"run":mf["run"],"archive_commit":mf["archive_commit"],"figure_commit":"206606c5dd32f8a5a47078aee990ae93c19bcdaf","revision_sources":revision_sources,"checks":checks,"files":{p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in out.glob("*.docx")}},indent=2))
 print(checks)

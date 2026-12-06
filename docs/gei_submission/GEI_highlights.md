@@ -1,7 +1,7 @@
 # Research highlights
 
-- Measured GPU sessions inform four synthetic data center load scenarios.
-- Joint workload and battery control cuts modeled cost by 7.05% at 600 kW.
-- Cost savings coincide with higher quarter-hour import ramps in all cases.
-- Lower total shortage does not ensure more feasible cases at 350 kW.
-- Compound stresses expose reliability limits of cost-oriented control.
+- GPU measurements inform synthetic grid-interactive data center loads.
+- Ramp-aware scheduling cuts cost by 8.39% versus fixed IT at 600 kW.
+- Mean P95 import ramp falls 57.63% against fixed-IT cost-only control.
+- Both metrics improve in 21 of 24 new synthetic workload realizations.
+- Restricted-grid feasibility improves but remains conditional.

@@ -31,6 +31,19 @@ jobs:
             /manuscript/gei/figures/47480627524-1/*.png
             /manuscript/gei/figures/47480627524-1/captions.md
             /manuscript/gei/figures/47480627524-1/figure_manifest.json
+      - uses: actions/checkout@v4
+        with:
+          ref: research-results
+          path: revision-artwork
+          lfs: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /revisions/exp11a/47618045687-1/manifest.json
+            /revisions/exp11a/47618045687-1/exp11a_corrected_benchmark.png
+            /revisions/exp11b/47619719920-1/manifest.json
+            /revisions/exp11b/47619719920-1/exp11b_cost_ramp_tradeoff.png
+            /revisions/exp11c/47626671761-1/manifest.json
+            /revisions/exp11c/47626671761-1/exp11c_robust_tradeoff.png
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -38,7 +51,7 @@ jobs:
           command -v pandoc || (sudo apt-get update && sudo apt-get install -y pandoc)
           pip install python-docx==1.1.2 Pillow==11.2.1
       - name: Assemble Word and supplementary tables
-        run: python scripts/gei_manuscript.py --figures polished/manuscript/gei/figures/47480627524-1 --out "$RUNNER_TEMP/gei-word"
+        run: python scripts/gei_manuscript.py --figures polished/manuscript/gei/figures/47480627524-1 --revisions revision-artwork/revisions --out "$RUNNER_TEMP/gei-word"
       - uses: actions/upload-artifact@v4
         with:
           name: gei-word-review-draft
