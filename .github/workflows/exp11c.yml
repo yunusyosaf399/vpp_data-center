@@ -1,0 +1,76 @@
+name: EXP11c - frozen policy workload robustness
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/exp11c.py'
+      - 'scripts/test_exp11c.py'
+      - 'scripts/archive_exp11c.py'
+      - '.github/workflows/exp11c.yml'
+permissions:
+  contents: write
+concurrency:
+  group: research-results-revisions
+  cancel-in-progress: false
+jobs:
+  robustness:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 8a7526f548bb09a0136576e3dca831c9fef17e82
+          path: frozen
+          lfs: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /runs/47480627524-1/manifest.json
+            /runs/47480627524-1/exp02c/thermal_timeseries.csv.gz
+            /runs/47480627524-1/exp02b/session_energy_audit.csv
+      - uses: actions/checkout@v4
+        with:
+          ref: research-results
+          path: revision
+          lfs: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /revisions/exp11b/47619719920-1/manifest.json
+            /revisions/exp11b/47619719920-1/validation_selection.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 matplotlib==3.10.3 pytest==8.3.5 Pillow==11.2.1
+      - name: Workload reproducibility regression tests
+        run: python -m pytest -q scripts/test_exp11c.py
+      - name: Run frozen policy robustness scenarios
+        env:
+          OMP_NUM_THREADS: '1'
+          OPENBLAS_NUM_THREADS: '1'
+        run: python -m scripts.exp11c --archive frozen/runs/47480627524-1 --selection revision/revisions/exp11b/47619719920-1 --out "$RUNNER_TEMP/exp11c"
+      - name: Verify revision results
+        run: |
+          cp docs/exp11c.md "$RUNNER_TEMP/exp11c/methodology.md"
+          python scripts/archive_exp11c.py "$RUNNER_TEMP/exp11c"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: exp11c-results
+          path: ${{ runner.temp }}/exp11c/
+          if-no-files-found: warn
+      - name: Archive results permanently
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch --depth=1 origin research-results
+          git switch --detach FETCH_HEAD
+          dest="revisions/exp11c/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          test ! -e "$dest"
+          mkdir -p "$dest"
+          cp -a "$RUNNER_TEMP/exp11c/." "$dest/"
+          git add -f "$dest"
+          git commit -m "Archive EXP11c frozen policy robustness ${GITHUB_RUN_ID}"
+          git push origin HEAD:research-results
