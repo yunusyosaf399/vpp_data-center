@@ -1,0 +1,67 @@
+name: EXP11b - grid-aware workload and battery coordination
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/exp11b.py'
+      - 'scripts/test_exp11b.py'
+      - 'scripts/archive_exp11b.py'
+      - '.github/workflows/exp11b.yml'
+permissions:
+  contents: write
+concurrency:
+  group: research-results-revisions
+  cancel-in-progress: false
+jobs:
+  grid_aware:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 8a7526f548bb09a0136576e3dca831c9fef17e82
+          path: frozen
+          lfs: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /runs/47480627524-1/manifest.json
+            /runs/47480627524-1/exp02c/thermal_timeseries.csv.gz
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 matplotlib==3.10.3 pytest==8.3.5 Pillow==11.2.1
+      - name: Information vintage and grid-aware regression tests
+        run: python -m pytest -q scripts/test_exp11b.py
+      - name: Validate and test predeclared controllers
+        env:
+          OMP_NUM_THREADS: '1'
+          OPENBLAS_NUM_THREADS: '1'
+        run: python -m scripts.exp11b --archive frozen/runs/47480627524-1 --out "$RUNNER_TEMP/exp11b"
+      - name: Verify revision results
+        run: |
+          cp docs/exp11b.md "$RUNNER_TEMP/exp11b/methodology.md"
+          python scripts/archive_exp11b.py "$RUNNER_TEMP/exp11b"
+          cat "$RUNNER_TEMP/exp11b/validation_selection.json" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: exp11b-results
+          path: ${{ runner.temp }}/exp11b/
+          if-no-files-found: warn
+      - name: Archive results permanently
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch --depth=1 origin research-results
+          git switch --detach FETCH_HEAD
+          dest="revisions/exp11b/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          test ! -e "$dest"
+          mkdir -p "$dest"
+          cp -a "$RUNNER_TEMP/exp11b/." "$dest/"
+          git add -f "$dest"
+          git commit -m "Archive EXP11b grid-aware dispatch ${GITHUB_RUN_ID}"
+          git push origin HEAD:research-results
