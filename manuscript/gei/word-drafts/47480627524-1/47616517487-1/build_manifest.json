@@ -1,0 +1,20 @@
+{
+  "run": "47480627524-1",
+  "archive_commit": "8a7526f548bb09a0136576e3dca831c9fef17e82",
+  "figure_commit": "206606c5dd32f8a5a47078aee990ae93c19bcdaf",
+  "checks": {
+    "figures": 8,
+    "tables": 3,
+    "editable_equations": 7,
+    "supplementary_tables": 2
+  },
+  "files": {
+    "GEI_cover_letter.docx": "0333f75a3c78f7953d8bf21d6901652d3f385c5bb8741146722c92a70e4ecb6a",
+    "GEI_highlights.docx": "bed2cfec8f3b36f8270c371854d36b8c4dabce0c4d6c22bba7f82e3ee09d3a5b",
+    "GEI_anonymous_manuscript.docx": "648b22b767be4d3215fa610102d6be1b009081cb7738fc3850ce73326dff1017",
+    "GEI_title_page.docx": "d9f8a62f98f38db0b03eda0957939df6d74441c449ee980f6cea29457434a713",
+    "GEI_author_declarations.docx": "530fe7d609eadeafc3b8fb814ecadb8363e7c8b28a769a439279cfe7065fa1bf",
+    "GEI_rights_requests.docx": "ede2e6ca6e8c262149a560b8a9d98555fecf204b6fe00cc0665417be29a7ed89",
+    "GEI_supplementary_tables.docx": "f0f6103453fe58e1abc93cfd7e8d7f6cbdf7975bfea90b748115b2e0e6436729"
+  }
+}
