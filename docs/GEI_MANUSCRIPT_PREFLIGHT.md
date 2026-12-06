@@ -30,3 +30,7 @@ A new potentially relevant independent source surfaced in the publisher search: 
 - Cost savings coincide with higher quarter-hour grid-import ramps.
 - Reduced aggregate shortage does not ensure case-level feasibility.
 - Compound stresses reveal limitations of cost-oriented dispatch.
+
+
+## Update 6 December 2026
+Word v0.1 was built, rendered and archived successfully in workflow 47613061038. Draft v0.2 adds methodological detail and AI disclosure. Targeted reference audit: GEI_REFERENCE_APPRAISAL.md. Separate editable cover letter, highlights, title page, declarations and unsent rights requests are built from docs/gei_submission. No author facts or signatures invented. Full-text appraisal and rights clearance remain open. Final author review and template check remain required.

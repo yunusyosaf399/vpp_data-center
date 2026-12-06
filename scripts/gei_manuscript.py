@@ -75,7 +75,7 @@ refs=[
 "Elsayed AAE, Al-Obaidi AA, Farag HEZ. Characterization of high-resolution AI data center training workloads on single and multiple GPU nodes. Scientific Data 2026;13:1268. https://doi.org/10.1038/s41597-026-07496-6",
 "Elsayed AAE, Al-Obaidi AA, Farag HEZ. High-resolution-AI-Data-Center-Training-Workloads-Dataset. Figshare; 2026. https://doi.org/10.6084/m9.figshare.31654879",
 "Bundesnetzagentur | SMARD.de. Market data downloads: Germany/Luxembourg day-ahead prices. https://www.smard.de/en/downloadcenter/download-market-data/ (accessed 5 December 2026).",
-"Watkins CJCH, Dayan P. Q-learning. Machine Learning 1992;8:279–292. https://doi.org/10.1023/A:1022676722315",
+"Watkins CJCH, Dayan P. Technical note: Q-learning. Machine Learning 1992;8:279–292. https://doi.org/10.1023/A:1022676722315",
 "Haarnoja T, Zhou A, Abbeel P, Levine S. Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor. Proceedings of the 35th International Conference on Machine Learning. PMLR 2018;80:1861–1870. https://proceedings.mlr.press/v80/haarnoja18b.html"]
 # pandoc interprets bracket text as links only if a definition exists. Explicit paragraph numbers preserved.
 source="% "+title+"\n\n"+body+"\n\n## References\n\n"+"\n\n".join(f"[{i}] {r}" for i,r in enumerate(refs,1))+"\n"
@@ -102,7 +102,7 @@ def build(md,name,main=False):
     st=doc.styles["Title"];st.font.size=Pt(17);st.font.bold=True;st.paragraph_format.space_after=Pt(12)
     # Avoid title/subtitle metadata and personal properties.
     doc.core_properties.author="";doc.core_properties.last_modified_by="";doc.core_properties.title=title if main else "Supplementary numerical tables";doc.core_properties.comments=""
-    header=sec.header.paragraphs[0];header.text="Anonymous research manuscript • review draft" if main else "Supplementary tables • review draft";header.runs[0].font.size=Pt(9)
+    header=sec.header.paragraphs[0];header.text="Anonymous research manuscript • review draft" if main else name.replace("GEI_","").replace("_"," ").capitalize()+" • review draft";header.runs[0].font.size=Pt(9)
     footer=sec.footer.paragraphs[0];footer.alignment=WD_ALIGN_PARAGRAPH.CENTER
     r=footer.add_run();fld=OxmlElement("w:fldSimple");fld.set(qn("w:instr"),"PAGE");r._r.addnext(fld)
     for i,p in enumerate(doc.paragraphs):
@@ -140,6 +140,8 @@ def build(md,name,main=False):
     return target
 a=build(source,"GEI_anonymous_manuscript",True)
 b=build(supp,"GEI_supplementary_tables")
+for name in ("GEI_cover_letter","GEI_highlights","GEI_title_page","GEI_author_declarations","GEI_rights_requests"):
+    build(Path("docs/gei_submission",name+".md").read_text(encoding="utf-8"),name)
 import zipfile
 from lxml import etree
 with zipfile.ZipFile(a) as z:
@@ -155,7 +157,7 @@ review=("# Word assembly review — author draft\n\n"
 "Official legacy Word template was not applied; final template conformity, page-level visual review and author approval required. "
 "Publisher title/DOI records and algorithm references checked 6 December 2026; full-text appraisal and final issue metadata remain pending. "
 "GPU dataset/SMARD permissions unresolved; draft not cleared for external distribution or submission. "
-"Author title page, CRediT, funding, conflicts, data availability and AI disclosure require author verification. "
+"Cover letter, highlights, title-page template, author declarations and unsent rights requests generated separately. CRediT, funding, conflicts, data availability and AI disclosure require author verification. "
 "Keep identity-bearing repository links outside anonymized review copy.\n\n"
 "Structural checks: "+json.dumps(checks)+"\n")
 (out/"GEI_WORD_REVIEW.md").write_text(review)
