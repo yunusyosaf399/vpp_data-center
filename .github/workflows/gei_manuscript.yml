@@ -1,0 +1,58 @@
+name: GEI manuscript assembly
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/gei_manuscript.py'
+      - '.github/workflows/gei_manuscript.yml'
+      - 'docs/GEI_MANUSCRIPT_DRAFT.md'
+      - 'docs/GEI_MANUSCRIPT_TABLES.md'
+permissions:
+  contents: write
+concurrency:
+  group: gei-publication-manuscript
+  cancel-in-progress: false
+jobs:
+  manuscript:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 206606c5dd32f8a5a47078aee990ae93c19bcdaf
+          path: polished
+          lfs: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /manuscript/gei/figures/47480627524-1/*.png
+            /manuscript/gei/figures/47480627524-1/captions.md
+            /manuscript/gei/figures/47480627524-1/figure_manifest.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          command -v pandoc || (sudo apt-get update && sudo apt-get install -y pandoc)
+          pip install python-docx==1.1.2 Pillow==11.2.1
+      - name: Assemble Word and supplementary tables
+        run: python scripts/gei_manuscript.py --figures polished/manuscript/gei/figures/47480627524-1 --out "$RUNNER_TEMP/gei-word"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gei-word-review-draft
+          path: ${{ runner.temp }}/gei-word/
+          if-no-files-found: error
+      - name: Preserve versioned Word draft on publication branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch --depth=1 origin gei-publication
+          git switch -c gei-publication FETCH_HEAD
+          dest=manuscript/gei/word-drafts/47480627524-1/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}
+          mkdir -p "$dest"
+          cp -a "$RUNNER_TEMP/gei-word/." "$dest/"
+          git add -f "$dest"
+          git commit -m "Archive GEI Word review draft from frozen evidence"
+          git push origin HEAD:gei-publication

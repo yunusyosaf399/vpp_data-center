@@ -1,0 +1,160 @@
+#!/usr/bin/env python3
+"""Assemble anonymous review draft from immutable evidence; no simulation rerun."""
+import argparse, hashlib, json, re, subprocess
+from pathlib import Path
+from docx import Document
+from docx.shared import Inches, Pt, RGBColor
+from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.oxml import OxmlElement
+from docx.oxml.ns import qn
+from docx.enum.table import WD_TABLE_ALIGNMENT, WD_CELL_VERTICAL_ALIGNMENT
+from PIL import Image
+P=argparse.ArgumentParser()
+P.add_argument("--figures",type=Path,required=True)
+P.add_argument("--out",type=Path,required=True)
+args=P.parse_args()
+out=args.out.resolve();out.mkdir(parents=True,exist_ok=True)
+fig=args.figures.resolve()
+mf=json.loads((fig/"figure_manifest.json").read_text())
+assert mf["run"]=="47480627524-1" and mf["archive_commit"]=="8a7526f548bb09a0136576e3dca831c9fef17e82"
+for r in mf["outputs"]:
+    f=fig/r["path"]
+    if f.suffix==".png":
+        assert hashlib.sha256(f.read_bytes()).hexdigest()==r["sha256"]
+        assert min(Image.open(f).info["dpi"])>=599
+caps={int(n):s for n,s in re.findall(r"\*\*Fig(\d+)\.\*\* (.+)",(fig/"captions.md").read_text())}
+assert len(caps)==8
+names={int(x.name[3:5]):x for x in fig.glob("Fig*.png")}
+assert len(names)==8
+draft=Path("docs/GEI_MANUSCRIPT_DRAFT.md").read_text()
+tables=Path("docs/GEI_MANUSCRIPT_TABLES.md").read_text()
+title=draft.splitlines()[0][2:]
+body=draft[draft.index("## Abstract"):draft.index("## References — working DOI list")]
+# Explicitly correct figure first-mention order by placing Fig. 1 before the system details.
+body=body.replace("## 2. Measurement-informed system model","## 2. Measurement-informed system model\n\nThe measurement-informed system and causal control architecture are illustrated in Fig. 1.")
+body=body.replace("Fig. 1 shows the coupled structure. ","")
+body=body.replace("tabular Q-learning and continuous-action Soft Actor-Critic (SAC).","tabular Q-learning [13] and continuous-action Soft Actor-Critic (SAC) [14].")
+eqs=[
+r"C\frac{dT}{dt}=P_{\mathrm{IT}}+U_A(T_a-T)-Q",
+r"T_{t+1}=aT_t+(1-a)\left[T_{a,t}+\frac{P_{\mathrm{IT},t}-Q_t}{U_A}\right]",
+r"P_{\mathrm{fac},t}=1.05P_{\mathrm{IT},t}+\frac{Q_t}{\mathrm{COP}_t}",
+r"v_t+g_t+d_t=P_{\mathrm{fac},t}-u_t+c_t+k_t",
+r"E_{t+1}=E_t+\Delta t\left(\eta_c c_t-\frac{d_t}{\eta_d}\right)",
+r"J=\sum_t\frac{\Delta t}{1000}\left(\lambda_t g_t+w\frac{d_t}{\eta_d}\right)",
+r"P_{\mathrm{IT},t}=(1-f)P^0_{\mathrm{IT},t}+\frac{X_t}{\Delta t}"]
+for n,eq in enumerate(eqs,1):
+    body,nsub=re.subn(r"(?m)^.+?    \("+str(n)+r"\)$",lambda m:"$$"+eq+r"\qquad ("+str(n)+")$$",body)
+    assert nsub==1,(n,nsub)
+def table(n):
+    m=re.search(r"(?ms)^## Table "+str(n)+r"\. (.+?)\nSource: (.+?)\n(\|.+?)(?=\n\n|\Z)",tables)
+    assert m,n
+    return "\n\n**Table "+str(n)+". "+m[1]+"**\n\n"+m[3]+"\n\n"
+def figure(n):
+    # Standalone inline graphic with a caption paragraph, so numbering stays explicit.
+    return "\n\n![]("+names[n].as_posix()+"){width=6.65in}\n\n**Fig. "+str(n)+".** "+caps[n]+"\n\n"
+body=body.replace("illustrated in Fig. 1.","illustrated in Fig. 1."+figure(1))
+body=body.replace("not an efficiency or throughput comparison.","not an efficiency or throughput comparison."+figure(2)+table(1))
+body=body.replace("shortage alone is insufficient.","shortage alone is insufficient."+table(2)+figure(3))
+body=body.replace("not selected as proof of typical or optimal performance.","not selected as proof of typical or optimal performance."+figure(4))
+body=body.replace("27 of 40 pairs meet feasibility in both variants.","27 of 40 pairs meet feasibility in both variants."+table(3)+figure(5))
+body=body.replace("imperfect forecasts or algorithmic quality.","imperfect forecasts or algorithmic quality."+figure(6))
+body=body.replace("under the assumed joint perturbations.","under the assumed joint perturbations."+figure(7))
+body=body.replace("the replay was not prospectively blinded.","the replay was not prospectively blinded."+figure(8))
+# Publisher records checked 6 December 2026. Use available-online status instead
+# of inventing final page numbers for articles in press.
+refs=[
+"Chen M, Zhao Y, Li Y, Peng P, Tang X. Optimal operation of Internet Data Center with PV and energy storage type of UPS clusters. Global Energy Interconnection 2024;7:61–70. https://doi.org/10.1016/j.gloei.2024.01.006",
+"Yong P, Yang Z, Jiang H, Zhang N, Kang C. Scheduling IDC-based virtual power plants considering backup power. Electric Power Systems Research 2024;234:110673. https://doi.org/10.1016/j.epsr.2024.110673",
+"Zhang Y, Tsiligkaridis A, Paschalidis IC, Coskun AK. Data center and load aggregator coordination towards electricity demand response. Sustainable Computing: Informatics and Systems 2024;42:100957. https://doi.org/10.1016/j.suscom.2024.100957",
+"Zeng B, Xu X, Yang F. Assessing the capacity value of demand flexibility from aggregated small Internet data centers in power distribution systems. Global Energy Interconnection 2025;8:460–473. https://doi.org/10.1016/j.gloei.2024.08.013",
+"Caprara A, Yu Y, Teng F, Junyent-Ferré A, Bullich-Massagué E, Aragüés-Peñalba M. Data center workload flexibility for power system demand response: Evidence from Alibaba traces. International Journal of Electrical Power & Energy Systems 2026;178:111940. https://doi.org/10.1016/j.ijepes.2026.111940",
+"Yang H, Si Y, Liu Y, Mu S, Huang J, Luo Y. Capacity optimization of data center microgrid coupling computing-power and electricity consumption. Global Energy Interconnection 2026. Available online 8 July 2026. https://doi.org/10.1016/j.gloei.2026.06.003",
+"Shamseldein M. Co-Located AI data centers, hydrogen production, and battery storage: a multi-timescale grid-connection assessment. Global Energy Interconnection 2026. Available online 16 September 2026. https://doi.org/10.1016/j.gloei.2026.08.002",
+"Li P, Han Z, Li Y, Lan Y, Wu D, Wang Z, Han Z. Collaborative optimization of multi-data centers energy system and energy storage scheduling strategy based on load migration. Energy and Buildings 2026;118451. https://doi.org/10.1016/j.enbuild.2026.118451",
+"Xie X, Huang C, Hu Q, Wu Z, Bu S, Li F. Risk-aware coordinated scheduling of battery storage and AI data centers with decoupled multi-layer AI workload models. Applied Energy, article 128836, available online 2026. https://doi.org/10.1016/j.apenergy.2026.128836",
+"Elsayed AAE, Al-Obaidi AA, Farag HEZ. Characterization of high-resolution AI data center training workloads on single and multiple GPU nodes. Scientific Data 2026;13:1268. https://doi.org/10.1038/s41597-026-07496-6",
+"Elsayed AAE, Al-Obaidi AA, Farag HEZ. High-resolution-AI-Data-Center-Training-Workloads-Dataset. Figshare; 2026. https://doi.org/10.6084/m9.figshare.31654879",
+"Bundesnetzagentur | SMARD.de. Market data downloads: Germany/Luxembourg day-ahead prices. https://www.smard.de/en/downloadcenter/download-market-data/ (accessed 5 December 2026).",
+"Watkins CJCH, Dayan P. Q-learning. Machine Learning 1992;8:279–292. https://doi.org/10.1023/A:1022676722315",
+"Haarnoja T, Zhou A, Abbeel P, Levine S. Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor. Proceedings of the 35th International Conference on Machine Learning. PMLR 2018;80:1861–1870. https://proceedings.mlr.press/v80/haarnoja18b.html"]
+# pandoc interprets bracket text as links only if a definition exists. Explicit paragraph numbers preserved.
+source="% "+title+"\n\n"+body+"\n\n## References\n\n"+"\n\n".join(f"[{i}] {r}" for i,r in enumerate(refs,1))+"\n"
+# Declarations are separate, not invented in the anonymous document.
+supp="# Supplementary numerical tables\n\n"+tables[tables.index("## Supplementary Table S1"):tables.index("These working tables")]
+def build(md,name,main=False):
+    tmp=out/(name+".md");tmp.write_text(md,encoding="utf-8")
+    target=out/(name+".docx")
+    subprocess.run(["pandoc",str(tmp),"-f","markdown-implicit_figures-smart","-t","docx","-o",str(target)],check=True)
+    doc=Document(target)
+    sec=doc.sections[0];sec.page_width=Inches(8.27);sec.page_height=Inches(11.69)
+    sec.left_margin=sec.right_margin=Inches(.8);sec.top_margin=sec.bottom_margin=Inches(.8)
+    sec.header_distance=sec.footer_distance=Inches(.4)
+    for st in doc.styles:
+        if st.type==1:
+            st.font.name="Times New Roman";st.font.color.rgb=RGBColor(0,0,0);st.font.size=Pt(11)
+    normal=doc.styles["Normal"];normal.paragraph_format.line_spacing=1.15;normal.paragraph_format.space_after=Pt(6)
+    for name2 in ["Body Text","First Paragraph","Compact"]:
+        if name2 in doc.styles:
+            st=doc.styles[name2];st.base_style=normal;st.paragraph_format.line_spacing=1.15;st.paragraph_format.space_after=Pt(6)
+    for i in range(1,5):
+        s=doc.styles[f"Heading {i}"];s.font.size=Pt(13 if i<=2 else 12);s.font.bold=True;s.paragraph_format.space_before=Pt(11);s.paragraph_format.space_after=Pt(5);s.paragraph_format.keep_with_next=True
+    st=doc.styles["Title"];st.font.size=Pt(17);st.font.bold=True;st.paragraph_format.space_after=Pt(12)
+    # Avoid title/subtitle metadata and personal properties.
+    doc.core_properties.author="";doc.core_properties.last_modified_by="";doc.core_properties.title=title if main else "Supplementary numerical tables";doc.core_properties.comments=""
+    header=sec.header.paragraphs[0];header.text="Anonymous research manuscript • review draft" if main else "Supplementary tables • review draft";header.runs[0].font.size=Pt(9)
+    footer=sec.footer.paragraphs[0];footer.alignment=WD_ALIGN_PARAGRAPH.CENTER
+    r=footer.add_run();fld=OxmlElement("w:fldSimple");fld.set(qn("w:instr"),"PAGE");r._r.addnext(fld)
+    for i,p in enumerate(doc.paragraphs):
+        txt=p.text
+        if p._p.xpath(".//w:drawing"):
+            p.alignment=WD_ALIGN_PARAGRAPH.CENTER;p.paragraph_format.keep_with_next=True;p.paragraph_format.space_before=Pt(8)
+            # Ensure tall artwork + caption fits within page body, without resampling.
+            for drawing in p._p.xpath(".//wp:inline"):
+                ext=drawing.xpath("./wp:extent")[0];cx=int(ext.get("cx"));cy=int(ext.get("cy"))
+                scale=min(1,Inches(6.65)/cx,Inches(7.7)/cy)
+                if scale<1:
+                    for e in drawing.xpath("./wp:extent|.//a:xfrm/a:ext"):
+                        e.set("cx",str(int(cx*scale)));e.set("cy",str(int(cy*scale)))
+                if i+1<len(doc.paragraphs):
+                    drawing.xpath("./wp:docPr")[0].set("descr",doc.paragraphs[i+1].text)
+        if txt.startswith("Fig. "):
+            p.paragraph_format.keep_together=True;p.paragraph_format.space_after=Pt(10)
+            for rr in p.runs:rr.font.size=Pt(10)
+        if txt.startswith("Table ") or txt.startswith("Supplementary Table "):
+            p.paragraph_format.keep_with_next=True;p.paragraph_format.keep_together=True
+        if re.match(r"^\[\d+\]",txt):
+            p.paragraph_format.left_indent=Inches(.28);p.paragraph_format.first_line_indent=Inches(-.28);p.paragraph_format.keep_together=True
+            for rr in p.runs:rr.font.size=Pt(10)
+    for t in doc.tables:
+        t.alignment=WD_TABLE_ALIGNMENT.CENTER
+        for i,row in enumerate(t.rows):
+            trpr=row._tr.get_or_add_trPr();cant=OxmlElement("w:cantSplit");trpr.append(cant)
+            if i==0:trpr.append(OxmlElement("w:tblHeader"))
+            for cell in row.cells:
+                cell.vertical_alignment=WD_CELL_VERTICAL_ALIGNMENT.CENTER
+                for p in cell.paragraphs:
+                    p.paragraph_format.space_after=Pt(3);p.paragraph_format.space_before=Pt(3);p.paragraph_format.line_spacing=1.0
+                    for rr in p.runs:rr.font.size=Pt(9);rr.bold=(i==0)
+    doc.save(target);tmp.unlink()
+    return target
+a=build(source,"GEI_anonymous_manuscript",True)
+b=build(supp,"GEI_supplementary_tables")
+import zipfile
+from lxml import etree
+with zipfile.ZipFile(a) as z:
+    x=etree.fromstring(z.read("word/document.xml"));ns={"w":"http://schemas.openxmlformats.org/wordprocessingml/2006/main","m":"http://schemas.openxmlformats.org/officeDocument/2006/math","wp":"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"}
+    checks={"figures":len(x.xpath("//wp:inline",namespaces=ns)),"tables":len(x.xpath("//w:tbl",namespaces=ns)),"editable_equations":len(x.xpath("//m:oMath",namespaces=ns))}
+assert checks=={"figures":8,"tables":3,"editable_equations":7},checks
+review=("# Word assembly review — author draft\n\n"
+"Frozen run 47480627524-1; artwork commit 206606c5dd32f8a5a47078aee990ae93c19bcdaf. "
+"All eight embedded PNG hashes verified against figure manifest; no simulations changed. "
+"Single-column A4 native Word layout, editable OMML equations and tables. "
+"Official legacy Word template was not applied; final template conformity, page-level visual review and author approval required. "
+"Publisher title/DOI records and algorithm references checked 6 December 2026; full-text appraisal and final issue metadata remain pending. "
+"GPU dataset/SMARD permissions unresolved; draft not cleared for external distribution or submission. "
+"Author title page, CRediT, funding, conflicts, data availability and AI disclosure require author verification. "
+"Keep identity-bearing repository links outside anonymized review copy.\n\n"
+"Structural checks: "+json.dumps(checks)+"\n")
+(out/"GEI_WORD_REVIEW.md").write_text(review)
+(out/"build_manifest.json").write_text(json.dumps({"run":mf["run"],"archive_commit":mf["archive_commit"],"figure_commit":"206606c5dd32f8a5a47078aee990ae93c19bcdaf","checks":checks,"files":{p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in out.glob("*.docx")}},indent=2))
+print(checks)
