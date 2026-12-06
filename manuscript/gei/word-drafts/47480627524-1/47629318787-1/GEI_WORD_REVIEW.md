@@ -1,0 +1,5 @@
+# Word assembly review — author draft
+
+Frozen run 47480627524-1; artwork commit 206606c5dd32f8a5a47078aee990ae93c19bcdaf. Ten embedded PNG hashes verified against original and revision manifests; superseded original Fig. 6 replaced; no simulations changed. Single-column A4 native Word layout, editable OMML equations and tables. Official legacy Word template was not applied; final template conformity, page-level visual review and author approval required. Publisher title/DOI records and algorithm references checked 6 December 2026; full-text appraisal and final issue metadata remain pending. GPU dataset/SMARD permissions unresolved; draft not cleared for external distribution or submission. Cover letter, highlights, title-page template, author declarations and unsent rights requests generated separately. CRediT, funding, conflicts, data availability and AI disclosure require author verification. Keep identity-bearing repository links outside anonymized review copy.
+
+Structural checks: {"figures": 10, "tables": 5, "editable_equations": 8, "supplementary_tables": 2}
