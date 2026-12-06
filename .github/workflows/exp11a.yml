@@ -1,0 +1,71 @@
+name: EXP11a - peer review benchmark correction
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/exp11a.py'
+      - 'scripts/test_exp11a.py'
+      - 'scripts/archive_exp11a.py'
+      - '.github/workflows/exp11a.yml'
+permissions:
+  contents: write
+concurrency:
+  group: research-results-exp11a
+  cancel-in-progress: false
+jobs:
+  correction:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 8a7526f548bb09a0136576e3dca831c9fef17e82
+          path: frozen
+          lfs: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /runs/47480627524-1/manifest.json
+            /runs/47480627524-1/exp02c/thermal_timeseries.csv.gz
+            /runs/47480627524-1/exp07b/joint_summary.csv
+            /runs/47480627524-1/exp07b/timeseries_*.csv.gz
+            /runs/47480627524-1/exp10c/summary.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install numerical dependencies
+        run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 matplotlib==3.10.3 pytest==8.3.5 Pillow==11.2.1
+      - name: Negative-price and physical regression tests
+        run: python -m pytest -q scripts/test_exp11a.py
+      - name: Corrected flexible optimization and independent audit
+        env:
+          OMP_NUM_THREADS: '1'
+          OPENBLAS_NUM_THREADS: '1'
+        run: python -m scripts.exp11a --archive frozen/runs/47480627524-1 --out "$RUNNER_TEMP/exp11a"
+      - name: Verify revision archive
+        run: |
+          cp docs/exp11a.md "$RUNNER_TEMP/exp11a/methodology.md"
+          python scripts/archive_exp11a.py "$RUNNER_TEMP/exp11a"
+          cat "$RUNNER_TEMP/exp11a/acceptance.json" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: exp11a-correction-results
+          path: ${{ runner.temp }}/exp11a/
+          if-no-files-found: warn
+      - name: Permanently archive revision without changing frozen results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch --depth=1 origin research-results
+          git switch --detach FETCH_HEAD
+          dest="revisions/exp11a/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          test ! -e "$dest"
+          mkdir -p "$dest"
+          cp -a "$RUNNER_TEMP/exp11a/." "$dest/"
+          git add -f "$dest"
+          git commit -m "Archive EXP11a peer-review correction ${GITHUB_RUN_ID}"
+          git push origin HEAD:research-results
