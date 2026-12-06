@@ -1,0 +1,6 @@
+{
+  "all_16_incumbents_and_lp_bounds_available": false,
+  "causal_audit_cases": 48,
+  "audited_incumbents": 15,
+  "all_milp_gaps_at_most_0_5_percent": false
+}
