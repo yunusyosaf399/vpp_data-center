@@ -1,0 +1,15 @@
+{
+  "run": "47480627524-1",
+  "archive_commit": "8a7526f548bb09a0136576e3dca831c9fef17e82",
+  "figure_commit": "206606c5dd32f8a5a47078aee990ae93c19bcdaf",
+  "checks": {
+    "figures": 8,
+    "tables": 3,
+    "editable_equations": 7,
+    "supplementary_tables": 2
+  },
+  "files": {
+    "GEI_supplementary_tables.docx": "8d4d5ad2239d68c1f0d4bace5e37e307075d4c876a8d66db1f2d92692a9f52ed",
+    "GEI_anonymous_manuscript.docx": "c57547ded9de6781e62faf806719d0f717e4b327eac4af8689bee1a8afc6e3e0"
+  }
+}
