@@ -1,0 +1,69 @@
+{
+  "selected": "day_ramp_high",
+  "candidates": [
+    {
+      "policy": "day_ramp_low",
+      "feasible_count": 15,
+      "unserved_mwh": 0.026103830691914014,
+      "jointly_feasible_pairs": 10,
+      "mean_normalized_cost_ramp_score": 0.6746042168411791
+    },
+    {
+      "policy": "day_ramp_high",
+      "feasible_count": 16,
+      "unserved_mwh": 0.0,
+      "jointly_feasible_pairs": 10,
+      "mean_normalized_cost_ramp_score": 0.6462333678211257
+    },
+    {
+      "policy": "day_grid_reserve",
+      "feasible_count": 16,
+      "unserved_mwh": 0.0,
+      "jointly_feasible_pairs": 10,
+      "mean_normalized_cost_ramp_score": 0.6618878917037863
+    }
+  ],
+  "it_capacity_kw": 440.0,
+  "policies": {
+    "persistence_cost": {
+      "price_info": "persistence",
+      "ramp": 0.0,
+      "peak": 0.0,
+      "reserve": 0.0,
+      "peak_fraction": 1.0,
+      "reserve_fraction": 0.0
+    },
+    "day_cost": {
+      "price_info": "delivery_day",
+      "ramp": 0.0,
+      "peak": 0.0,
+      "reserve": 0.0,
+      "peak_fraction": 1.0,
+      "reserve_fraction": 0.0
+    },
+    "day_ramp_low": {
+      "price_info": "delivery_day",
+      "ramp": 0.005,
+      "peak": 0.0,
+      "reserve": 0.0,
+      "peak_fraction": 1.0,
+      "reserve_fraction": 0.0
+    },
+    "day_ramp_high": {
+      "price_info": "delivery_day",
+      "ramp": 0.02,
+      "peak": 0.0,
+      "reserve": 0.0,
+      "peak_fraction": 1.0,
+      "reserve_fraction": 0.0
+    },
+    "day_grid_reserve": {
+      "price_info": "delivery_day",
+      "ramp": 0.02,
+      "peak": 0.05,
+      "reserve": 0.01,
+      "peak_fraction": 0.9,
+      "reserve_fraction": 0.25
+    }
+  }
+}

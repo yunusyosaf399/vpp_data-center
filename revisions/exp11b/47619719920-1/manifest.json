@@ -1,0 +1,172 @@
+{
+  "source_commit": "d2438837765150450f7e39a23da313716e82c113",
+  "workflow_run_id": "47619719920",
+  "run_attempt": "1",
+  "frozen_archive_commit": "8a7526f548bb09a0136576e3dca831c9fef17e82",
+  "frozen_run": "47480627524-1",
+  "files": [
+    {
+      "path": "exp11b_cost_ramp_tradeoff.pdf",
+      "bytes": 21080,
+      "sha256": "ab37376f3ffe2a2393aa41440528aa00514c93b43c924526ddc31ac31f58de6e"
+    },
+    {
+      "path": "exp11b_cost_ramp_tradeoff.png",
+      "bytes": 484219,
+      "sha256": "23e9503421df08410b2da2ddb15585810139e032c27e1013f9487cfd10c5b7dd",
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "pixels": [
+        4323,
+        3309
+      ]
+    },
+    {
+      "path": "exp11b_cost_ramp_tradeoff.tiff",
+      "bytes": 2736154,
+      "sha256": "d66e8ecaad069768d7e5b754ec7167f4d8e1a8538108370b2a74dc314992b4a6",
+      "dpi": [
+        1000.0,
+        1000.0
+      ],
+      "pixels": [
+        7206,
+        5516
+      ]
+    },
+    {
+      "path": "exp11b_price_information_ablation.pdf",
+      "bytes": 16261,
+      "sha256": "18f1ffdb07df51166135aaa5ecff2556e902e88bcbcd8686002d6095afe378dc"
+    },
+    {
+      "path": "exp11b_price_information_ablation.png",
+      "bytes": 216748,
+      "sha256": "102be78edc47f436d4a07b84482a3cf97c80b68fed475d1f7e31e0830563a039",
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "pixels": [
+        4323,
+        2049
+      ]
+    },
+    {
+      "path": "exp11b_price_information_ablation.tiff",
+      "bytes": 2338210,
+      "sha256": "e2720943b7909af35979025134536dd8db0b148d9385ae8e9b1dc7aa15a836c3",
+      "dpi": [
+        1000.0,
+        1000.0
+      ],
+      "pixels": [
+        7206,
+        3416
+      ]
+    },
+    {
+      "path": "exp11b_restricted_grid_reliability.pdf",
+      "bytes": 16493,
+      "sha256": "c83baea57ef44790f065ac671d71b3e8d9e30d0c823ab2323f2a52871a5990b1"
+    },
+    {
+      "path": "exp11b_restricted_grid_reliability.png",
+      "bytes": 220665,
+      "sha256": "0e8facdf76ab2cbc6731fefd1dd3993c625c1fed6dda92b8132c17f309c8d3c2",
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "pixels": [
+        4323,
+        2049
+      ]
+    },
+    {
+      "path": "exp11b_restricted_grid_reliability.tiff",
+      "bytes": 1636748,
+      "sha256": "aac1eec033f0f74f53a8f51d2e5d8fb632854718bce95ab3b321afd554f141cc",
+      "dpi": [
+        1000.0,
+        1000.0
+      ],
+      "pixels": [
+        7206,
+        3416
+      ]
+    },
+    {
+      "path": "methodology.md",
+      "bytes": 3615,
+      "sha256": "44c665139b83b7b050f2776a65217f120d70eee3fc9297a4d02b6d7afae1ebcc"
+    },
+    {
+      "path": "paired_comparison.csv",
+      "bytes": 11419,
+      "sha256": "2a818b055f55bafe957c14805672efdb81d66626d89dbd98b52018e7db558605"
+    },
+    {
+      "path": "summary.json",
+      "bytes": 458649,
+      "sha256": "d737628fb391420c81cb1d2774d0fe0d1d501eb956da2e826521b46484e0799b"
+    },
+    {
+      "path": "test_B200_llm25_350.csv.gz",
+      "bytes": 10781268,
+      "sha256": "8ddeb36eca90f4f1fb657276ffbd0ba18dbf7999378d4ac19ff30464c4530c27"
+    },
+    {
+      "path": "test_B200_llm25_600.csv.gz",
+      "bytes": 10639820,
+      "sha256": "04ac4c5a2b2dd332f9aac600f0e56b346c848931b1a796fb10275fce6deedb4c"
+    },
+    {
+      "path": "test_B200_llm75_350.csv.gz",
+      "bytes": 10792235,
+      "sha256": "34046d83c80fce2d7243bc22e14ec3e0ab78361f3a19356ea8a771627ab21306"
+    },
+    {
+      "path": "test_B200_llm75_600.csv.gz",
+      "bytes": 10592633,
+      "sha256": "ee6c9264a75b4505c4c3e1c482ff3684445729a6de551a4fbcf69a666203b467"
+    },
+    {
+      "path": "test_H100_llm25_350.csv.gz",
+      "bytes": 10705834,
+      "sha256": "e49197a7034c71900203ff2658273449e37d52d14eea5c5e138700d755a24237"
+    },
+    {
+      "path": "test_H100_llm25_600.csv.gz",
+      "bytes": 10654504,
+      "sha256": "290cb468a785c5c6144c86323dff5edabe11709df7a2a4dc87c3feca3ea5452d"
+    },
+    {
+      "path": "test_H100_llm75_350.csv.gz",
+      "bytes": 10781157,
+      "sha256": "bba0bc265d447ab39135dd41a3af8c23d5d5e477466ad2f46d53baaff0dab17f"
+    },
+    {
+      "path": "test_H100_llm75_600.csv.gz",
+      "bytes": 10673982,
+      "sha256": "5336264f2dd4d0ec95abf2cfa3bb66653ab74de6ba8d46acde3d1def5004003f"
+    },
+    {
+      "path": "test_summary.csv",
+      "bytes": 75152,
+      "sha256": "96feb548fc7698feaac407000a5179794f5d9b27a3d938443834c8058378c92a"
+    },
+    {
+      "path": "validation_selection.json",
+      "bytes": 1638,
+      "sha256": "220044715d23b9017ab66595581722d9c6482377be2f607938186721e11c2484"
+    },
+    {
+      "path": "validation_summary.csv",
+      "bytes": 42708,
+      "sha256": "f76d13d77fd65af512895ba2780af77f3e9defa049e169c449fbb58a205f7b4d"
+    }
+  ]
+}
