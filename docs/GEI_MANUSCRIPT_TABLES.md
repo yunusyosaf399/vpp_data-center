@@ -29,12 +29,13 @@ Source: exp10d/summary.json, results. Fixed vs 30%/4 h, all jointly feasible.
 | B200 / 25% | 525.01 | 600.00 | 999.97 | 1447.15 | 76.46 | 66.99 |
 | B200 / 75% | 600.00 | 600.00 | 1000.51 | 1702.89 | 81.12 | 71.63 |
 
-## Table 4. Revised 600 kW 73-day comparison with 30%/4 h flexible setting
+## Table 4. Complete 600 kW 73-day factorial comparison (fixed IT and 30%/4 h)
 Source: EXP11b run 47619719920-1 summary.json; all four workloads feasible per row; costs summed, ramp averaged.
 | Controller | Cost (EUR) | Mean P95 ramp (kW/h) | Feasible |
 |---|---:|---:|---:|
 | Delivery-day cost-only, fixed IT | 109,430.51 | 770.48 | 4/4 |
 | Delivery-day cost-only, flexible IT | 97,091.32 | 1,426.91 | 4/4 |
+| Selected ramp-aware, fixed IT | 111,538.77 | 248.88 | 4/4 |
 | Selected ramp-aware, flexible IT | 100,254.66 | 326.48 | 4/4 |
 
 ## Table 5. Robustness at 350 kW, 24 synthetic realizations per row
@@ -69,5 +70,65 @@ Source: exp09/aggregate_comparison.csv. Costs only if all four cases feasible. S
 | Joint flexible | 4/4 | 105,117.36 | 2/4 | 0.063054 |
 | Heuristic flexible | 0/4 | N/A | 3/4 | 0.148845 |
 | Fixed MILP oracle | 4/4 | 107,060.97 | 4/4 | 0 |
+
+## Supplementary Table S3. Common flexibility configurations and service outcomes, EXP11b
+Source: archived EXP11b test_results, four alternative workloads per row; cost shown only if all feasible. Ramps include all actual executed trajectories and are descriptive when shortage occurs.
+| Grid (kW) | Flexibility | Policy | Feasible | Sum cost (EUR) | Mean P95 ramp (kW/h) | Shortage (MWh) |
+|---|---|---|---:|---:|---:|---:|
+| 350 | 0% | Cost-only | 3/4 | N/A | 683.20 | 0.057579 |
+| 350 | 0% | Ramp-aware | 3/4 | N/A | 242.29 | 0.054296 |
+| 350 | 10%/2 h | Cost-only | 2/4 | N/A | 718.42 | 0.105957 |
+| 350 | 10%/2 h | Ramp-aware | 3/4 | N/A | 256.13 | 0.021137 |
+| 350 | 30%/4 h | Cost-only | 0/4 | N/A | 898.67 | 0.563892 |
+| 350 | 30%/4 h | Ramp-aware | 0/4 | N/A | 304.22 | 0.145916 |
+| 600 | 0% | Cost-only | 4/4 | 109,430.51 | 770.48 | 0.000000 |
+| 600 | 0% | Ramp-aware | 4/4 | 111,538.77 | 248.88 | 0.000000 |
+| 600 | 10%/2 h | Cost-only | 4/4 | 106,549.48 | 905.53 | 0.000000 |
+| 600 | 10%/2 h | Ramp-aware | 4/4 | 108,730.31 | 263.49 | 0.000000 |
+| 600 | 30%/4 h | Cost-only | 4/4 | 97,091.32 | 1,426.91 | 0.000000 |
+| 600 | 30%/4 h | Ramp-aware | 4/4 | 100,254.66 | 326.48 | 0.000000 |
+
+## Supplementary Table S4. Robustness contrasts with ramp-aware flexible control at 600 kW
+Source: EXP11c summary.json, 24 matched feasible pairs for each reference; mean and range of per-pair relative changes.
+| Reference | Cost change mean (%) | Cost range (%) | Ramp change mean (%) | Ramp range (%) | Both improve |
+|---|---:|---|---:|---|---:|
+| fixed cost-only | -8.30 | -12.12 to 1.15 | -53.50 | -68.50 to -41.27 | 21/24 |
+| flexible cost-only | 5.10 | 1.59 to 11.89 | -76.12 | -83.88 to -69.88 | 0/24 |
+| fixed ramp-aware | -10.88 | -13.73 to -4.89 | 34.74 | -1.71 to 63.60 | 1/24 |
+
+## Supplementary Table S5. Parameter provenance and interpretation
+Source: EXP02a–c, EXP03–04, EXP11b–c methods; no unmeasured parameter is represented as site-calibrated.
+| Parameter | Value / basis | Status |
+|---|---|---|
+| GPU power library | 32 eight-GPU H100/B200 sessions; normalized measured energy | Empirical device-level |
+| Market price | German/Luxembourg quarter-hour day-ahead price | Empirical market |
+| Nodes, LLM mix | 32/64; 25%/75% expected mix | Synthetic scenario |
+| Non-GPU, auxiliary load | 30% of GPU; 5% of IT external | Assumption |
+| Thermal capacitance, conductance | 40 kWh/K, 2 kW/K | Illustrative |
+| Cooling capacity, setpoint | 600 kW thermal; 24 °C; 27 °C feasibility threshold | Illustrative |
+| COP | clip(3.5 − 0.06 × (ambient − 20), 2, 6) | Assumption |
+| Local PV, ambient | 500 kWp deterministic profile; synthetic ambient | Synthetic |
+| Battery | 1 MWh, 250 kW; SOC 10–90%, efficiencies 95% | Illustrative |
+| Wear | 20 EUR/MWh DC discharge | Assumption |
+| Revised IT ceiling | 440 kW, 110% training maximum rounded upward | Training-derived proxy |
+| Ramp weight | 0.02 EUR/kW change, validation selected | Engineering weight |
+| Standby/correlation | 10% hardware median GPU mean; 35% shared type probability | Bundled sensitivity |
+
+## Supplementary Table S6. Service and execution diagnostics, EXP11b
+Source: archived test_results; shortage intervals summed across alternative scenarios, largest deficit among four cases; no delivered compute inferred during shortages.
+| Grid (kW) | Flexibility | Policy | Shortage intervals | Max deficit (kW) | Fallback intervals |
+|---|---|---|---:|---:|---:|
+| 350 | 0% | Cost-only | 8 | 59.87 | 4 |
+| 350 | 0% | Ramp-aware | 6 | 59.87 | 0 |
+| 350 | 10%/2 h | Cost-only | 29 | 87.21 | 0 |
+| 350 | 10%/2 h | Ramp-aware | 3 | 67.17 | 0 |
+| 350 | 30%/4 h | Cost-only | 210 | 201.91 | 0 |
+| 350 | 30%/4 h | Ramp-aware | 4 | 228.54 | 0 |
+| 600 | 0% | Cost-only | 0 | 0.00 | 0 |
+| 600 | 0% | Ramp-aware | 0 | 0.00 | 0 |
+| 600 | 10%/2 h | Cost-only | 0 | 0.00 | 0 |
+| 600 | 10%/2 h | Ramp-aware | 0 | 0.00 | 0 |
+| 600 | 30%/4 h | Cost-only | 0 | 0.00 | 0 |
+| 600 | 30%/4 h | Ramp-aware | 0 | 0.00 | 0 |
 
 These working tables remain subject to author review and actual Word layout preflight.

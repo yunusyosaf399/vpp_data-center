@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'scripts/gei_manuscript.py'
+      - 'scripts/gei_factorial.py'
       - '.github/workflows/gei_manuscript.yml'
       - 'docs/GEI_MANUSCRIPT_DRAFT.md'
       - 'docs/GEI_MANUSCRIPT_TABLES.md'
@@ -41,15 +42,17 @@ jobs:
             /revisions/exp11a/47618045687-1/manifest.json
             /revisions/exp11a/47618045687-1/exp11a_corrected_benchmark.png
             /revisions/exp11b/47619719920-1/manifest.json
+            /revisions/exp11b/47619719920-1/summary.json
             /revisions/exp11b/47619719920-1/exp11b_cost_ramp_tradeoff.png
             /revisions/exp11c/47626671761-1/manifest.json
+            /revisions/exp11c/47626671761-1/summary.json
             /revisions/exp11c/47626671761-1/exp11c_robust_tradeoff.png
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
           command -v pandoc || (sudo apt-get update && sudo apt-get install -y pandoc)
-          pip install python-docx==1.1.2 Pillow==11.2.1
+          pip install python-docx==1.1.2 Pillow==11.2.1 numpy==2.2.6 matplotlib==3.10.3
       - name: Assemble Word and supplementary tables
         run: python scripts/gei_manuscript.py --figures polished/manuscript/gei/figures/47480627524-1 --revisions revision-artwork/revisions --out "$RUNNER_TEMP/gei-word"
       - uses: actions/upload-artifact@v4

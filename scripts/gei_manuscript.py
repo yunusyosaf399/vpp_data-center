@@ -44,6 +44,11 @@ for n,(exp,run,stem,caption) in revision_specs.items():
     names[n]=f;caps[n]=caption
     revision_sources[exp]={"run":run,"source_commit":manifest["source_commit"],"figure_sha256":rec["sha256"]}
 assert len(names)==len(caps)==10
+from gei_factorial import build as build_factorial
+names[9],names[10],factorial_manifest=build_factorial(args.revisions.resolve(),out/"factorial_artwork")
+caps[9]="Complete matched four-way comparison at 600 kW: summed feasible energy-plus-wear cost and mean P95 import ramp across four alternative workloads. Dashed lines link fixed and 30%/4 h flexible operation within each policy; not a continuous Pareto frontier."
+caps[10]="Selected ramp-aware flexible dispatch against three reference policies, 24 matched feasible synthetic realizations at 600 kW. Negative changes are improvements; the lower-left quadrant indicates lower cost and ramp. Shared market period."
+
 draft=Path("docs/GEI_MANUSCRIPT_DRAFT.md").read_text()
 tables=Path("docs/GEI_MANUSCRIPT_TABLES.md").read_text()
 title=draft.splitlines()[0][2:]
@@ -60,7 +65,8 @@ r"v_t+g_t+d_t=P_{\mathrm{fac},t}-u_t+c_t+k_t",
 r"E_{t+1}=E_t+\Delta t\left(\eta_c c_t-\frac{d_t}{\eta_d}\right)",
 r"J=\sum_t\frac{\Delta t}{1000}\left(\lambda_t g_t+w\frac{d_t}{\eta_d}\right)",
 r"P_{\mathrm{IT},t}=(1-f)P^0_{\mathrm{IT},t}+\frac{X_t}{\Delta t}",
-r"J_{\mathrm{plan}}=J+\Pi_{\mathrm{shortage}}+\alpha\sum_i R_i+\beta\sum_i P_i+\gamma\sum_i S_i+\epsilon_{\mathrm{tie}}"]
+r"J_{\mathrm{plan}}=J+\Pi_{\mathrm{shortage}}+\alpha\sum_i R_i+\beta\sum_i P_i+\gamma\sum_i S_i+\epsilon_{\mathrm{tie}}",
+r"D_i\leq\sum_{j=0}^{i}X_j\leq W+\sum_{j=0}^{i}A_j"]
 for n,eq in enumerate(eqs,1):
     body,nsub=re.subn(r"(?m)^.+?    \("+str(n)+r"\)$",lambda m:"$$"+eq+r"\qquad ("+str(n)+")$$",body)
     assert nsub==1,(n,nsub)
@@ -97,7 +103,9 @@ refs=[
 "Elsayed AAE, Al-Obaidi AA, Farag HEZ. High-resolution-AI-Data-Center-Training-Workloads-Dataset. Figshare; 2026. https://doi.org/10.6084/m9.figshare.31654879",
 "Bundesnetzagentur | SMARD.de. Market data downloads: Germany/Luxembourg day-ahead prices. https://www.smard.de/en/downloadcenter/download-market-data/ (accessed 5 December 2026).",
 "Watkins CJCH, Dayan P. Technical note: Q-learning. Machine Learning 1992;8:279–292. https://doi.org/10.1023/A:1022676722315",
-"Haarnoja T, Zhou A, Abbeel P, Levine S. Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor. Proceedings of the 35th International Conference on Machine Learning. PMLR 2018;80:1861–1870. https://proceedings.mlr.press/v80/haarnoja18b.html"]
+"Haarnoja T, Zhou A, Abbeel P, Levine S. Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor. Proceedings of the 35th International Conference on Machine Learning. PMLR 2018;80:1861–1870. https://proceedings.mlr.press/v80/haarnoja18b.html",
+"Yang Y, Chen Y, Yuan M, Zhou H, Zhao Y, Cheng W, Feng H, Wang J, Xiao T, Lin B. Power-energy profiling of AI data center workloads reveals objective-specific grid flexibility and coordination risks. Advances in Applied Energy 2026;100322. https://doi.org/10.1016/j.adapen.2026.100322",
+"Wang Y, Guo Q, Chen M. Providing load flexibility by reshaping power profiles of large language model workloads. Advances in Applied Energy 2025;19:100232. https://doi.org/10.1016/j.adapen.2025.100232"]
 # pandoc interprets bracket text as links only if a definition exists. Explicit paragraph numbers preserved.
 source="% "+title+"\n\n"+body+"\n\n## References\n\n"+"\n\n".join(f"[{i}] {r}" for i,r in enumerate(refs,1))+"\n"
 # Declarations are separate, not invented in the anonymous document.
@@ -168,12 +176,12 @@ from lxml import etree
 with zipfile.ZipFile(a) as z:
     x=etree.fromstring(z.read("word/document.xml"));ns={"w":"http://schemas.openxmlformats.org/wordprocessingml/2006/main","m":"http://schemas.openxmlformats.org/officeDocument/2006/math","wp":"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"}
     checks={"figures":len(x.xpath("//wp:inline",namespaces=ns)),"tables":len(x.xpath("//w:tbl",namespaces=ns)),"editable_equations":len(x.xpath("//m:oMath",namespaces=ns))}
-assert checks=={"figures":10,"tables":5,"editable_equations":8},checks
-assert len(Document(b).tables)==2,"Supplementary tables were not parsed"
-checks["supplementary_tables"]=2
+assert checks=={"figures":10,"tables":5,"editable_equations":9},checks
+assert len(Document(b).tables)==6,"Supplementary tables were not parsed"
+checks["supplementary_tables"]=6
 review=("# Word assembly review — author draft\n\n"
 "Frozen run 47480627524-1; artwork commit 206606c5dd32f8a5a47078aee990ae93c19bcdaf. "
-"Ten embedded PNG hashes verified against original and revision manifests; superseded original Fig. 6 replaced; no simulations changed. "
+"Original and revision PNG hashes verified; Figs. 9–10 regenerated from hash-verified EXP11b/c summaries, with complete factorial/paired data and diagnostic CSVs. No simulations changed. "
 "Single-column A4 native Word layout, editable OMML equations and tables. "
 "Official legacy Word template was not applied; final template conformity, page-level visual review and author approval required. "
 "Publisher title/DOI records and algorithm references checked 6 December 2026; full-text appraisal and final issue metadata remain pending. "
@@ -182,5 +190,5 @@ review=("# Word assembly review — author draft\n\n"
 "Keep identity-bearing repository links outside anonymized review copy.\n\n"
 "Structural checks: "+json.dumps(checks)+"\n")
 (out/"GEI_WORD_REVIEW.md").write_text(review)
-(out/"build_manifest.json").write_text(json.dumps({"run":mf["run"],"archive_commit":mf["archive_commit"],"figure_commit":"206606c5dd32f8a5a47078aee990ae93c19bcdaf","revision_sources":revision_sources,"checks":checks,"files":{p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in out.glob("*.docx")}},indent=2))
+(out/"build_manifest.json").write_text(json.dumps({"run":mf["run"],"archive_commit":mf["archive_commit"],"figure_commit":"206606c5dd32f8a5a47078aee990ae93c19bcdaf","revision_sources":revision_sources,"factorial_manifest":factorial_manifest,"checks":checks,"files":{p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in out.glob("*.docx")}},indent=2))
 print(checks)

@@ -1,7 +1,7 @@
 # Research highlights
 
 - GPU measurements inform synthetic grid-interactive data center loads.
-- Ramp-aware scheduling cuts cost by 8.39% versus fixed IT at 600 kW.
-- Mean P95 import ramp falls 57.63% against fixed-IT cost-only control.
-- Both metrics improve in 21 of 24 new synthetic workload realizations.
+- Flexible ramp-aware control cuts cost 8.39% vs fixed IT cost-only.
+- Mean P95 ramp falls 57.63% against fixed-IT cost-only control.
+- Against fixed IT with ramp control, flexibility raises ramps by 31.18%.
 - Restricted-grid feasibility improves but remains conditional.

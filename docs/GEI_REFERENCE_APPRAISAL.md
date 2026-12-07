@@ -29,3 +29,6 @@ GEI author guide https://www.keaipublishing.com/en/journals/global-energy-interc
 
 ## Outstanding gates
 Full-text comparison, data permissions, publisher template conformity, author information/approval and final verification of declarations. Independent facility/job-level validation is absent. The 73-day holdout was reused; do not claim prospective blind validation. Public raw-data copies and repository identity links require owner review before submission. No submission or emails have been sent.
+
+## 7 December 2026 — v0.4 literature additions
+Added Yang et al., Advances in Applied Energy 2026, 100322, doi:10.1016/j.adapen.2026.100322 (publisher search record: authors/title/DOI); Wang, Guo and Chen, Advances in Applied Energy 2025;19:100232, doi:10.1016/j.adapen.2025.100232 (publisher abstract and indexed author metadata). The former addresses objective-specific flexibility/coordination risks; the latter reshapes LLM power through GPU frequency and allocation while accounting for computational performance. The manuscript distinguishes its energy-equivalent fluid proxy and matched factorial comparison. Publisher full-text pages were inaccessible during this update; no claim of complete full-text appraisal. Verify final volume/issue metadata and full methods before submission.
