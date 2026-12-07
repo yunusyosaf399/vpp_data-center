@@ -1,0 +1,33 @@
+{
+  "workflow_run_id": 47894691884,
+  "artifact_id": 16093892189,
+  "source_commit": "f2162bd1ef859d25fa9cf8341ead906ff7a106f8",
+  "frozen_source_commit": "9efc097165f3909cae6055bc184035b26b9d73ed",
+  "report_sha256": "53d177b441ea99645d1592357950640296f21303cc409de78b3a72120c133aa7",
+  "report_bytes": 42503,
+  "repository_csv_pointer_matches": 104,
+  "repository_csv_paths": 104,
+  "figshare_version": 1,
+  "figshare_doi": "10.6084/m9.figshare.31654879.v1",
+  "figshare_file_id": 62953543,
+  "download_id_in_version": true,
+  "archive_sha256": "c0ccebea568612f5445b70c3baa7ce659935a949e5cc8f345a0af907739fa6f3",
+  "archive_bytes": 209685111,
+  "gpu_paths_matched": 95,
+  "gpu_paths_expected": 95,
+  "gpu_unique_sessions_matched": 72,
+  "gpu_unique_sessions_expected": 72,
+  "node_unique_sessions_matched": 32,
+  "node_unique_sessions_expected": 32,
+  "unmatched_paths": 0,
+  "version_api_license": {
+    "value": null,
+    "name": null,
+    "url": null
+  },
+  "website_license": "CC BY 4.0",
+  "archive_license_notice_detected": "CC BY-NC-ND",
+  "archive_license_decoded_text_sha256": "00928e34fa87dd4d57db5f238ca54194ea29865f7f4c1e3aa2ab906ec41c978b",
+  "rights_clearance": "pending",
+  "scope": "Metadata summary derived from verified workflow artifact; no new raw-data redistribution."
+}

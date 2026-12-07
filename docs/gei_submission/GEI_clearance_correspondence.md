@@ -8,9 +8,9 @@ Dear Dr. Elsayed and colleagues,
 
 I am preparing a research manuscript on grid-aware GPU workload and battery scheduling for Global Energy Interconnection. The model uses session-mean power from 32 eight-GPU H100/B200 training sessions from your dataset (Figshare DOI 10.6084/m9.figshare.31654879.v1), cited alongside your Scientific Data article (DOI 10.1038/s41597-026-07496-6).
 
-The Figshare record displays CC BY 4.0, while the repository README and the licence file accompanying our copy state CC BY-NC-ND 4.0. Could you clarify which licence applies to the dataset files in version 1? In particular, may we publish original aggregated statistics, figures and simulated workload/dispatch results derived from the measurements in the journal and include them in a reproducibility archive? Please also clarify whether original files or transformed data may be redistributed, and any conditions for the publisher's licence.
+The Figshare record displays CC BY 4.0, while the repository README and the licence file inside the actual Figshare version 1 download state CC BY-NC-ND 4.0. We verified all 95 CSV paths (72 unique sessions, including all 32 node-level sessions) against the frozen experiment input hashes and lengths. The version 1 archive is file ID 62953543. Could you clarify which licence applies to the dataset files in version 1? In particular, may we publish original aggregated statistics, figures and simulated workload/dispatch results derived from the measurements in the journal and include them in a reproducibility archive? Please also clarify whether original files or transformed data may be redistributed, and any conditions for the publisher's licence.
 
-We will cite both sources and describe the transformations. We are checking the archived input hashes against the Figshare download. If another person or institution handles permissions, please direct us to the appropriate contact.
+We will cite both sources and describe the transformations. The archived input hashes match the Figshare download exactly. If another person or institution handles permissions, please direct us to the appropriate contact.
 
 Kind regards,
 [Author name]
