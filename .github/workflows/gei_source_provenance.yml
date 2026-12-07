@@ -1,0 +1,48 @@
+name: GEI source provenance and rights evidence
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/gei_source_provenance.py'
+      - '.github/workflows/gei_source_provenance.yml'
+permissions:
+  contents: read
+jobs:
+  provenance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 9efc097165f3909cae6055bc184035b26b9d73ed
+          path: frozen-source
+          lfs: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 8a7526f548bb09a0136576e3dca831c9fef17e82
+          path: frozen-evidence
+          lfs: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /runs/47480627524-1/manifest.json
+            /runs/47480627524-1/exp01/inventory.json
+      - name: Fetch official public Figshare archive into temporary storage
+        run: |
+          if ! curl --fail --location --retry 1 --connect-timeout 15 --max-time 180 --output "$RUNNER_TEMP/figshare-62953543.zip" https://figshare.com/ndownloader/files/62953543; then
+            rm -f "$RUNNER_TEMP/figshare-62953543.zip"
+            echo "Download unavailable; record as unresolved."
+          fi
+      - name: Compare frozen content hashes without publishing raw data
+        run: |
+          python scripts/gei_source_provenance.py --source frozen-source --archive frozen-evidence/runs/47480627524-1 --download "$RUNNER_TEMP/figshare-62953543.zip" --out "$RUNNER_TEMP/gei-provenance"
+          rm -f "$RUNNER_TEMP/figshare-62953543.zip"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gei-source-provenance-metadata-only
+          path: ${{ runner.temp }}/gei-provenance/
+          if-no-files-found: warn
