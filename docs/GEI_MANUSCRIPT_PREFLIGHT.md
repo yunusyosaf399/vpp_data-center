@@ -43,3 +43,6 @@ Full four-way comparison derived from unchanged EXP11b/c summaries; Figs. 9–10
 
 ## Final v0.4 audit, 7 December 2026
 Successful run 47782491857; seven Word files and ten embedded PNGs verified, all 26 rendered pages reviewed at overview scale. Complete four-way comparisons, 72 robustness contrasts, 120 diagnostic records checked. See [GEI_FINAL_PREFLIGHT_V04.md](GEI_FINAL_PREFLIGHT_V04.md) for precise evidence and remaining gates. Status: internal author review; NOT submission-cleared. No author statements invented and no submission.
+
+## Version 0.5 revision (8 December 2026)
+Targeted accessible-text literature appraisal, compact abstract, explicit oracle constraints, forecast formula and causal execution sequence, historical architecture caption, version-specific dataset provenance and updated permission draft. See GEI_LITERATURE_APPRAISAL_V05.md. Frozen numerical evidence and 16 references retained. Word assembly must be checked before using new draft; no submission clearance granted.

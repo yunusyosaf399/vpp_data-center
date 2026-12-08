@@ -32,3 +32,6 @@ Full-text comparison, data permissions, publisher template conformity, author in
 
 ## 7 December 2026 — v0.4 literature additions
 Added Yang et al., Advances in Applied Energy 2026, 100322, doi:10.1016/j.adapen.2026.100322 (publisher search record: authors/title/DOI); Wang, Guo and Chen, Advances in Applied Energy 2025;19:100232, doi:10.1016/j.adapen.2025.100232 (publisher abstract and indexed author metadata). The former addresses objective-specific flexibility/coordination risks; the latter reshapes LLM power through GPU frequency and allocation while accounting for computational performance. The manuscript distinguishes its energy-equivalent fluid proxy and matched factorial comparison. Publisher full-text pages were inaccessible during this update; no claim of complete full-text appraisal. Verify final volume/issue metadata and full methods before submission.
+
+## 8 December 2026 — targeted article-text appraisal
+See [GEI_LITERATURE_APPRAISAL_V05.md](GEI_LITERATURE_APPRAISAL_V05.md) for per-reference evidence levels, links and distinctions. Accessible journal and manuscript texts support stronger scope positioning, not superiority claims. Remaining full-text access and independent human verification are required. The exact GPU dataset version is verified by workflow 47894691884; rights still unresolved.

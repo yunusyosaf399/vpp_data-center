@@ -54,8 +54,9 @@ tables=Path("docs/GEI_MANUSCRIPT_TABLES.md").read_text()
 title=draft.splitlines()[0][2:]
 body=draft[draft.index("## Abstract"):draft.index("## References — working DOI list")]
 # Explicitly correct figure first-mention order by placing Fig. 1 before the system details.
-body=body.replace("## 2. Measurement-informed system model","## 2. Measurement-informed system model\n\nThe measurement-informed system and causal control architecture are illustrated in Fig. 1.")
-body=body.replace("Fig. 1 shows the coupled structure. ","")
+body=body.replace("## 2. Measurement-informed system model","## 2. Measurement-informed system model\n\nThe measurement-informed system and historical causal control architecture are illustrated in Fig. 1. The revised delivery-day price assumption and ramp objective are specified in Section 3.4.")
+body=body.replace("Fig. 1 shows the historical coupled structure. ","")
+caps[1]+=" Historical cost-oriented architecture; revised price information, fixed capacity and ramp penalties are described in Section 3.4."
 body=body.replace("tabular Q-learning and continuous-action Soft Actor-Critic (SAC).","tabular Q-learning [13] and continuous-action Soft Actor-Critic (SAC) [14].")
 eqs=[
 r"C\frac{dT}{dt}=P_{\mathrm{IT}}+U_A(T_a-T)-Q",
@@ -100,7 +101,7 @@ refs=[
 "Li P, Han Z, Li Y, Lan Y, Wu D, Wang Z, Han Z. Collaborative optimization of multi-data centers energy system and energy storage scheduling strategy based on load migration. Energy and Buildings 2026;118451. https://doi.org/10.1016/j.enbuild.2026.118451",
 "Xie X, Huang C, Hu Q, Wu Z, Bu S, Li F. Risk-aware coordinated scheduling of battery storage and AI data centers with decoupled multi-layer AI workload models. Applied Energy, article 128836, available online 2026. https://doi.org/10.1016/j.apenergy.2026.128836",
 "Elsayed AAE, Al-Obaidi AA, Farag HEZ. Characterization of high-resolution AI data center training workloads on single and multiple GPU nodes. Scientific Data 2026;13:1268. https://doi.org/10.1038/s41597-026-07496-6",
-"Elsayed AAE, Al-Obaidi AA, Farag HEZ. High-resolution-AI-Data-Center-Training-Workloads-Dataset. Figshare; 2026. https://doi.org/10.6084/m9.figshare.31654879",
+"Elsayed AAE, Al-Obaidi AA, Farag HEZ. High-resolution-AI-Data-Center-Training-Workloads-Dataset. Figshare; 2026. https://doi.org/10.6084/m9.figshare.31654879.v1",
 "Bundesnetzagentur | SMARD.de. Market data downloads: Germany/Luxembourg day-ahead prices. https://www.smard.de/en/downloadcenter/download-market-data/ (accessed 5 December 2026).",
 "Watkins CJCH, Dayan P. Technical note: Q-learning. Machine Learning 1992;8:279–292. https://doi.org/10.1023/A:1022676722315",
 "Haarnoja T, Zhou A, Abbeel P, Levine S. Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor. Proceedings of the 35th International Conference on Machine Learning. PMLR 2018;80:1861–1870. https://proceedings.mlr.press/v80/haarnoja18b.html",
@@ -184,8 +185,8 @@ review=("# Word assembly review — author draft\n\n"
 "Original and revision PNG hashes verified; Figs. 9–10 regenerated from hash-verified EXP11b/c summaries, with complete factorial/paired data and diagnostic CSVs. No simulations changed. "
 "Single-column A4 native Word layout, editable OMML equations and tables. "
 "Official legacy Word template was not applied; final template conformity, page-level visual review and author approval required. "
-"Publisher title/DOI records and algorithm references checked 6 December 2026; full-text appraisal and final issue metadata remain pending. "
-"GPU dataset/SMARD permissions unresolved; draft not cleared for external distribution or submission. "
+"Targeted full-text and excerpt appraisal updated 8 December 2026; see GEI_LITERATURE_APPRAISAL_V05.md. Some closest publisher full texts and final issue metadata remain pending. "
+"GPU CSV byte identity verified against Figshare version 1; conflicting licensing notices and SMARD permissions remain unresolved. Draft not cleared for external distribution or submission. "
 "Cover letter, highlights, title-page template, author declarations and unsent rights requests generated separately. CRediT, funding, conflicts, data availability and AI disclosure require author verification. "
 "Keep identity-bearing repository links outside anonymized review copy.\n\n"
 "Structural checks: "+json.dumps(checks)+"\n")

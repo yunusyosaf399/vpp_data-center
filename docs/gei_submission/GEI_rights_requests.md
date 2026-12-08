@@ -8,7 +8,7 @@ Dear Dr. Elsayed and colleagues,
 
 We are preparing a study on energy management and workload scheduling in GPU data centers using your published training workload dataset (doi:10.6084/m9.figshare.31654879), cited alongside your Scientific Data article (doi:10.1038/s41597-026-07496-6).
 
-We noticed that the Figshare dataset record lists CC BY 4.0, while the upstream GitHub README lists CC BY-NC-ND 4.0. Could you clarify which license applies to the files obtained from Figshare, and whether we may publish original statistical plots and tables of aggregated GPU power, simulated facility-load trajectories derived from session means, and reproducibility data? Please also clarify any conditions for redistribution of source files and for publication in a commercial journal.
+The Figshare record lists CC BY 4.0, while the upstream GitHub README and the license inside the actual Figshare version 1 download (file ID 62953543) state CC BY-NC-ND 4.0. All 95 GPU CSV paths (72 unique sessions, including all 32 node-level sessions) match the frozen experimental inputs by SHA-256 and length. Could you clarify which license applies to the files obtained from Figshare, and whether we may publish original statistical plots and tables of aggregated GPU power, simulated facility-load trajectories derived from session means, and reproducibility data? Please also clarify any conditions for redistribution of source files and for publication in a commercial journal.
 
 We will attribute the source and describe our transformations. We would be grateful for any version-specific restrictions or recommended citation.
 
