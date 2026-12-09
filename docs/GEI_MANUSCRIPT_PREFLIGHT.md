@@ -46,3 +46,6 @@ Successful run 47782491857; seven Word files and ten embedded PNGs verified, all
 
 ## Version 0.5 revision (8 December 2026)
 Targeted accessible-text literature appraisal, compact abstract, explicit oracle constraints, forecast formula and causal execution sequence, historical architecture caption, version-specific dataset provenance and updated permission draft. See GEI_LITERATURE_APPRAISAL_V05.md. Frozen numerical evidence and 16 references retained. Word assembly must be checked before using new draft; no submission clearance granted.
+
+## v0.5 quality check, 9 December 2026
+Word run 48058217049 passed and permanently archived. All seven Word files and ten embedded artwork bytes verified. All 27 rendered pages inspected at overview scale. Consolidated 58-file internal author review package created locally; see [GEI_V05_QA_REPORT.md](GEI_V05_QA_REPORT.md). Remaining layout refinement, template, rights, human review and author approvals prevent submission clearance.
