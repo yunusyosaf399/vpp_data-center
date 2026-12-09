@@ -8,6 +8,8 @@ on:
       - 'scripts/gei_factorial.py'
       - '.github/workflows/gei_manuscript.yml'
       - 'docs/GEI_MANUSCRIPT_DRAFT.md'
+      - 'docs/GEI_MANUSCRIPT_COMPACT_V06.md'
+      - 'scripts/gei_template_probe.py'
       - 'docs/GEI_MANUSCRIPT_TABLES.md'
 permissions:
   contents: write
@@ -54,7 +56,9 @@ jobs:
           command -v pandoc || (sudo apt-get update && sudo apt-get install -y pandoc)
           pip install python-docx==1.1.2 Pillow==11.2.1 numpy==2.2.6 matplotlib==3.10.3
       - name: Assemble Word and supplementary tables
-        run: python scripts/gei_manuscript.py --figures polished/manuscript/gei/figures/47480627524-1 --revisions revision-artwork/revisions --out "$RUNNER_TEMP/gei-word"
+        run: python scripts/gei_manuscript.py --figures polished/manuscript/gei/figures/47480627524-1 --revisions revision-artwork/revisions --out "$RUNNER_TEMP/gei-word" --compact
+      - name: Probe official journal template links (metadata only)
+        run: python scripts/gei_template_probe.py --out "$RUNNER_TEMP/gei-word/template_probe.json"
       - uses: actions/upload-artifact@v4
         with:
           name: gei-word-review-draft

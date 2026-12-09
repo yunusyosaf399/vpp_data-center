@@ -13,6 +13,7 @@ P=argparse.ArgumentParser()
 P.add_argument("--figures",type=Path,required=True)
 P.add_argument("--out",type=Path,required=True)
 P.add_argument("--revisions",type=Path,required=True)
+P.add_argument("--compact",action="store_true",help="Build compact v0.6, preserving full v0.5 source")
 args=P.parse_args()
 out=args.out.resolve();out.mkdir(parents=True,exist_ok=True)
 fig=args.figures.resolve()
@@ -108,10 +109,57 @@ refs=[
 "Yang Y, Chen Y, Yuan M, Zhou H, Zhao Y, Cheng W, Feng H, Wang J, Xiao T, Lin B. Power-energy profiling of AI data center workloads reveals objective-specific grid flexibility and coordination risks. Advances in Applied Energy 2026;100322. https://doi.org/10.1016/j.adapen.2026.100322",
 "Wang Y, Guo Q, Chen M. Providing load flexibility by reshaping power profiles of large language model workloads. Advances in Applied Energy 2025;19:100232. https://doi.org/10.1016/j.adapen.2025.100232"]
 # pandoc interprets bracket text as links only if a definition exists. Explicit paragraph numbers preserved.
-source="% "+title+"\n\n"+body+"\n\n## References\n\n"+"\n\n".join(f"[{i}] {r}" for i,r in enumerate(refs,1))+"\n"
+references="\n\n## References\n\n"+"\n\n".join(f"[{i}] {r}" for i,r in enumerate(refs,1))+"\n"
+source="% "+title+"\n\n"+body+references
 # Declarations are separate, not invented in the anonymous document.
 supp="# Supplementary numerical tables\n\n"+tables[tables.index("## Supplementary Table S1"):tables.index("These working tables")]
 supp=re.sub(r"(?m)^(Source: .+)$",r"\1\n",supp)
+# Compact edition retains complete historical methods and results separately.
+main_figs={2:"1",6:"2",9:"3",10:"4"}
+main_tables={1:"1",4:"2",5:"3"}
+supp_figs={1:"S1",3:"S2",4:"S3",5:"S4",7:"S5",8:"S6"}
+supp_tables={2:"S7",3:"S8"}
+if args.compact:
+    full=body
+    compact=Path("docs/GEI_MANUSCRIPT_COMPACT_V06.md").read_text(encoding="utf-8")
+    compact=compact[compact.index("## Abstract"):]
+    for n,eq in enumerate(eqs,1):
+        compact,nsub=re.subn(r"(?m)^.+?    \("+str(n)+r"\)$",lambda m:"$"+eq+r"\qquad ("+str(n)+")$",compact)
+        assert nsub==1,(n,nsub)
+    def main_fig(m):
+        n=int(m[1]);return figure(n).replace("**Fig. "+str(n)+".**","**Fig. "+main_figs[n]+".**",1)
+    def main_table(m):
+        n=int(m[1]);return table(n).replace("**Table "+str(n)+".","**Table "+main_tables[n]+".",1)
+    compact=re.sub(r"\[\[FIG:(\d+)\]\]",main_fig,compact)
+    compact=re.sub(r"\[\[TABLE:(\d+)\]\]",main_table,compact)
+    assert "[[FIG:" not in compact and "[[TABLE:" not in compact
+    source="% "+title+"\n\n"+compact+references
+    # Preserve exact historical narrative and graphics from the expanded v0.5.
+    hist_methods=full[full.index("### 3.1 Causal joint scheduling"):full.index("### 3.3 Evaluation and metrics")]
+    hist_results=full[full.index("### 4.1 Economic performance and service feasibility"):full.index("### 4.6 Grid-aware coordination on the 73-day evaluation")]
+    # Corrected oracle already in main; do not embed a second copy of Fig. 2.
+    hist_results=hist_results.replace(figure(6),"")
+    assert names[6].as_posix() not in hist_results
+    def remap_fig(m):
+        old=int(m[2]);label=supp_figs.get(old,main_figs.get(old))
+        assert label is not None
+        return m[1]+" "+label
+    def remap_table(m):
+        old=int(m[1]);label=supp_tables.get(old,main_tables.get(old))
+        assert label is not None
+        return "Table "+label
+    hist_results=re.sub(r"(Fig\.|Figure) (\d+)(?!\d)",remap_fig,hist_results)
+    hist_results=re.sub(r"Table (\d+)(?!\d)",remap_table,hist_results)
+    hist_results=re.sub(r"(?m)^### 4\.(\d+) ",lambda m:"### S2."+m[1]+" ",hist_results)
+    hist_methods=hist_methods.replace("### 3.1 ","### S1.1 ").replace("### 3.2 ","### S1.2 ").replace("section 3.1","Section S1.1")
+    caps[1]=caps[1].replace("Section 3.4","Section 3.1 of the main manuscript")
+    arch=figure(1).replace("**Fig. 1.**","**Fig. S1.**",1)
+    supp="# Supplementary methods and results\n\nReference numbers refer to the main manuscript. Figures S1–S6 and Tables S7–S8 preserve the historical v0.5 evidence; the corrected oracle plot is Fig. 2 of the main manuscript.\n\n## S1. Historical control methods\n\n"+arch+hist_methods+"\n\n## S2. Historical results\n\n"+hist_results+"\n\n## S3. Additional numerical tables\n\n"+supp[supp.index("## Supplementary Table S1"):]
+    # Keep preexisting table labels S1–S6; historical tables remain S7–S8.
+    assert all(names[i].as_posix() in supp for i in supp_figs)
+    assert all(names[i].as_posix() not in supp for i in main_figs)
+    (out/"artwork_numbering.json").write_text(json.dumps({"original_main_figures":main_figs,"original_supplementary_figures":supp_figs,"original_main_tables":main_tables,"original_supplementary_tables":supp_tables,"existing_supplementary_tables":"S1–S6 unchanged"},indent=2))
+
 def build(md,name,main=False):
     tmp=out/(name+".md");tmp.write_text(md,encoding="utf-8")
     target=out/(name+".docx")
@@ -177,12 +225,27 @@ from lxml import etree
 with zipfile.ZipFile(a) as z:
     x=etree.fromstring(z.read("word/document.xml"));ns={"w":"http://schemas.openxmlformats.org/wordprocessingml/2006/main","m":"http://schemas.openxmlformats.org/officeDocument/2006/math","wp":"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"}
     checks={"figures":len(x.xpath("//wp:inline",namespaces=ns)),"tables":len(x.xpath("//w:tbl",namespaces=ns)),"editable_equations":len(x.xpath("//m:oMath",namespaces=ns))}
-assert checks=={"figures":10,"tables":5,"editable_equations":9},checks
-assert len(Document(b).tables)==6,"Supplementary tables were not parsed"
-checks["supplementary_tables"]=6
+expected={"figures":4,"tables":3,"editable_equations":9} if args.compact else {"figures":10,"tables":5,"editable_equations":9}
+assert checks==expected,checks
+sd=Document(b)
+assert len(sd.tables)==(8 if args.compact else 6)
+assert len(sd.inline_shapes)==(6 if args.compact else 0)
+checks["supplementary_tables"]=len(sd.tables)
+checks["supplementary_figures"]=len(sd.inline_shapes)
+def words(text):
+    return len(re.findall(r"\b\w+(?:[’\-]\w+)*\b",text))
+mdoc=Document(a);paragraphs=[p.text for p in mdoc.paragraphs];ix=paragraphs.index("References")
+checks["approx_body_words"]=words("\n".join(paragraphs[:ix]))
+checks["approx_reference_words"]=words("\n".join(paragraphs[ix:]))
+checks["approx_table_words"]=sum(words(c.text) for t in mdoc.tables for row in t.rows for c in row.cells)
+checks["approx_total_words"]=sum(checks[k] for k in ("approx_body_words","approx_reference_words","approx_table_words"))
+if args.compact:
+    assert checks["approx_total_words"]<=5000,checks
+
 review=("# Word assembly review — author draft\n\n"
 "Frozen run 47480627524-1; artwork commit 206606c5dd32f8a5a47078aee990ae93c19bcdaf. "
-"Original and revision PNG hashes verified; Figs. 9–10 regenerated from hash-verified EXP11b/c summaries, with complete factorial/paired data and diagnostic CSVs. No simulations changed. "
+"Original and revision PNG hashes verified; factorial and robustness plots regenerated from hash-verified EXP11b/c summaries. No simulations changed. "+
+("Compact edition: four main figures, six supplementary figures, three main tables and eight supplementary tables; artwork_numbering.json maps immutable source artwork. " if args.compact else "")+
 "Single-column A4 native Word layout, editable OMML equations and tables. "
 "Official legacy Word template was not applied; final template conformity, page-level visual review and author approval required. "
 "Targeted full-text and excerpt appraisal updated 8 December 2026; see GEI_LITERATURE_APPRAISAL_V05.md. Some closest publisher full texts and final issue metadata remain pending. "
@@ -191,5 +254,5 @@ review=("# Word assembly review — author draft\n\n"
 "Keep identity-bearing repository links outside anonymized review copy.\n\n"
 "Structural checks: "+json.dumps(checks)+"\n")
 (out/"GEI_WORD_REVIEW.md").write_text(review)
-(out/"build_manifest.json").write_text(json.dumps({"run":mf["run"],"archive_commit":mf["archive_commit"],"figure_commit":"206606c5dd32f8a5a47078aee990ae93c19bcdaf","revision_sources":revision_sources,"factorial_manifest":factorial_manifest,"checks":checks,"files":{p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in out.glob("*.docx")}},indent=2))
+(out/"build_manifest.json").write_text(json.dumps({"edition":"v0.6 compact" if args.compact else "v0.5 full","run":mf["run"],"archive_commit":mf["archive_commit"],"figure_commit":"206606c5dd32f8a5a47078aee990ae93c19bcdaf","revision_sources":revision_sources,"factorial_manifest":factorial_manifest,"checks":checks,"files":{p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in out.glob("*.docx")}},indent=2))
 print(checks)

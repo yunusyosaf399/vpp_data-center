@@ -49,3 +49,6 @@ Targeted accessible-text literature appraisal, compact abstract, explicit oracle
 
 ## v0.5 quality check, 9 December 2026
 Word run 48058217049 passed and permanently archived. All seven Word files and ten embedded artwork bytes verified. All 27 rendered pages inspected at overview scale. Consolidated 58-file internal author review package created locally; see [GEI_V05_QA_REPORT.md](GEI_V05_QA_REPORT.md). Remaining layout refinement, template, rights, human review and author approvals prevent submission clearance.
+
+## Compact v0.6 editorial edition
+See [GEI_COMPACT_V06_EDITORIAL.md](GEI_COMPACT_V06_EDITORIAL.md). Public journal length guidance suggests about 5,000 words; separate compact main and expanded supplement are assembled from unchanged evidence. Official template probe records retrieval only, not conformity. Previous v0.5 remains the comprehensive research draft. Await build and document QA; submission remains blocked by rights and author approval.
