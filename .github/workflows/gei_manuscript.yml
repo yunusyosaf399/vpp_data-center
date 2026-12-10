@@ -55,7 +55,7 @@ jobs:
           python-version: '3.12'
       - run: |
           command -v pandoc || (sudo apt-get update && sudo apt-get install -y pandoc)
-          sudo apt-get update && sudo apt-get install -y --no-install-recommends libreoffice-writer fonts-liberation
+          sudo apt-get update && sudo apt-get install -y --no-install-recommends libreoffice-writer libreoffice-math fonts-opensymbol fonts-liberation
           pip install python-docx==1.1.2 Pillow==11.2.1 numpy==2.2.6 matplotlib==3.10.3 PyMuPDF==1.26.7
       - name: Assemble Word and supplementary tables
         run: python scripts/gei_manuscript.py --figures polished/manuscript/gei/figures/47480627524-1 --revisions revision-artwork/revisions --out "$RUNNER_TEMP/gei-word" --compact
