@@ -118,11 +118,14 @@ supp=re.sub(r"(?m)^(Source: .+)$",r"\1\n",supp)
 main_figs={2:"1",6:"2",9:"3",10:"4"}
 main_tables={1:"1",4:"2",5:"3"}
 supp_figs={1:"S1",3:"S2",4:"S3",5:"S4",7:"S5",8:"S6"}
-supp_tables={2:"S7",3:"S8"}
+supp_tables={2:"S1",3:"S2"}
+existing_supp_tables={f"S{i}":f"S{i+2}" for i in range(1,7)}
+def remap_existing_supp_tables(text):
+    return re.sub(r"\bS[1-6]\b",lambda m:existing_supp_tables[m[0]],text)
 if args.compact:
     full=body
     compact=Path("docs/GEI_MANUSCRIPT_COMPACT_V06.md").read_text(encoding="utf-8")
-    compact=compact[compact.index("## Abstract"):]
+    compact=remap_existing_supp_tables(compact[compact.index("## Abstract"):])
     for n,eq in enumerate(eqs,1):
         compact,nsub=re.subn(r"(?m)^.+?    \("+str(n)+r"\)$",lambda m:"$"+eq+r"\qquad ("+str(n)+")$",compact)
         assert nsub==1,(n,nsub)
@@ -154,11 +157,11 @@ if args.compact:
     hist_methods=hist_methods.replace("### 3.1 ","### S1.1 ").replace("### 3.2 ","### S1.2 ").replace("section 3.1","Section S1.1")
     caps[1]=caps[1].replace("Section 3.4","Section 3.1 of the main manuscript")
     arch=figure(1).replace("**Fig. 1.**","**Fig. S1.**",1)
-    supp="# Supplementary methods and results\n\nReference numbers refer to the main manuscript. Figures S1–S6 and Tables S7–S8 preserve the historical v0.5 evidence; the corrected oracle plot is Fig. 2 of the main manuscript.\n\n## S1. Historical control methods\n\n"+arch+hist_methods+"\n\n## S2. Historical results\n\n"+hist_results+"\n\n## S3. Additional numerical tables\n\n"+supp[supp.index("## Supplementary Table S1"):]
-    # Keep preexisting table labels S1–S6; historical tables remain S7–S8.
+    supp="# Supplementary methods and results\n\nReference numbers refer to the main manuscript. Figures S1–S6 and Tables S1–S2 preserve the historical v0.5 evidence; the corrected oracle plot is Fig. 2 of the main manuscript.\n\n## S1. Historical control methods\n\n"+arch+hist_methods+"\n\n## S2. Historical results\n\n"+hist_results+"\n\n## S3. Additional numerical tables\n\n"+remap_existing_supp_tables(supp[supp.index("## Supplementary Table S1"):])
+    # Historical tables appear first (S1–S2); previous S1–S6 become S3–S8.
     assert all(names[i].as_posix() in supp for i in supp_figs)
     assert all(names[i].as_posix() not in supp for i in main_figs)
-    (out/"artwork_numbering.json").write_text(json.dumps({"original_main_figures":main_figs,"original_supplementary_figures":supp_figs,"original_main_tables":main_tables,"original_supplementary_tables":supp_tables,"existing_supplementary_tables":"S1–S6 unchanged"},indent=2))
+    (out/"artwork_numbering.json").write_text(json.dumps({"original_main_figures":main_figs,"original_supplementary_figures":supp_figs,"original_main_tables":main_tables,"original_supplementary_tables":supp_tables,"existing_supplementary_tables":existing_supp_tables},indent=2))
 
 def build(md,name,main=False):
     tmp=out/(name+".md");tmp.write_text(md,encoding="utf-8")
@@ -254,5 +257,5 @@ review=("# Word assembly review — author draft\n\n"
 "Keep identity-bearing repository links outside anonymized review copy.\n\n"
 "Structural checks: "+json.dumps(checks)+"\n")
 (out/"GEI_WORD_REVIEW.md").write_text(review)
-(out/"build_manifest.json").write_text(json.dumps({"edition":"v0.6 compact" if args.compact else "v0.5 full","run":mf["run"],"archive_commit":mf["archive_commit"],"figure_commit":"206606c5dd32f8a5a47078aee990ae93c19bcdaf","revision_sources":revision_sources,"factorial_manifest":factorial_manifest,"checks":checks,"files":{p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in out.glob("*.docx")}},indent=2))
+(out/"build_manifest.json").write_text(json.dumps({"edition":"v0.7 compact" if args.compact else "v0.5 full","run":mf["run"],"archive_commit":mf["archive_commit"],"figure_commit":"206606c5dd32f8a5a47078aee990ae93c19bcdaf","revision_sources":revision_sources,"factorial_manifest":factorial_manifest,"checks":checks,"files":{p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in out.glob("*.docx")}},indent=2))
 print(checks)
