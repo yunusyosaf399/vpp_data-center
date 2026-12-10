@@ -1,0 +1,42 @@
+{
+  "formatting_edition": "v0.8",
+  "source_edition": "v0.7 compact",
+  "baseline_archive": "d36b3150467d6d935cfcd71da8d338b0be55fd8c",
+  "publisher_template_sha256": "94b36dd73c90743a21bcad273413267477a6db8585ae662a20d58acd51288ad5",
+  "status": "Internal author-review candidate; no submission clearance",
+  "documents": {
+    "GEI_anonymous_manuscript.docx": {
+      "content_sha256": "0ee89007244b500fc2384b3458fea7a8b98537e09ff548a99578b610310eeb91",
+      "baseline_content_equal": true,
+      "editable_equations_centered": 9,
+      "sha256": "e27b438382f66d97d6ddbea3d8d16ed271f332fe78ae16c069702704693eeb36"
+    },
+    "GEI_supplementary_tables.docx": {
+      "content_sha256": "59eaee791df60059bf8f42b88b34dfafd396ade3d6c7f07fc020c50602bc09a2",
+      "baseline_content_equal": true,
+      "editable_equations_centered": 0,
+      "sha256": "743acd5fb1d3251b544126bd8c95a5d13a0b7e7f0001ae7e4e876603b46f32a0"
+    }
+  },
+  "decisions": {
+    "adopted": {
+      "body_font": "Times New Roman",
+      "body_pt": 10.5,
+      "body_alignment": "justified",
+      "title_pt": 20,
+      "left_right_pt": 51.05,
+      "top_pt": 56.7,
+      "bottom_pt": 76.55
+    },
+    "retained_review_deviations": {
+      "paper": "A4",
+      "columns": 1,
+      "heading_pt": "12/11",
+      "caption_reference_pt": 9.5,
+      "body_spacing": 1.15,
+      "equation_numbering": "original native math numbering preserved, centered as a whole",
+      "inline_math": "unchanged to preserve source content"
+    },
+    "scope": "Selected compatible typography, not exact legacy mixed-column template conformance"
+  }
+}
