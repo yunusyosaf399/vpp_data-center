@@ -1,0 +1,10 @@
+[
+  {
+    "url": "https://www.keaipublishing.com/media/nwxpj2al/7aedc84559fbb0d072259b4158c5d21e_b287338f7f54694e7e29e356f58644c5_8.doc",
+    "error": "WD_PARAGRAPH_ALIGNMENT has no XML mapping for 'start'"
+  },
+  {
+    "url": "https://www.elsevier.com/__data/promis_misc/GEI%20Template.doc",
+    "error": "WD_PARAGRAPH_ALIGNMENT has no XML mapping for 'start'"
+  }
+]

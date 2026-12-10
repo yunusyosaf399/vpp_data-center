@@ -1,0 +1,69 @@
+{
+  "edition": "v0.6 compact",
+  "run": "47480627524-1",
+  "archive_commit": "8a7526f548bb09a0136576e3dca831c9fef17e82",
+  "figure_commit": "206606c5dd32f8a5a47078aee990ae93c19bcdaf",
+  "revision_sources": {
+    "exp11a": {
+      "run": "47618045687-1",
+      "source_commit": "118dd70022dc3faab1569e8ffe7c17aa0e9bd51a",
+      "figure_sha256": "e764a14e3de0a918ff8f1bd61bf49662fd57ca37628120dd13c9ba96ac5b4786"
+    },
+    "exp11b": {
+      "run": "47619719920-1",
+      "source_commit": "d2438837765150450f7e39a23da313716e82c113",
+      "figure_sha256": "23e9503421df08410b2da2ddb15585810139e032c27e1013f9487cfd10c5b7dd"
+    },
+    "exp11c": {
+      "run": "47626671761-1",
+      "source_commit": "f62b622f8db0e444da9230b3d801cfe22124025a",
+      "figure_sha256": "00d20d74724f98dece13d629a8594d797faeae2f4dc9b5993cf89e3bf79a7c00"
+    }
+  },
+  "factorial_manifest": {
+    "input_summary_sha256": {
+      "EXP11b": "d737628fb391420c81cb1d2774d0fe0d1d501eb956da2e826521b46484e0799b",
+      "EXP11c": "a3677072a743fd51a3b648d0ba453c906c9e14472400fe63961f5f864af52130"
+    },
+    "source_runs": [
+      "47619719920-1",
+      "47626671761-1"
+    ],
+    "method": "Exact postprocessing of archived predeclared cases; no simulation rerun; costs summed, ramp ratio of means in 73-day; per-pair percent in robustness.",
+    "files": {
+      "all_120_case_diagnostics.csv": "51c28b77cd79439b4290e2741d9472c94d93b6e32b4f9fe088087ea2e4a4e1a1",
+      "Fig09_factorial.pdf": "634d79ab87ee06eb794ebc0b90bd7de25f56b0c8288c7fd1159144b4408d95ad",
+      "Fig10_robustness_three_references.svg": "017cbb43e4d5a3b4db0224df61a1a536ada135ea29da189dbbf3ceab17ea7325",
+      "robustness_contrast_summary.csv": "3a8443a01835afd4c08c925c10c516981715ad5f39c0e73fa377a8cdd7af408f",
+      "robustness_paired_contrasts.csv": "636390bc6eeb38aa3a29bda060a3d226744111e99a4ce1bcc91bdc6477ea7aa8",
+      "Fig10_robustness_three_references.tiff": "5e57ddab9327c2755c2dbd6fb07fd9e069e299309e68b3fe915e52dab4c9695b",
+      "Fig09_factorial.svg": "168efb7705857626b589d2b80d3ea7643990efd4016329adb1ed73989d044aad",
+      "Fig10_robustness_three_references.pdf": "3bd384880ad17551f7b25903d14b69d5f956d17c56b23e958f27875e2462826c",
+      "Fig09_factorial.png": "5b30892cdfb1b2231ec37e8487fc7625aea68b30ffc4423e77be987ee3be9259",
+      "Fig09_factorial.tiff": "f633e86927d41bbadb92bf426527df19c01ccc9a1e66c2652fbd5fbfe6e3a3ce",
+      "factorial_73day.csv": "248bd5f6a2f91e9e0be961da64b7e8004648e5658dbf95585233a1443ddf7298",
+      "Fig10_robustness_three_references.png": "5df9f50148e72c35096ed8c17c34ca16d2bf17845e7dff8766311a1d3d97d78f",
+      "factorial_73day_contrasts.csv": "c5a7d9a3f11f9dee91451b7f5789e4c320a2221aef1c57b3851307f55b81ff53"
+    }
+  },
+  "checks": {
+    "figures": 4,
+    "tables": 3,
+    "editable_equations": 9,
+    "supplementary_tables": 8,
+    "supplementary_figures": 6,
+    "approx_body_words": 3355,
+    "approx_reference_words": 590,
+    "approx_table_words": 130,
+    "approx_total_words": 4075
+  },
+  "files": {
+    "GEI_author_declarations.docx": "8175c0710b9e29f86fe65a3677ccc79b99fe9a47135871c4b54910790274a813",
+    "GEI_supplementary_tables.docx": "9b2ca9fdd58b161dd7cd378438dd1466cc4a155504699f55f5f2724257eabe8d",
+    "GEI_rights_requests.docx": "84771cbe87aec053129efc397b103bada5e46d0c23e6b0ec50435d1b675549e3",
+    "GEI_highlights.docx": "d60dd27953717f1c26e15df22ddf72215d7407902965f36a768e5f86d40118e1",
+    "GEI_cover_letter.docx": "8802159af64641bc6804d03d91dc11e06f45ef9de3073233e2d19a6afa74bec0",
+    "GEI_title_page.docx": "e89195d1916147ce8ad9b23bb5efabf7268809707f7c7dbb6008bfe9479f1cef",
+    "GEI_anonymous_manuscript.docx": "4d2eab05ea4860727fb7ef4678c1bd5930331fd6834bf801c184be53501eba93"
+  }
+}
