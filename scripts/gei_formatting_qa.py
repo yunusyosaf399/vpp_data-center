@@ -107,6 +107,18 @@ with tempfile.TemporaryDirectory() as td:
                 pages.append({"page":i,"sha256":digest(dest),"text_chars":len(page.get_text()),"out_of_page_blocks":outside})
             assert pages
             report["rendered"][path.name]={"pages":pages,"visual_signoff":"pending human inspection of every page; automated extraction is not visual signoff"}
+    # OMML presence alone does not establish visible math in the PDF.
+    # LibreOffice Math must be installed. Report extraction evidence, and
+    # retain review artifacts even if rendering is blocked.
+    labels={}
+    with fitz.open(qa/(main.stem+".pdf")) as pdf:
+        for i,page in enumerate(pdf,1):
+            for line in page.get_text().splitlines():
+                m=re.search(r"\(\s*([1-9])\s*\)\s*$",line.strip())
+                if m and len(line)<160:
+                    labels.setdefault(m[1],[]).append({"page":i,"line":line[:160]})
+    missing=[str(i) for i in range(1,10) if str(i) not in labels]
+    report["rendered_equations"]={"label_candidates":labels,"missing_labels":missing,"status":"BLOCKED: missing equation labels in PDF extraction" if missing else "All nine labels detected; visual verification still required"}
     # Keep rendered pages and PDF review copies; do not retain publisher template.
 (qa/"preflight.json").write_text(json.dumps(report,indent=2))
 print(json.dumps({k:v for k,v in report.items() if k not in ("artwork","rendered")},indent=2))
