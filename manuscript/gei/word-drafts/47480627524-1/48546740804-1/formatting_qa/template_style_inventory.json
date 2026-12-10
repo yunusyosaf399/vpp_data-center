@@ -1,0 +1,2974 @@
+[
+  {
+    "url": "https://www.keaipublishing.com/media/nwxpj2al/7aedc84559fbb0d072259b4158c5d21e_b287338f7f54694e7e29e356f58644c5_8.doc",
+    "sha256": "94b36dd73c90743a21bcad273413267477a6db8585ae662a20d58acd51288ad5",
+    "inventory": {
+      "sections": [
+        {
+          "width_pt": 595.3,
+          "height_pt": 792.0,
+          "left_pt": 51.05,
+          "right_pt": 51.05,
+          "top_pt": 56.7,
+          "bottom_pt": 76.55,
+          "columns": 1
+        },
+        {
+          "width_pt": 595.3,
+          "height_pt": 792.0,
+          "left_pt": 51.05,
+          "right_pt": 51.05,
+          "top_pt": 56.7,
+          "bottom_pt": 76.55,
+          "columns": 2
+        },
+        {
+          "width_pt": 595.3,
+          "height_pt": 792.0,
+          "left_pt": 51.05,
+          "right_pt": 51.05,
+          "top_pt": 56.7,
+          "bottom_pt": 76.55,
+          "columns": 1
+        },
+        {
+          "width_pt": 595.3,
+          "height_pt": 792.0,
+          "left_pt": 51.05,
+          "right_pt": 51.05,
+          "top_pt": 56.7,
+          "bottom_pt": 76.55,
+          "columns": 2
+        }
+      ],
+      "styles": [
+        {
+          "name": "Normal",
+          "font": "Times New Roman",
+          "size_pt": 10.5,
+          "bold": null,
+          "italic": null,
+          "alignment": "both",
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Heading 1",
+          "font": null,
+          "size_pt": 10.0,
+          "bold": null,
+          "italic": null,
+          "alignment": "center",
+          "space_after_pt": 4.0,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Heading 2",
+          "font": null,
+          "size_pt": 10.0,
+          "bold": null,
+          "italic": true,
+          "alignment": "start",
+          "space_after_pt": 3.0,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Heading 3",
+          "font": null,
+          "size_pt": 10.0,
+          "bold": null,
+          "italic": true,
+          "alignment": "start",
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Heading 4",
+          "font": null,
+          "size_pt": 10.0,
+          "bold": null,
+          "italic": true,
+          "alignment": "start",
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Heading 5",
+          "font": null,
+          "size_pt": 10.0,
+          "bold": null,
+          "italic": true,
+          "alignment": "start",
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Heading 6",
+          "font": null,
+          "size_pt": 10.0,
+          "bold": null,
+          "italic": true,
+          "alignment": "start",
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Heading 7",
+          "font": null,
+          "size_pt": 10.0,
+          "bold": null,
+          "italic": true,
+          "alignment": "start",
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Heading 8",
+          "font": null,
+          "size_pt": 10.0,
+          "bold": null,
+          "italic": true,
+          "alignment": "start",
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Heading 9",
+          "font": null,
+          "size_pt": 10.0,
+          "bold": null,
+          "italic": true,
+          "alignment": "start",
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Heading",
+          "font": "Liberation Sans",
+          "size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": 6.0,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Body Text",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": 6.0,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "List",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Caption",
+          "font": null,
+          "size_pt": 12.0,
+          "bold": null,
+          "italic": true,
+          "alignment": null,
+          "space_after_pt": 6.0,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Index",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "\u9898\u6ce8",
+          "font": null,
+          "size_pt": null,
+          "bold": true,
+          "italic": null,
+          "alignment": "center",
+          "space_after_pt": 2.5,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "\u6279\u6ce8\u6587\u5b57",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "alignment": "start",
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "\u6279\u6ce8\u6846\u6587\u672c",
+          "font": null,
+          "size_pt": 9.0,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Header and Footer",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Footer",
+          "font": null,
+          "size_pt": 9.0,
+          "bold": null,
+          "italic": null,
+          "alignment": "start",
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Header",
+          "font": null,
+          "size_pt": 8.5,
+          "bold": null,
+          "italic": null,
+          "alignment": "end",
+          "space_after_pt": null,
+          "line_spacing": "336",
+          "line_rule": "auto"
+        },
+        {
+          "name": "footnote text",
+          "font": null,
+          "size_pt": 8.0,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "\u6b63\u6587\u6587\u672c\u7f29\u8fdb 3",
+          "font": null,
+          "size_pt": 8.0,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": 6.0,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "\u6279\u6ce8\u4e3b\u9898",
+          "font": null,
+          "size_pt": null,
+          "bold": true,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "MTDisplayEquation",
+          "font": null,
+          "size_pt": 10.0,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "\u6b63\u6587222",
+          "font": null,
+          "size_pt": 10.0,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": "260",
+          "line_rule": "exact"
+        },
+        {
+          "name": "\u6458\u8981\u3001\u5173\u952e\u8bcd",
+          "font": "Times New Roman",
+          "size_pt": 10.0,
+          "bold": null,
+          "italic": null,
+          "alignment": "both",
+          "space_after_pt": null,
+          "line_spacing": "260",
+          "line_rule": "exact"
+        },
+        {
+          "name": "\u516c\u5f0f\u548c\u56fe\u7247",
+          "font": "Calibri",
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "alignment": "center",
+          "space_after_pt": 1.0,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "\u4f5c\u8005\u7b80\u4ecb",
+          "font": null,
+          "size_pt": 8.5,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "\u53c2\u8003\u6587\u732e",
+          "font": null,
+          "size_pt": 8.5,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "\u9875\u77091",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "alignment": "both",
+          "space_after_pt": 1.2,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "\u7a7a\u884c",
+          "font": null,
+          "size_pt": 10.0,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": "200",
+          "line_rule": "exact"
+        },
+        {
+          "name": "\u4f5c\u8005",
+          "font": null,
+          "size_pt": 10.0,
+          "bold": true,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": "1800",
+          "line_rule": "auto"
+        },
+        {
+          "name": "sponsors",
+          "font": "Times New Roman",
+          "size_pt": 8.0,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "\u53c2\u8003\u6587\u732e2",
+          "font": null,
+          "size_pt": 8.5,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "\u9875\u77092",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "alignment": "both",
+          "space_after_pt": null,
+          "line_spacing": "360",
+          "line_rule": "auto"
+        },
+        {
+          "name": "4\u53f7\u6807\u9898",
+          "font": null,
+          "size_pt": 10.0,
+          "bold": true,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": 5.0,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "\u5927\u6807\u98982",
+          "font": null,
+          "size_pt": 16.0,
+          "bold": true,
+          "italic": null,
+          "alignment": "start",
+          "space_after_pt": null,
+          "line_spacing": "432",
+          "line_rule": "auto"
+        },
+        {
+          "name": "Figure Caption",
+          "font": null,
+          "size_pt": 8.0,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "\u56fe\u9898",
+          "font": null,
+          "size_pt": 8.0,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": "260",
+          "line_rule": "exact"
+        },
+        {
+          "name": "\u5927\u6807\u98981",
+          "font": null,
+          "size_pt": 16.0,
+          "bold": true,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": 0.0,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "\u6536\u7a3f\u65e5\u671f",
+          "font": null,
+          "size_pt": 8.5,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "5\u53f7\u6807\u9898",
+          "font": null,
+          "size_pt": 10.0,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": 5.0,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "\u81f4\u8c22",
+          "font": null,
+          "size_pt": 8.5,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Text",
+          "font": null,
+          "size_pt": 10.0,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": "252",
+          "line_rule": "auto"
+        },
+        {
+          "name": "\u8868\u9898",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "alignment": "center",
+          "space_after_pt": 2.4,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "31-BodyText",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": "280",
+          "line_rule": "exact"
+        },
+        {
+          "name": "Standard",
+          "font": "Times New Roman",
+          "size_pt": 12.0,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "\u8bd5\u5377\u6bb5\u843d",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Table Title",
+          "font": null,
+          "size_pt": 8.0,
+          "bold": null,
+          "italic": null,
+          "alignment": "center",
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "figure caption1",
+          "font": "Times New Roman",
+          "size_pt": 8.0,
+          "bold": null,
+          "italic": null,
+          "alignment": "center",
+          "space_after_pt": 10.0,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Equation",
+          "font": null,
+          "size_pt": 10.0,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": "252",
+          "line_rule": "auto"
+        },
+        {
+          "name": "\u5217\u8868\u6bb5\u843d",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "\u4fee\u8ba21",
+          "font": "Times New Roman",
+          "size_pt": 10.5,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Table Contents",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Table Heading",
+          "font": null,
+          "size_pt": null,
+          "bold": true,
+          "italic": null,
+          "alignment": "center",
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Frame Contents",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        }
+      ],
+      "used_styles": [
+        "31-BodyText",
+        "4\u53f7\u6807\u9898",
+        "5\u53f7\u6807\u9898",
+        "Equation",
+        "Normal",
+        "Text",
+        "\u4f5c\u8005",
+        "\u4f5c\u8005\u7b80\u4ecb",
+        "\u5217\u8868\u6bb5\u843d",
+        "\u53c2\u8003\u6587\u732e",
+        "\u53c2\u8003\u6587\u732e2",
+        "\u56fe\u9898",
+        "\u5927\u6807\u98981",
+        "\u6458\u8981\u3001\u5173\u952e\u8bcd",
+        "\u6b63\u6587222",
+        "\u6b63\u6587\u6587\u672c\u7f29\u8fdb 3"
+      ],
+      "paragraph_samples": [
+        {
+          "style": "\u5927\u6807\u98981",
+          "paragraph_index": 0,
+          "alignment": "center",
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": 20.0,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": 20.0,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": 20.0,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "\u4f5c\u8005",
+          "paragraph_index": 1,
+          "alignment": "start",
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": 12.0,
+              "bold": false
+            },
+            {
+              "font": null,
+              "size_pt": 12.0,
+              "bold": false
+            },
+            {
+              "font": null,
+              "size_pt": 12.0,
+              "bold": false
+            }
+          ]
+        },
+        {
+          "style": "\u4f5c\u8005\u7b80\u4ecb",
+          "paragraph_index": 2,
+          "alignment": "start",
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": 10.0,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": 10.0,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": 10.0,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "\u4f5c\u8005",
+          "paragraph_index": 3,
+          "alignment": "start",
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": false
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": false
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": false
+            }
+          ]
+        },
+        {
+          "style": "Normal",
+          "paragraph_index": 4,
+          "alignment": "start",
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": 10.0,
+              "bold": true
+            },
+            {
+              "font": null,
+              "size_pt": 10.0,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": 10.0,
+              "bold": true
+            }
+          ]
+        },
+        {
+          "style": "\u6458\u8981\u3001\u5173\u952e\u8bcd",
+          "paragraph_index": 8,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": true
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "\u6458\u8981\u3001\u5173\u952e\u8bcd",
+          "paragraph_index": 10,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": true
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "4\u53f7\u6807\u9898",
+          "paragraph_index": 11,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": "Arial",
+              "size_pt": 12.0,
+              "bold": false
+            },
+            {
+              "font": "Arial",
+              "size_pt": 12.0,
+              "bold": false
+            },
+            {
+              "font": "Arial",
+              "size_pt": 12.0,
+              "bold": false
+            }
+          ]
+        },
+        {
+          "style": "\u6b63\u6587222",
+          "paragraph_index": 12,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "4\u53f7\u6807\u9898",
+          "paragraph_index": 13,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": "Arial",
+              "size_pt": 12.0,
+              "bold": false
+            },
+            {
+              "font": "Arial",
+              "size_pt": 12.0,
+              "bold": false
+            },
+            {
+              "font": "Arial",
+              "size_pt": 12.0,
+              "bold": false
+            }
+          ]
+        },
+        {
+          "style": "5\u53f7\u6807\u9898",
+          "paragraph_index": 14,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": "Arial",
+              "size_pt": 11.0,
+              "bold": null
+            },
+            {
+              "font": "Arial",
+              "size_pt": 11.0,
+              "bold": null
+            },
+            {
+              "font": "Arial",
+              "size_pt": 11.0,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "\u6b63\u6587222",
+          "paragraph_index": 15,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": true
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "\u6b63\u6587222",
+          "paragraph_index": 16,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "5\u53f7\u6807\u9898",
+          "paragraph_index": 17,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": "Arial",
+              "size_pt": 11.0,
+              "bold": null
+            },
+            {
+              "font": "Arial",
+              "size_pt": 11.0,
+              "bold": null
+            },
+            {
+              "font": "Arial",
+              "size_pt": 11.0,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "\u6b63\u6587222",
+          "paragraph_index": 18,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "5\u53f7\u6807\u9898",
+          "paragraph_index": 19,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": "Arial",
+              "size_pt": 11.0,
+              "bold": null
+            },
+            {
+              "font": "Arial",
+              "size_pt": 11.0,
+              "bold": null
+            },
+            {
+              "font": "Arial",
+              "size_pt": 11.0,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "Text",
+          "paragraph_index": 20,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "4\u53f7\u6807\u9898",
+          "paragraph_index": 21,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": "Arial",
+              "size_pt": 12.0,
+              "bold": false
+            },
+            {
+              "font": "Arial",
+              "size_pt": 12.0,
+              "bold": false
+            },
+            {
+              "font": "Arial",
+              "size_pt": 12.0,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "Text",
+          "paragraph_index": 22,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "Text",
+          "paragraph_index": 23,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "Equation",
+          "paragraph_index": 25,
+          "alignment": "end",
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "Text",
+          "paragraph_index": 26,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": true
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "Text",
+          "paragraph_index": 27,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": true
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": true
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": true
+            }
+          ]
+        },
+        {
+          "style": "Text",
+          "paragraph_index": 28,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": true
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": true
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "Text",
+          "paragraph_index": 29,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "Text",
+          "paragraph_index": 30,
+          "alignment": "end",
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "Text",
+          "paragraph_index": 31,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "Text",
+          "paragraph_index": 32,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": true
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": true
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": true
+            }
+          ]
+        },
+        {
+          "style": "Text",
+          "paragraph_index": 33,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "Text",
+          "paragraph_index": 34,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "Equation",
+          "paragraph_index": 35,
+          "alignment": "end",
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": true
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": true
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "Equation",
+          "paragraph_index": 36,
+          "alignment": "end",
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": true
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": true
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "31-BodyText",
+          "paragraph_index": 37,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": "Arial",
+              "size_pt": 11.0,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "\u5217\u8868\u6bb5\u843d",
+          "paragraph_index": 38,
+          "alignment": "start",
+          "direct_runs": [
+            {
+              "font": "\u65b9\u6b63\u5170\u4ead\u7ec6\u9ed1_GBK;\u9ed1\u4f53",
+              "size_pt": 10.0,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "\u5217\u8868\u6bb5\u843d",
+          "paragraph_index": 39,
+          "alignment": "start",
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": 10.0,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "\u5217\u8868\u6bb5\u843d",
+          "paragraph_index": 40,
+          "alignment": "start",
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": 10.0,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "\u5217\u8868\u6bb5\u843d",
+          "paragraph_index": 41,
+          "alignment": "start",
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": 10.0,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "\u5217\u8868\u6bb5\u843d",
+          "paragraph_index": 42,
+          "alignment": "start",
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": 10.0,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "\u5217\u8868\u6bb5\u843d",
+          "paragraph_index": 43,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": 10.0,
+              "bold": true
+            }
+          ]
+        },
+        {
+          "style": "4\u53f7\u6807\u9898",
+          "paragraph_index": 44,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": "Arial",
+              "size_pt": 12.0,
+              "bold": false
+            },
+            {
+              "font": "Arial",
+              "size_pt": 12.0,
+              "bold": false
+            },
+            {
+              "font": "Arial",
+              "size_pt": 12.0,
+              "bold": false
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "url": "https://www.elsevier.com/__data/promis_misc/GEI%20Template.doc",
+    "sha256": "e92ee0f91772a6b7669bbf868f9bbe944379fd530ad10b9453297cfdb2f4f737",
+    "inventory": {
+      "sections": [
+        {
+          "width_pt": 595.3,
+          "height_pt": 792.0,
+          "left_pt": 51.05,
+          "right_pt": 51.05,
+          "top_pt": 56.7,
+          "bottom_pt": 76.55,
+          "columns": 1
+        },
+        {
+          "width_pt": 595.3,
+          "height_pt": 792.0,
+          "left_pt": 51.05,
+          "right_pt": 51.05,
+          "top_pt": 56.7,
+          "bottom_pt": 76.55,
+          "columns": 1
+        },
+        {
+          "width_pt": 595.3,
+          "height_pt": 792.0,
+          "left_pt": 51.05,
+          "right_pt": 51.05,
+          "top_pt": 56.7,
+          "bottom_pt": 76.55,
+          "columns": 2
+        },
+        {
+          "width_pt": 595.3,
+          "height_pt": 792.0,
+          "left_pt": 51.05,
+          "right_pt": 51.05,
+          "top_pt": 56.7,
+          "bottom_pt": 76.55,
+          "columns": 1
+        },
+        {
+          "width_pt": 595.3,
+          "height_pt": 792.0,
+          "left_pt": 51.05,
+          "right_pt": 51.05,
+          "top_pt": 56.7,
+          "bottom_pt": 76.55,
+          "columns": 2
+        }
+      ],
+      "styles": [
+        {
+          "name": "Normal",
+          "font": "Times New Roman",
+          "size_pt": 10.5,
+          "bold": null,
+          "italic": null,
+          "alignment": "both",
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Heading 1",
+          "font": null,
+          "size_pt": 10.0,
+          "bold": null,
+          "italic": null,
+          "alignment": "center",
+          "space_after_pt": 4.0,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Heading 2",
+          "font": null,
+          "size_pt": 10.0,
+          "bold": null,
+          "italic": true,
+          "alignment": "start",
+          "space_after_pt": 3.0,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Heading 3",
+          "font": null,
+          "size_pt": 10.0,
+          "bold": null,
+          "italic": true,
+          "alignment": "start",
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Heading 4",
+          "font": null,
+          "size_pt": 10.0,
+          "bold": null,
+          "italic": true,
+          "alignment": "start",
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Heading 5",
+          "font": null,
+          "size_pt": 10.0,
+          "bold": null,
+          "italic": true,
+          "alignment": "start",
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Heading 6",
+          "font": null,
+          "size_pt": 10.0,
+          "bold": null,
+          "italic": true,
+          "alignment": "start",
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Heading 7",
+          "font": null,
+          "size_pt": 10.0,
+          "bold": null,
+          "italic": true,
+          "alignment": "start",
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Heading 8",
+          "font": null,
+          "size_pt": 10.0,
+          "bold": null,
+          "italic": true,
+          "alignment": "start",
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Heading 9",
+          "font": null,
+          "size_pt": 10.0,
+          "bold": null,
+          "italic": true,
+          "alignment": "start",
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Heading",
+          "font": "Liberation Sans",
+          "size_pt": 14.0,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": 6.0,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Body Text",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": 6.0,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "List",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Caption",
+          "font": null,
+          "size_pt": 12.0,
+          "bold": null,
+          "italic": true,
+          "alignment": null,
+          "space_after_pt": 6.0,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Index",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "\u6b63\u6587\u6587\u672c\u7f29\u8fdb 3",
+          "font": null,
+          "size_pt": 8.0,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": 6.0,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Header and Footer",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Footer",
+          "font": null,
+          "size_pt": 9.0,
+          "bold": null,
+          "italic": null,
+          "alignment": "start",
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "\u6279\u6ce8\u6846\u6587\u672c",
+          "font": null,
+          "size_pt": 9.0,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "\u6279\u6ce8\u6587\u5b57",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "alignment": "start",
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "\u6279\u6ce8\u4e3b\u9898",
+          "font": null,
+          "size_pt": null,
+          "bold": true,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Header",
+          "font": null,
+          "size_pt": 8.5,
+          "bold": null,
+          "italic": null,
+          "alignment": "end",
+          "space_after_pt": null,
+          "line_spacing": "336",
+          "line_rule": "auto"
+        },
+        {
+          "name": "footnote text",
+          "font": null,
+          "size_pt": 8.0,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "\u9898\u6ce8",
+          "font": null,
+          "size_pt": null,
+          "bold": true,
+          "italic": null,
+          "alignment": "center",
+          "space_after_pt": 2.5,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "\u4f5c\u8005\u7b80\u4ecb",
+          "font": null,
+          "size_pt": 8.5,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "\u6b63\u6587222",
+          "font": null,
+          "size_pt": 10.0,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": "260",
+          "line_rule": "exact"
+        },
+        {
+          "name": "\u53c2\u8003\u6587\u732e",
+          "font": null,
+          "size_pt": 8.5,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "\u9875\u77091",
+          "font": null,
+          "size_pt": 8.5,
+          "bold": null,
+          "italic": null,
+          "alignment": "both",
+          "space_after_pt": 1.2,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "\u7a7a\u884c",
+          "font": null,
+          "size_pt": 10.0,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": "200",
+          "line_rule": "exact"
+        },
+        {
+          "name": "\u4f5c\u8005",
+          "font": null,
+          "size_pt": 10.0,
+          "bold": true,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": "1800",
+          "line_rule": "auto"
+        },
+        {
+          "name": "\u6458\u8981\u3001\u5173\u952e\u8bcd",
+          "font": "Times New Roman",
+          "size_pt": 10.0,
+          "bold": null,
+          "italic": null,
+          "alignment": "both",
+          "space_after_pt": null,
+          "line_spacing": "260",
+          "line_rule": "exact"
+        },
+        {
+          "name": "sponsors",
+          "font": "Times New Roman",
+          "size_pt": 8.0,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "\u53c2\u8003\u6587\u732e2",
+          "font": null,
+          "size_pt": 8.5,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "\u9875\u77092",
+          "font": null,
+          "size_pt": 8.5,
+          "bold": null,
+          "italic": null,
+          "alignment": "both",
+          "space_after_pt": null,
+          "line_spacing": "360",
+          "line_rule": "auto"
+        },
+        {
+          "name": "4\u53f7\u6807\u9898",
+          "font": null,
+          "size_pt": 10.0,
+          "bold": true,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": 5.0,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "\u5927\u6807\u98982",
+          "font": null,
+          "size_pt": 16.0,
+          "bold": true,
+          "italic": null,
+          "alignment": "start",
+          "space_after_pt": null,
+          "line_spacing": "432",
+          "line_rule": "auto"
+        },
+        {
+          "name": "Figure Caption",
+          "font": null,
+          "size_pt": 8.0,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "\u56fe\u9898",
+          "font": null,
+          "size_pt": 8.0,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": "260",
+          "line_rule": "exact"
+        },
+        {
+          "name": "\u5927\u6807\u98981",
+          "font": null,
+          "size_pt": 16.0,
+          "bold": true,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": 0.0,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "\u6536\u7a3f\u65e5\u671f",
+          "font": null,
+          "size_pt": 8.5,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "5\u53f7\u6807\u9898",
+          "font": null,
+          "size_pt": 10.0,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": 5.0,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "\u81f4\u8c22",
+          "font": null,
+          "size_pt": 8.5,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Text",
+          "font": null,
+          "size_pt": 10.0,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": "252",
+          "line_rule": "auto"
+        },
+        {
+          "name": "\u516c\u5f0f\u548c\u56fe\u7247",
+          "font": "Calibri",
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "alignment": "center",
+          "space_after_pt": 1.0,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "\u8868\u9898",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "alignment": "center",
+          "space_after_pt": 2.4,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "31-BodyText",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": "280",
+          "line_rule": "exact"
+        },
+        {
+          "name": "Standard",
+          "font": "Times New Roman",
+          "size_pt": 12.0,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "MTDisplayEquation",
+          "font": null,
+          "size_pt": 10.0,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "\u8bd5\u5377\u6bb5\u843d",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Table Title",
+          "font": null,
+          "size_pt": 8.0,
+          "bold": null,
+          "italic": null,
+          "alignment": "center",
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "figure caption1",
+          "font": "Times New Roman",
+          "size_pt": 8.0,
+          "bold": null,
+          "italic": null,
+          "alignment": "center",
+          "space_after_pt": 10.0,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Equation",
+          "font": null,
+          "size_pt": 10.0,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": "252",
+          "line_rule": "auto"
+        },
+        {
+          "name": "Table Contents",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Table Heading",
+          "font": null,
+          "size_pt": null,
+          "bold": true,
+          "italic": null,
+          "alignment": "center",
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        },
+        {
+          "name": "Frame Contents",
+          "font": null,
+          "size_pt": null,
+          "bold": null,
+          "italic": null,
+          "alignment": null,
+          "space_after_pt": null,
+          "line_spacing": null,
+          "line_rule": null
+        }
+      ],
+      "used_styles": [
+        "31-BodyText",
+        "4\u53f7\u6807\u9898",
+        "5\u53f7\u6807\u9898",
+        "Equation",
+        "Normal",
+        "Text",
+        "\u4f5c\u8005",
+        "\u4f5c\u8005\u7b80\u4ecb",
+        "\u53c2\u8003\u6587\u732e",
+        "\u53c2\u8003\u6587\u732e2",
+        "\u56fe\u9898",
+        "\u5927\u6807\u98981",
+        "\u6458\u8981\u3001\u5173\u952e\u8bcd",
+        "\u6b63\u6587222",
+        "\u6b63\u6587\u6587\u672c\u7f29\u8fdb 3"
+      ],
+      "paragraph_samples": [
+        {
+          "style": "\u5927\u6807\u98981",
+          "paragraph_index": 0,
+          "alignment": "center",
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "\u4f5c\u8005",
+          "paragraph_index": 1,
+          "alignment": "center",
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "\u4f5c\u8005\u7b80\u4ecb",
+          "paragraph_index": 3,
+          "alignment": "center",
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "\u4f5c\u8005",
+          "paragraph_index": 4,
+          "alignment": "center",
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": 8.5,
+              "bold": false
+            },
+            {
+              "font": null,
+              "size_pt": 8.5,
+              "bold": false
+            },
+            {
+              "font": null,
+              "size_pt": 8.5,
+              "bold": false
+            }
+          ]
+        },
+        {
+          "style": "Normal",
+          "paragraph_index": 5,
+          "alignment": "center",
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": 8.5,
+              "bold": true
+            },
+            {
+              "font": null,
+              "size_pt": 8.5,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": 8.5,
+              "bold": true
+            }
+          ]
+        },
+        {
+          "style": "\u6458\u8981\u3001\u5173\u952e\u8bcd",
+          "paragraph_index": 10,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": true
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "\u6458\u8981\u3001\u5173\u952e\u8bcd",
+          "paragraph_index": 12,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": true
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": true
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "4\u53f7\u6807\u9898",
+          "paragraph_index": 13,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "\u6b63\u6587222",
+          "paragraph_index": 14,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "4\u53f7\u6807\u9898",
+          "paragraph_index": 15,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "5\u53f7\u6807\u9898",
+          "paragraph_index": 16,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "\u6b63\u6587222",
+          "paragraph_index": 17,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": true
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "\u6b63\u6587222",
+          "paragraph_index": 18,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "5\u53f7\u6807\u9898",
+          "paragraph_index": 19,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "\u6b63\u6587222",
+          "paragraph_index": 20,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "5\u53f7\u6807\u9898",
+          "paragraph_index": 21,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "Text",
+          "paragraph_index": 22,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "4\u53f7\u6807\u9898",
+          "paragraph_index": 23,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "Text",
+          "paragraph_index": 24,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "Text",
+          "paragraph_index": 25,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "Equation",
+          "paragraph_index": 27,
+          "alignment": "end",
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "Text",
+          "paragraph_index": 28,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": true
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "Text",
+          "paragraph_index": 29,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "Text",
+          "paragraph_index": 30,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "Text",
+          "paragraph_index": 31,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "Text",
+          "paragraph_index": 32,
+          "alignment": "end",
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "Text",
+          "paragraph_index": 33,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "31-BodyText",
+          "paragraph_index": 34,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": 10.0,
+              "bold": true
+            },
+            {
+              "font": null,
+              "size_pt": 10.0,
+              "bold": true
+            },
+            {
+              "font": null,
+              "size_pt": 10.0,
+              "bold": true
+            }
+          ]
+        },
+        {
+          "style": "4\u53f7\u6807\u9898",
+          "paragraph_index": 35,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "\u6b63\u6587\u6587\u672c\u7f29\u8fdb 3",
+          "paragraph_index": 36,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": 10.0,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": 10.0,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": 10.0,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "\u6b63\u6587\u6587\u672c\u7f29\u8fdb 3",
+          "paragraph_index": 37,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": 10.0,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": 10.0,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": 10.0,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "\u6b63\u6587\u6587\u672c\u7f29\u8fdb 3",
+          "paragraph_index": 38,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": 10.0,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "\u6b63\u6587\u6587\u672c\u7f29\u8fdb 3",
+          "paragraph_index": 39,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": 10.0,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": 10.0,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": 10.0,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "\u6b63\u6587\u6587\u672c\u7f29\u8fdb 3",
+          "paragraph_index": 40,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": 10.0,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": 10.0,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": 10.0,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "\u6b63\u6587\u6587\u672c\u7f29\u8fdb 3",
+          "paragraph_index": 41,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": 10.0,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": 10.0,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": 10.0,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "\u6b63\u6587\u6587\u672c\u7f29\u8fdb 3",
+          "paragraph_index": 42,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": 10.0,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": 10.0,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": 10.0,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "\u6b63\u6587\u6587\u672c\u7f29\u8fdb 3",
+          "paragraph_index": 43,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": 10.0,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": 10.0,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": 10.0,
+              "bold": true
+            }
+          ]
+        },
+        {
+          "style": "\u6b63\u6587\u6587\u672c\u7f29\u8fdb 3",
+          "paragraph_index": 44,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": 10.0,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": 10.0,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": 10.0,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "Text",
+          "paragraph_index": 45,
+          "alignment": null,
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            },
+            {
+              "font": null,
+              "size_pt": null,
+              "bold": null
+            }
+          ]
+        },
+        {
+          "style": "31-BodyText",
+          "paragraph_index": 46,
+          "alignment": "center",
+          "direct_runs": [
+            {
+              "font": null,
+              "size_pt": 9.0,
+              "bold": true
+            },
+            {
+              "font": null,
+              "size_pt": 9.0,
+              "bold": null
+            }
+          ]
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,401 @@
+{
+  "status": "INTERNAL REVIEW ONLY; no submission clearance",
+  "source_hashes_verified": true,
+  "artwork": {
+    "1": {
+      "original": 2,
+      "sha256": "21645d88e3ce302a087a1d81efd5970b3c5b009392cf25e8b5aaa4b84ef9fa4b",
+      "pixels": [
+        4200,
+        1920
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    "2": {
+      "original": 6,
+      "sha256": "e764a14e3de0a918ff8f1bd61bf49662fd57ca37628120dd13c9ba96ac5b4786",
+      "pixels": [
+        4323,
+        2109
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    "3": {
+      "original": 9,
+      "sha256": "5b30892cdfb1b2231ec37e8487fc7625aea68b30ffc4423e77be987ee3be9259",
+      "pixels": [
+        4323,
+        2350
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    "4": {
+      "original": 10,
+      "sha256": "5df9f50148e72c35096ed8c17c34ca16d2bf17845e7dff8766311a1d3d97d78f",
+      "pixels": [
+        4569,
+        2110
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    "S1": {
+      "original": 1,
+      "sha256": "c837264b03264d6efee5956d76ca9a93d19e8b7e945dc2f5a905a02c9798b809",
+      "pixels": [
+        4200,
+        2280
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    "S2": {
+      "original": 3,
+      "sha256": "1604dff6bd6b543a8287d42d14585897de8cb9e18d35baea097295fec9efa559",
+      "pixels": [
+        4200,
+        2760
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    "S3": {
+      "original": 4,
+      "sha256": "1de174fc1003506053d131a0ed6a938a8f98f98e5d2f498d4e0866a49bb704d3",
+      "pixels": [
+        4200,
+        3180
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    "S4": {
+      "original": 5,
+      "sha256": "7b5cd36067acdeb979319e36a99a416ea3838535e56f12629273ef011dd224be",
+      "pixels": [
+        4200,
+        3000
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    "S5": {
+      "original": 7,
+      "sha256": "7d122002bb5f9640681e03833cd2e4815ce27f3ce45bfcffafdc41f16bddf6ac",
+      "pixels": [
+        4200,
+        3120
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    "S6": {
+      "original": 8,
+      "sha256": "78524e24984aaa086265c66f0414b990b3d43917cf1b8a28edbb208679b4da58",
+      "pixels": [
+        4200,
+        1980
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    }
+  },
+  "main": {
+    "figures": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "tables": [
+      "1",
+      "2",
+      "3"
+    ],
+    "editable_math": 9,
+    "metadata_author_blank": true,
+    "embedded_artwork_hashes_match": true,
+    "layout": [
+      {
+        "width_pt": 595.45,
+        "height_pt": 841.7,
+        "left_pt": 57.6,
+        "right_pt": 57.6,
+        "top_pt": 57.6,
+        "bottom_pt": 57.6,
+        "columns": 1
+      }
+    ]
+  },
+  "supplement": {
+    "figures": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6"
+    ],
+    "tables": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8"
+    ],
+    "editable_math": 0,
+    "metadata_author_blank": true,
+    "embedded_artwork_hashes_match": true,
+    "layout": [
+      {
+        "width_pt": 595.45,
+        "height_pt": 841.7,
+        "left_pt": 57.6,
+        "right_pt": 57.6,
+        "top_pt": 57.6,
+        "bottom_pt": 57.6,
+        "columns": 1
+      }
+    ]
+  },
+  "references": {
+    "numbering": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "all_cited": true,
+    "external_metadata_verification": "not performed by this check"
+  },
+  "template": {
+    "inspected_style_metadata": 2,
+    "status": "STYLE INVENTORY AVAILABLE",
+    "applied": false,
+    "reason": "Manual reconciliation of legacy sample styles with current single-column guidance required; no silent formatting guesses."
+  },
+  "rendered": {
+    "GEI_anonymous_manuscript.docx": {
+      "pages": [
+        {
+          "page": 1,
+          "sha256": "55494214b53a7203cf2ffa67b982f4ce45bebf44aedc7002878319b7cb99faf3",
+          "text_chars": 3813,
+          "out_of_page_blocks": []
+        },
+        {
+          "page": 2,
+          "sha256": "3f19e516451c43917ff37d7277fddec0920b01add74f84af38b75edbcda1146e",
+          "text_chars": 2257,
+          "out_of_page_blocks": []
+        },
+        {
+          "page": 3,
+          "sha256": "110260370ad73ca111ee3282a2e844447e3a35d98d937d0966c09cc4098aea75",
+          "text_chars": 2283,
+          "out_of_page_blocks": []
+        },
+        {
+          "page": 4,
+          "sha256": "c1e729893389bc90960f6d17f71b8915db1996c629317454c1c03c7d9c5b6ad0",
+          "text_chars": 3814,
+          "out_of_page_blocks": []
+        },
+        {
+          "page": 5,
+          "sha256": "1990b0031fd3a34d7cbc943a70d2d3dcb2d92eec4787d8b159f04fb8d8e2d76f",
+          "text_chars": 3872,
+          "out_of_page_blocks": []
+        },
+        {
+          "page": 6,
+          "sha256": "a39299e10e2bb97bcef2b22161894151bd8b3b6ff0ebdcfa691fd853f0f053ae",
+          "text_chars": 1757,
+          "out_of_page_blocks": []
+        },
+        {
+          "page": 7,
+          "sha256": "17ad66756be43fd1dbd8a9f4cbfcbebf6d0dfd425b24ac7d9d0bd81f942e33fe",
+          "text_chars": 2582,
+          "out_of_page_blocks": []
+        },
+        {
+          "page": 8,
+          "sha256": "26c96af2082a2e099a8029c2cea84a95b4bbafde09a70a8918c077edf3c927c3",
+          "text_chars": 2730,
+          "out_of_page_blocks": []
+        },
+        {
+          "page": 9,
+          "sha256": "5cf5c48913f19bd62810ff9cc4d13998a328fc9c2543fc0c3a34d83fc74e3ae7",
+          "text_chars": 3899,
+          "out_of_page_blocks": []
+        },
+        {
+          "page": 10,
+          "sha256": "da06d3a4a4a9538a73f09a1f76ab46904a255456f5eabb757db56a1272a8adc9",
+          "text_chars": 1152,
+          "out_of_page_blocks": []
+        }
+      ],
+      "visual_signoff": "pending human inspection of every page; automated extraction is not visual signoff"
+    },
+    "GEI_supplementary_tables.docx": {
+      "pages": [
+        {
+          "page": 1,
+          "sha256": "8559357eb4b69d0b2b3acc36841f0b6c087ad814943da20afc179a0c6fc49d9f",
+          "text_chars": 2585,
+          "out_of_page_blocks": []
+        },
+        {
+          "page": 2,
+          "sha256": "f6cdf1d2175d4d0a49d9890b4b0edd94458c97af84afd5ab7ce1d4d0c02779fe",
+          "text_chars": 4741,
+          "out_of_page_blocks": []
+        },
+        {
+          "page": 3,
+          "sha256": "51bf4547d1cd1400708111f24bbddbe606485e7ee13d1b4ef4eda36892c648be",
+          "text_chars": 1892,
+          "out_of_page_blocks": []
+        },
+        {
+          "page": 4,
+          "sha256": "e0d525bf036eca1e638ae7be3ad73a6d8848475edec2fedd5db4f94ba9c25161",
+          "text_chars": 1694,
+          "out_of_page_blocks": []
+        },
+        {
+          "page": 5,
+          "sha256": "fdf69ab86a93ec1165d6d8ab0c8048e9ff7fc8c5c72130542fa4c0eb4fa3b321",
+          "text_chars": 1946,
+          "out_of_page_blocks": []
+        },
+        {
+          "page": 6,
+          "sha256": "70ce8dcd3e204ddcf1e89e24e05a6179809082aae5f4202ca2e3886a41378ede",
+          "text_chars": 2416,
+          "out_of_page_blocks": []
+        },
+        {
+          "page": 7,
+          "sha256": "bc5c1e58da7bc39b97a32a15cad2ff7a3ba4332e291277993d5cac5edfc3c22e",
+          "text_chars": 2046,
+          "out_of_page_blocks": []
+        },
+        {
+          "page": 8,
+          "sha256": "516ab398372af99c99d99198fd69e3d76e021bde68d94754216aad39fa9178fc",
+          "text_chars": 1857,
+          "out_of_page_blocks": []
+        },
+        {
+          "page": 9,
+          "sha256": "21c59941edb844c24e4e94bc65b417765d808642218087f1ca6e29e75552a31a",
+          "text_chars": 1890,
+          "out_of_page_blocks": []
+        }
+      ],
+      "visual_signoff": "pending human inspection of every page; automated extraction is not visual signoff"
+    }
+  },
+  "rendered_equations": {
+    "label_candidates": {
+      "1": [
+        {
+          "page": 3,
+          "line": "d t = PI T +U A(T a\u2212T )\u2212Q(1)"
+        }
+      ],
+      "2": [
+        {
+          "page": 3,
+          "line": "](2)"
+        }
+      ],
+      "3": [
+        {
+          "page": 3,
+          "line": "(3)"
+        }
+      ],
+      "4": [
+        {
+          "page": 3,
+          "line": "vt + gt +dt = Pf ac ,t\u2212ut +ct +kt(4)"
+        }
+      ],
+      "5": [
+        {
+          "page": 3,
+          "line": "\u03b7d)(5)"
+        }
+      ],
+      "6": [
+        {
+          "page": 3,
+          "line": "\u03b7d)(6)"
+        }
+      ],
+      "7": [
+        {
+          "page": 3,
+          "line": "\u0394t (7)"
+        }
+      ],
+      "8": [
+        {
+          "page": 4,
+          "line": "Si+\u03f5 t ie(8)"
+        }
+      ],
+      "9": [
+        {
+          "page": 4,
+          "line": "A j(9)"
+        }
+      ]
+    },
+    "missing_labels": [],
+    "status": "All nine labels detected; visual verification still required"
+  }
+}
