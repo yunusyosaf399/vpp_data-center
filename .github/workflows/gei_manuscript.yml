@@ -11,6 +11,7 @@ on:
       - 'docs/GEI_MANUSCRIPT_COMPACT_V06.md'
       - 'scripts/gei_template_probe.py'
       - 'scripts/gei_formatting_qa.py'
+      - 'scripts/gei_v08_format.py'
       - 'docs/GEI_MANUSCRIPT_TABLES.md'
 permissions:
   contents: write
@@ -50,6 +51,18 @@ jobs:
             /revisions/exp11c/47626671761-1/manifest.json
             /revisions/exp11c/47626671761-1/summary.json
             /revisions/exp11c/47626671761-1/exp11c_robust_tradeoff.png
+      - uses: actions/checkout@v4
+        with:
+          ref: d36b3150467d6d935cfcd71da8d338b0be55fd8c
+          path: v07-baseline
+          lfs: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /manuscript/gei/word-drafts/47480627524-1/48546740804-1/GEI_anonymous_manuscript.docx
+            /manuscript/gei/word-drafts/47480627524-1/48546740804-1/GEI_supplementary_tables.docx
+            /manuscript/gei/word-drafts/47480627524-1/48546740804-1/build_manifest.json
+            /manuscript/gei/word-drafts/47480627524-1/48546740804-1/artwork_numbering.json
+            /manuscript/gei/word-drafts/47480627524-1/48546740804-1/formatting_qa/template_style_inventory.json
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -61,6 +74,8 @@ jobs:
         run: python scripts/gei_manuscript.py --figures polished/manuscript/gei/figures/47480627524-1 --revisions revision-artwork/revisions --out "$RUNNER_TEMP/gei-word" --compact
       - name: Probe official journal template links (metadata only)
         run: python scripts/gei_template_probe.py --out "$RUNNER_TEMP/gei-word/template_probe.json"
+      - name: Apply v0.8 review styles and verify immutable v0.7 content
+        run: python scripts/gei_v08_format.py --out "$RUNNER_TEMP/gei-word" --baseline v07-baseline/manuscript/gei/word-drafts/47480627524-1/48546740804-1
       - name: Audit compact Word files, template styles and rendered pages
         run: python scripts/gei_formatting_qa.py --out "$RUNNER_TEMP/gei-word" --figures polished/manuscript/gei/figures/47480627524-1 --revisions revision-artwork/revisions
       - uses: actions/upload-artifact@v4
