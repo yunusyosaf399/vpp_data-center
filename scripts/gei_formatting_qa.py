@@ -20,13 +20,18 @@ def convert(path, dest, fmt, profile):
     target=dest/(path.stem+"."+fmt.split(":")[0])
     if not target.is_file() or not target.stat().st_size:raise RuntimeError("Conversion failed: "+str(path))
     return target
+def xmlval(element, path, attr="w:val"):
+    nodes=element.xpath(path)
+    return nodes[0].get(qn(attr)) if nodes else None
+def pt(value):
+    return value.pt if value is not None else None
 def inventory(doc):
-    return {"sections":[{"width_pt":s.page_width.pt,"height_pt":s.page_height.pt,"left_pt":s.left_margin.pt,"right_pt":s.right_margin.pt,"top_pt":s.top_margin.pt,"bottom_pt":s.bottom_margin.pt,"columns":int(s._sectPr.find(qn("w:cols")).get(qn("w:num"),"1")) if s._sectPr.find(qn("w:cols")) is not None else 1} for s in doc.sections],
-    "styles":[{"name":s.name,"font":s.font.name,"size_pt":s.font.size.pt if s.font.size else None,"bold":s.font.bold,"italic":s.font.italic,"alignment":str(s.paragraph_format.alignment),"space_after_pt":s.paragraph_format.space_after.pt if s.paragraph_format.space_after is not None else None,"line_spacing":str(s.paragraph_format.line_spacing)} for s in doc.styles if s.type==1],
+    return {"sections":[{"width_pt":pt(s.page_width),"height_pt":pt(s.page_height),"left_pt":pt(s.left_margin),"right_pt":pt(s.right_margin),"top_pt":pt(s.top_margin),"bottom_pt":pt(s.bottom_margin),"columns":int(s._sectPr.find(qn("w:cols")).get(qn("w:num"),"1")) if s._sectPr.find(qn("w:cols")) is not None else 1} for s in doc.sections],
+    "styles":[{"name":s.name,"font":s.font.name,"size_pt":s.font.size.pt if s.font.size else None,"bold":s.font.bold,"italic":s.font.italic,"alignment":xmlval(s.element,"./w:pPr/w:jc"),"space_after_pt":s.paragraph_format.space_after.pt if s.paragraph_format.space_after is not None else None,"line_spacing":xmlval(s.element,"./w:pPr/w:spacing","w:line"),"line_rule":xmlval(s.element,"./w:pPr/w:spacing","w:lineRule")} for s in doc.styles if s.type==1],
     "used_styles":sorted(set(p.style.name for p in doc.paragraphs if p.text.strip())),
-    "paragraph_samples":[{"style":p.style.name,"text":p.text[:120],"direct_runs":[{"font":r.font.name,"size_pt":r.font.size.pt if r.font.size else None,"bold":r.bold} for r in p.runs[:3]]} for p in doc.paragraphs if p.text.strip()][:40]}
+    "paragraph_samples":[{"style":p.style.name,"paragraph_index":i,"alignment":xmlval(p._p,"./w:pPr/w:jc"),"direct_runs":[{"font":r.font.name,"size_pt":r.font.size.pt if r.font.size else None,"bold":r.bold} for r in p.runs[:3]]} for i,p in enumerate(doc.paragraphs) if p.text.strip()][:40]}
 manifest=json.loads((out/"build_manifest.json").read_text())
-assert manifest["edition"]=="v0.6 compact"
+assert manifest["edition"]=="v0.7 compact"
 for name,h in manifest["files"].items():assert digest(out/name)==h,name
 mapping=json.loads((out/"artwork_numbering.json").read_text())
 names={int(p.name[3:5]):p for p in a.figures.glob("Fig*.png")}
@@ -48,13 +53,13 @@ def audit_doc(path, figs, tables, equations=None):
     text=[p.text for p in d.paragraphs]
     caps=[m.group(1) for t in text if (m:=re.match(r"^Fig\. (S?\d+)\.",t))]
     tc=[m.group(1) for t in text if (m:=re.match(r"^(?:Supplementary )?Table (S?\d+)\.",t))]
-    assert len(d.inline_shapes)==len(figs) and set(caps)==set(figs) and len(caps)==len(figs),(path,caps)
-    assert len(d.tables)==len(tables) and set(tc)==set(tables) and len(tc)==len(tables),(path,tc)
+    assert len(d.inline_shapes)==len(figs) and caps==figs,(path,caps)
+    assert len(d.tables)==len(tables) and tc==tables,(path,tc)
     embedded=[]
     for p in d.paragraphs:
         for b in p._p.xpath(".//a:blip"):
             rel=b.get(qn("r:embed"));embedded.append(hashlib.sha256(d.part.related_parts[rel].blob).hexdigest())
-    assert sorted(embedded)==sorted(artwork[x]["sha256"] for x in figs)
+    assert embedded==[artwork[x]["sha256"] for x in figs]
     if equations is not None:assert len(d._element.xpath(".//m:oMath"))==equations
     assert not d.core_properties.author and not d.core_properties.last_modified_by
     assert not re.search(r"github\.com/yunusyosaf399|pshafiq941|yunusyosaf@gmail", "\n".join(text),re.I)
@@ -86,9 +91,9 @@ with tempfile.TemporaryDirectory() as td:
     # Publisher example text and bytes are not retained; retain only style metadata.
     for entry in inventories:
         if "inventory" in entry:
-            entry["inventory"].pop("paragraph_samples",None)
+            pass  # samples contain only formatting attributes, never publisher text
     (qa/"template_style_inventory.json").write_text(json.dumps(inventories,indent=2))
-    report["template"]={"inspected_style_metadata":sum("inventory" in x for x in inventories),"applied":False,"reason":"Manual reconciliation of legacy sample styles with current single-column guidance required; no silent formatting guesses."}
+    report["template"]={"inspected_style_metadata":sum("inventory" in x for x in inventories),"status":"STYLE INVENTORY AVAILABLE" if any("inventory" in x for x in inventories) else "BLOCKED: template style extraction failed","applied":False,"reason":"Manual reconciliation of legacy sample styles with current single-column guidance required; no silent formatting guesses."}
     report["rendered"]={}
     for path in (main,supp):
         pdf=convert(path,qa,"pdf",profile)
