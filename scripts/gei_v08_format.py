@@ -96,9 +96,22 @@ def style_document(doc, main):
             p.alignment=WD_ALIGN_PARAGRAPH.LEFT
         elif p.style.name in ("Normal","Body Text","First Paragraph","Compact") and t.strip():
             p.alignment=WD_ALIGN_PARAGRAPH.JUSTIFY
+    # Retain numeric alignment and avoid inherited justification in narrow cells.
+    for table in doc.tables:
+        for row in table.rows:
+            for cell in row.cells:
+                for p in cell.paragraphs:
+                    if p.alignment not in (WD_ALIGN_PARAGRAPH.RIGHT,WD_ALIGN_PARAGRAPH.CENTER):
+                        p.alignment=WD_ALIGN_PARAGRAPH.LEFT
+    # Supplemental table captions are followed by a provenance paragraph.
+    # Keep both with the first table row, not on the preceding page.
+    for p in doc.paragraphs:
+        if p.text.startswith("Source:") and p._p.getnext() is not None and p._p.getnext().tag==qn("w:tbl"):
+            p.paragraph_format.keep_with_next=True
+            p.paragraph_format.keep_together=True
     if main:assert math_count==9,math_count
     return math_count
-report={"formatting_edition":"v0.8","source_edition":manifest["edition"],"baseline_archive":"d36b3150467d6d935cfcd71da8d338b0be55fd8c","publisher_template_sha256":template["sha256"],"status":"Internal author-review candidate; no submission clearance","documents":{},"decisions":{"adopted":{"body_font":"Times New Roman","body_pt":10.5,"body_alignment":"justified","title_pt":20,"left_right_pt":51.05,"top_pt":56.7,"bottom_pt":76.55},"retained_review_deviations":{"paper":"A4","columns":1,"heading_pt":"12/11","caption_reference_pt":9.5,"body_spacing":1.15,"equation_numbering":"original native math numbering preserved, centered as a whole","inline_math":"unchanged to preserve source content"},"scope":"Selected compatible typography, not exact legacy mixed-column template conformance"}}
+report={"formatting_edition":"v0.8.1","source_edition":manifest["edition"],"baseline_archive":"d36b3150467d6d935cfcd71da8d338b0be55fd8c","publisher_template_sha256":template["sha256"],"status":"Internal author-review candidate; no submission clearance","documents":{},"decisions":{"adopted":{"body_font":"Times New Roman","body_pt":10.5,"body_alignment":"justified","title_pt":20,"left_right_pt":51.05,"top_pt":56.7,"bottom_pt":76.55},"retained_review_deviations":{"paper":"A4","columns":1,"heading_pt":"12/11","caption_reference_pt":9.5,"body_spacing":1.15,"equation_numbering":"original native math numbering preserved, centered as a whole","inline_math":"unchanged to preserve source content","table_cell_alignment":"left for prose; preserve explicit numeric right and centered alignment","table_source_notes":"keep with first table row"},"scope":"Selected compatible typography, not exact legacy mixed-column template conformance"}}
 for name in ("GEI_anonymous_manuscript.docx","GEI_supplementary_tables.docx"):
     src=out/name; ref=baseline/name
     assert digest(ref)==old["files"][name],name
@@ -112,10 +125,10 @@ for name in ("GEI_anonymous_manuscript.docx","GEI_supplementary_tables.docx"):
     assert after==base_sig,"Formatting changed content: "+name
     manifest["files"][name]=digest(src)
     report["documents"][name]={"content_sha256":sig_hash(after),"baseline_content_equal":True,"editable_equations_centered":count,"sha256":digest(src)}
-manifest["formatting_edition"]="v0.8"
+manifest["formatting_edition"]="v0.8.1"
 manifest["formatting_baseline_commit"]=report["baseline_archive"]
 (out/"build_manifest.json").write_text(json.dumps(manifest,indent=2))
 (out/"GEI_V08_FORMATTING_COMPARISON.json").write_text(json.dumps(report,indent=2))
 with (out/"GEI_WORD_REVIEW.md").open("a") as f:
-    f.write("\n\nv0.8 formatting candidate: selected publisher typography and margins applied to the two research documents; single-column A4 retained. Exact ordered body text, table cells, OMML, embedded artwork and hyperlink targets match the immutable v0.7 archive. See GEI_V08_FORMATTING_COMPARISON.json. Full page inspection and author clearance remain pending.\n")
+    f.write("\n\nv0.8.1 formatting candidate: selected publisher typography and margins applied to the two research documents; single-column A4 retained. Exact ordered body text, table cells, OMML, embedded artwork and hyperlink targets match the immutable v0.7 archive. See GEI_V08_FORMATTING_COMPARISON.json. Full page inspection and author clearance remain pending.\n")
 print(json.dumps(report,indent=2))
