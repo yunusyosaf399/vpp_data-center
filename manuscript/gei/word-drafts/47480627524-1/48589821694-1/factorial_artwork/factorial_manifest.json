@@ -1,0 +1,26 @@
+{
+  "input_summary_sha256": {
+    "EXP11b": "d737628fb391420c81cb1d2774d0fe0d1d501eb956da2e826521b46484e0799b",
+    "EXP11c": "a3677072a743fd51a3b648d0ba453c906c9e14472400fe63961f5f864af52130"
+  },
+  "source_runs": [
+    "47619719920-1",
+    "47626671761-1"
+  ],
+  "method": "Exact postprocessing of archived predeclared cases; no simulation rerun; costs summed, ramp ratio of means in 73-day; per-pair percent in robustness.",
+  "files": {
+    "Fig09_factorial.png": "5b30892cdfb1b2231ec37e8487fc7625aea68b30ffc4423e77be987ee3be9259",
+    "Fig09_factorial.tiff": "f633e86927d41bbadb92bf426527df19c01ccc9a1e66c2652fbd5fbfe6e3a3ce",
+    "factorial_73day_contrasts.csv": "c5a7d9a3f11f9dee91451b7f5789e4c320a2221aef1c57b3851307f55b81ff53",
+    "Fig10_robustness_three_references.tiff": "5e57ddab9327c2755c2dbd6fb07fd9e069e299309e68b3fe915e52dab4c9695b",
+    "all_120_case_diagnostics.csv": "51c28b77cd79439b4290e2741d9472c94d93b6e32b4f9fe088087ea2e4a4e1a1",
+    "Fig09_factorial.pdf": "ec4b834f060a5c49bfa8f6b26f0b6beeb321ecad088fa1bfe0c54300d924def9",
+    "Fig10_robustness_three_references.svg": "7cde8f02da8e661e48b1b028c104d1b3c8679b1d5a86dd0a987e1e75eb51765d",
+    "robustness_contrast_summary.csv": "3a8443a01835afd4c08c925c10c516981715ad5f39c0e73fa377a8cdd7af408f",
+    "factorial_73day.csv": "248bd5f6a2f91e9e0be961da64b7e8004648e5658dbf95585233a1443ddf7298",
+    "Fig10_robustness_three_references.pdf": "52fa04cc0e9c192f62723236cd370054f52bfa24011dcebc1f7c49b0957f97ec",
+    "Fig09_factorial.svg": "c20cd9bf0e7b80b2cf2d3aea06717c23f4bd8d0c6e760ad399a732734086d5e4",
+    "Fig10_robustness_three_references.png": "5df9f50148e72c35096ed8c17c34ca16d2bf17845e7dff8766311a1d3d97d78f",
+    "robustness_paired_contrasts.csv": "636390bc6eeb38aa3a29bda060a3d226744111e99a4ce1bcc91bdc6477ea7aa8"
+  }
+}

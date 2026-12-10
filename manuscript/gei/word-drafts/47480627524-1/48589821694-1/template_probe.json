@@ -1,0 +1,26 @@
+{
+  "checked_utc": "2026-12-10T16:13:48.042069+00:00",
+  "results": [
+    {
+      "url": "https://www.keaipublishing.com/media/nwxpj2al/7aedc84559fbb0d072259b4158c5d21e_b287338f7f54694e7e29e356f58644c5_8.doc",
+      "curl_exit": 0,
+      "response": "200 application/msword",
+      "error": "",
+      "valid_word_signature": true,
+      "signature": "OLE compound",
+      "bytes": 7516672,
+      "sha256": "94b36dd73c90743a21bcad273413267477a6db8585ae662a20d58acd51288ad5"
+    },
+    {
+      "url": "https://www.elsevier.com/__data/promis_misc/GEI%20Template.doc",
+      "curl_exit": 0,
+      "response": "200 application/msword",
+      "error": "",
+      "valid_word_signature": true,
+      "signature": "OLE compound",
+      "bytes": 831841,
+      "sha256": "e92ee0f91772a6b7669bbf868f9bbe944379fd530ad10b9453297cfdb2f4f737"
+    }
+  ],
+  "limitations": "Successful retrieval/signature alone does not establish template style conformity. No publisher file retained or distributed; compact edition is based on public author guidance, not applied template."
+}
