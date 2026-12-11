@@ -1,0 +1,52 @@
+name: GEI author review package
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/gei_author_review.yml'
+      - 'scripts/gei_author_review_package.py'
+      - 'docs/GEI_V081_REFERENCE_AND_AUTHOR_REVIEW.md'
+permissions:
+  contents: write
+concurrency:
+  group: gei-author-review-package
+  cancel-in-progress: false
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/checkout@v4
+        with:
+          ref: e244231e182a60975234f4ac04153c587299d89b
+          path: baseline
+          lfs: false
+          sparse-checkout: |
+            manuscript/gei/word-drafts/47480627524-1/48589821694-1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install python-docx==1.1.2
+      - name: Build curated author-review package and audit registry metadata
+        run: python scripts/gei_author_review_package.py --baseline baseline/manuscript/gei/word-drafts/47480627524-1/48589821694-1 --out "$RUNNER_TEMP/gei-author-review" --docs docs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: GEI-v081-internal-author-review
+          path: ${{ runner.temp }}/gei-author-review/
+          if-no-files-found: error
+      - name: Archive immutable internal author-review package
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch --depth=1 origin gei-publication
+          git switch -c gei-publication FETCH_HEAD
+          dest=manuscript/gei/author-review/48589821694-1/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}
+          mkdir -p "$dest"
+          cp -a "$RUNNER_TEMP/gei-author-review/." "$dest/"
+          git add -f "$dest"
+          git commit -m "Archive internal GEI author-review package and registry audit"
+          git push origin HEAD:gei-publication
