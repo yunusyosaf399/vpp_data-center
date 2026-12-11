@@ -1,0 +1,33 @@
+{
+  "original_main_figures": {
+    "2": "1",
+    "6": "2",
+    "9": "3",
+    "10": "4"
+  },
+  "original_supplementary_figures": {
+    "1": "S1",
+    "3": "S2",
+    "4": "S3",
+    "5": "S4",
+    "7": "S5",
+    "8": "S6"
+  },
+  "original_main_tables": {
+    "1": "1",
+    "4": "2",
+    "5": "3"
+  },
+  "original_supplementary_tables": {
+    "2": "S1",
+    "3": "S2"
+  },
+  "existing_supplementary_tables": {
+    "S1": "S3",
+    "S2": "S4",
+    "S3": "S5",
+    "S4": "S6",
+    "S5": "S7",
+    "S6": "S8"
+  }
+}
