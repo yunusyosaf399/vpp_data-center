@@ -115,11 +115,21 @@ assert [r["feasible"] for r in limits["73_day"]["0.1"]]==[2,3]
 assert [r["feasible"] for r in limits["73_day"]["0.3"]]==[0,0]
 assert [r["feasible"] for r in limits["28_day"]["0.1"]]==[10,24]
 assert [r["feasible"] for r in limits["28_day"]["0.3"]]==[0,22]
-robust={}
-for r in c["pairs"]:
-    if r["grid_limit_kw"]==600 and r["flex_fraction"]==.3:
-        robust.setdefault(r["reference"],[]).append(r)
-rob={k:{"n":len(v),"both_improve":sum(r["cost_delta_pct"]<0 and r["ramp_delta_pct"]<0 for r in v),"mean_cost_pct":statistics.mean(r["cost_delta_pct"] for r in v),"mean_ramp_pct":statistics.mean(r["ramp_delta_pct"] for r in v)} for k,v in robust.items()}
+# Reconstruct all three contrasts from result rows: archived pairs contain
+# only the original two reference policies.
+key=lambda r:(r["seed"],r["profile"],r["case"])
+candidate={key(r):r for r in group(c["results"],"day_ramp_high",600,.3)}
+assert len(candidate)==24
+rob={}
+for label,p,f in [("fixed_it_cost_only","day_cost",0),("matched_flex_cost_only","day_cost",.3),("fixed_it_ramp_aware","day_ramp_high",0)]:
+    baseline={key(r):r for r in group(c["results"],p,600,f)}
+    assert set(baseline)==set(candidate)
+    v=[]
+    for k,r in candidate.items():
+        ref=baseline[k]
+        assert r["feasible"] and ref["feasible"]
+        v.append((pct(r["objective_eur"],ref["objective_eur"]),pct(r["p95_abs_ramp_kw_h"],ref["p95_abs_ramp_kw_h"])))
+    rob[label]={"n":len(v),"both_improve":sum(x<0 and y<0 for x,y in v),"mean_cost_pct":statistics.mean(x for x,y in v),"mean_ramp_pct":statistics.mean(y for x,y in v)}
 assert len(rob)==3 and sorted(x["both_improve"] for x in rob.values())==[0,1,21]
 save(qa/"GEI_V09_HEADLINE_CHECK.json",{"status":"summary arithmetic checked; not independent simulation or human approval","600kw_groups":g,"600kw_contrasts":contrasts,"350kw_feasibility":limits,"robustness_600kw":rob})
 # Exact authorized text replacements, backed by the pinned registry audit.
