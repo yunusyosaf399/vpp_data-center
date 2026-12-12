@@ -1,0 +1,86 @@
+name: GEI v0.9 editorial and evidence review
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/gei_v09_review.yml'
+      - 'scripts/gei_v09_revision.py'
+permissions:
+  contents: write
+concurrency:
+  group: gei-publication-manuscript
+  cancel-in-progress: false
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 179bb4b9df23b241f5db6e0851e964b0f952b039
+          path: author-baseline
+          lfs: false
+          sparse-checkout: |
+            manuscript/gei/author-review/48589821694-1/48755533342-1
+      - uses: actions/checkout@v4
+        with:
+          ref: 8a7526f548bb09a0136576e3dca831c9fef17e82
+          path: frozen-evidence
+          lfs: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /runs/47480627524-1/manifest.json
+            /runs/47480627524-1/exp01/inventory.json
+            /runs/47480627524-1/exp02a/node_gpu_metrics.csv
+            /runs/47480627524-1/exp02a/summary.json
+      - uses: actions/checkout@v4
+        with:
+          ref: abb32faf731aff20089d44ab17f50dc111391e0f
+          path: revision-evidence
+          lfs: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /revisions/exp11b/47619719920-1/manifest.json
+            /revisions/exp11b/47619719920-1/summary.json
+            /revisions/exp11c/47626671761-1/manifest.json
+            /revisions/exp11c/47626671761-1/summary.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install rendering dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends libreoffice-writer libreoffice-math fonts-opensymbol fonts-liberation
+          pip install lxml==5.4.0 PyMuPDF==1.26.7
+      - name: Retrieve exact Figshare version temporarily for read-only schema audit
+        run: |
+          if ! curl --fail --location --retry 1 --connect-timeout 15 --max-time 180 --output "$RUNNER_TEMP/figshare-62953543.zip" https://figshare.com/ndownloader/files/62953543; then
+            rm -f "$RUNNER_TEMP/figshare-62953543.zip"
+            echo "Raw retrieval unavailable; retain frozen diagnostics and report limitation."
+          fi
+      - name: Verify frozen evidence, patch allowed text and render v0.9
+        run: python scripts/gei_v09_revision.py --baseline author-baseline/manuscript/gei/author-review/48589821694-1/48755533342-1 --frozen frozen-evidence/runs/47480627524-1 --revisions revision-evidence/revisions --figshare "$RUNNER_TEMP/figshare-62953543.zip" --out "$RUNNER_TEMP/gei-v09"
+      - name: Remove temporary source archive
+        if: always()
+        run: rm -f "$RUNNER_TEMP/figshare-62953543.zip"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: GEI-v09-internal-author-review
+          path: ${{ runner.temp }}/gei-v09/
+          if-no-files-found: error
+      - name: Archive v0.9 candidate and audit evidence
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch --depth=1 origin gei-publication
+          git switch -c gei-publication FETCH_HEAD
+          dest=manuscript/gei/author-review-v09/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}
+          mkdir -p "$dest"
+          cp -a "$RUNNER_TEMP/gei-v09/." "$dest/"
+          git add -f "$dest"
+          git commit -m "Archive v0.9 internal author-review candidate and evidence checks"
+          git push origin HEAD:gei-publication
