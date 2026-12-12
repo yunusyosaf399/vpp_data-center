@@ -1,0 +1,1356 @@
+{
+  "checked_utc": "2026-12-11T09:35:52.637746+00:00",
+  "baseline_archive": "e244231e182a60975234f4ac04153c587299d89b",
+  "scope": "Registry retrieval and normalized title comparison; not full author/volume verification or rights clearance. Missing records are not evidence of invalid DOI.",
+  "records": [
+    {
+      "ref": 1,
+      "manuscript_record": "[1] Chen M, Zhao Y, Li Y, Peng P, Tang X. Optimal operation of Internet Data Center with PV and energy storage type of UPS clusters. Global Energy Interconnection 2024;7:61–70. https://doi.org/10.1016/j.gloei.2024.01.006",
+      "status": "TITLE_MATCH",
+      "doi": "10.1016/j.gloei.2024.01.006",
+      "registry_url": "https://api.crossref.org/works/10.1016%2Fj.gloei.2024.01.006",
+      "metadata": {
+        "DOI": "10.1016/j.gloei.2024.01.006",
+        "title": [
+          "Optimal operation of Internet Data Center with PV and energy storage type of UPS clusters"
+        ],
+        "author": [
+          {
+            "given": "Man",
+            "family": "Chen",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Yuxin",
+            "family": "Zhao",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Yuxuan",
+            "family": "Li",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Peng",
+            "family": "Peng",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Xisheng",
+            "family": "Tang",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Global Energy Interconnection"
+        ],
+        "volume": "7",
+        "issue": "1",
+        "page": "61-70",
+        "article-number": null,
+        "published": {
+          "date-parts": [
+            [
+              2024,
+              2
+            ]
+          ]
+        },
+        "published-online": null,
+        "published-print": {
+          "date-parts": [
+            [
+              2024,
+              2
+            ]
+          ]
+        },
+        "type": "journal-article"
+      }
+    },
+    {
+      "ref": 2,
+      "manuscript_record": "[2] Yong P, Yang Z, Jiang H, Zhang N, Kang C. Scheduling IDC-based virtual power plants considering backup power. Electric Power Systems Research 2024;234:110673. https://doi.org/10.1016/j.epsr.2024.110673",
+      "status": "TITLE_MATCH",
+      "doi": "10.1016/j.epsr.2024.110673",
+      "registry_url": "https://api.crossref.org/works/10.1016%2Fj.epsr.2024.110673",
+      "metadata": {
+        "DOI": "10.1016/j.epsr.2024.110673",
+        "title": [
+          "Scheduling IDC-based virtual power plants considering backup power"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0002-7969-5604",
+            "authenticated-orcid": false,
+            "given": "Pei",
+            "family": "Yong",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Zhifang",
+            "family": "Yang",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-6261-6922",
+            "authenticated-orcid": false,
+            "given": "Haiyang",
+            "family": "Jiang",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-0366-4657",
+            "authenticated-orcid": false,
+            "given": "Ning",
+            "family": "Zhang",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-2296-8250",
+            "authenticated-orcid": false,
+            "given": "Chongqing",
+            "family": "Kang",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Electric Power Systems Research"
+        ],
+        "volume": "234",
+        "issue": null,
+        "page": "110673",
+        "article-number": "110673",
+        "published": {
+          "date-parts": [
+            [
+              2024,
+              9
+            ]
+          ]
+        },
+        "published-online": null,
+        "published-print": {
+          "date-parts": [
+            [
+              2024,
+              9
+            ]
+          ]
+        },
+        "type": "journal-article"
+      }
+    },
+    {
+      "ref": 3,
+      "manuscript_record": "[3] Zhang Y, Tsiligkaridis A, Paschalidis IC, Coskun AK. Data center and load aggregator coordination towards electricity demand response. Sustainable Computing: Informatics and Systems 2024;42:100957. https://doi.org/10.1016/j.suscom.2024.100957",
+      "status": "TITLE_MATCH",
+      "doi": "10.1016/j.suscom.2024.100957",
+      "registry_url": "https://api.crossref.org/works/10.1016%2Fj.suscom.2024.100957",
+      "metadata": {
+        "DOI": "10.1016/j.suscom.2024.100957",
+        "title": [
+          "Data center and load aggregator coordination towards electricity demand response"
+        ],
+        "author": [
+          {
+            "given": "Yijia",
+            "family": "Zhang",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Athanasios",
+            "family": "Tsiligkaridis",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Ioannis Ch.",
+            "family": "Paschalidis",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Ayse K.",
+            "family": "Coskun",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Sustainable Computing: Informatics and Systems"
+        ],
+        "volume": "42",
+        "issue": null,
+        "page": "100957",
+        "article-number": "100957",
+        "published": {
+          "date-parts": [
+            [
+              2024,
+              4
+            ]
+          ]
+        },
+        "published-online": null,
+        "published-print": {
+          "date-parts": [
+            [
+              2024,
+              4
+            ]
+          ]
+        },
+        "type": "journal-article"
+      }
+    },
+    {
+      "ref": 4,
+      "manuscript_record": "[4] Zeng B, Xu X, Yang F. Assessing the capacity value of demand flexibility from aggregated small Internet data centers in power distribution systems. Global Energy Interconnection 2025;8:460–473. https://doi.org/10.1016/j.gloei.2024.08.013",
+      "status": "TITLE_MATCH",
+      "doi": "10.1016/j.gloei.2024.08.013",
+      "registry_url": "https://api.crossref.org/works/10.1016%2Fj.gloei.2024.08.013",
+      "metadata": {
+        "DOI": "10.1016/j.gloei.2024.08.013",
+        "title": [
+          "Assessing the capacity value of demand flexibility from aggregated small Internet data centers in power distribution systems"
+        ],
+        "author": [
+          {
+            "given": "Bo",
+            "family": "Zeng",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Xinzhu",
+            "family": "Xu",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Fulin",
+            "family": "Yang",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Global Energy Interconnection"
+        ],
+        "volume": "8",
+        "issue": "3",
+        "page": "460-473",
+        "article-number": null,
+        "published": {
+          "date-parts": [
+            [
+              2025,
+              6
+            ]
+          ]
+        },
+        "published-online": null,
+        "published-print": {
+          "date-parts": [
+            [
+              2025,
+              6
+            ]
+          ]
+        },
+        "type": "journal-article"
+      }
+    },
+    {
+      "ref": 5,
+      "manuscript_record": "[5] Caprara A, Yu Y, Teng F, Junyent-Ferré A, Bullich-Massagué E, Aragüés-Peñalba M. Data center workload flexibility for power system demand response: Evidence from Alibaba traces. International Journal of Electrical Power & Energy Systems 2026;178:111940. https://doi.org/10.1016/j.ijepes.2026.111940",
+      "status": "TITLE_MATCH",
+      "doi": "10.1016/j.ijepes.2026.111940",
+      "registry_url": "https://api.crossref.org/works/10.1016%2Fj.ijepes.2026.111940",
+      "metadata": {
+        "DOI": "10.1016/j.ijepes.2026.111940",
+        "title": [
+          "Data center workload flexibility for power system demand response: Evidence from Alibaba traces"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0009-0001-9557-5522",
+            "authenticated-orcid": false,
+            "given": "Adriano",
+            "family": "Caprara",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0009-0006-3365-5603",
+            "authenticated-orcid": false,
+            "given": "Ying",
+            "family": "Yu",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-6828-0294",
+            "authenticated-orcid": false,
+            "given": "Fei",
+            "family": "Teng",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-8500-9906",
+            "authenticated-orcid": false,
+            "given": "Adrià",
+            "family": "Junyent-Ferré",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-4603-1868",
+            "authenticated-orcid": false,
+            "given": "Eduard",
+            "family": "Bullich-Massagué",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-1509-376X",
+            "authenticated-orcid": false,
+            "given": "Mònica",
+            "family": "Aragüés-Peñalba",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "International Journal of Electrical Power &amp; Energy Systems"
+        ],
+        "volume": "178",
+        "issue": null,
+        "page": "111940",
+        "article-number": "111940",
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              5
+            ]
+          ]
+        },
+        "published-online": null,
+        "published-print": {
+          "date-parts": [
+            [
+              2026,
+              5
+            ]
+          ]
+        },
+        "type": "journal-article"
+      }
+    },
+    {
+      "ref": 6,
+      "manuscript_record": "[6] Yang H, Si Y, Liu Y, Mu S, Huang J, Luo Y. Capacity optimization of data center microgrid coupling computing-power and electricity consumption. Global Energy Interconnection 2026. Available online 8 July 2026. https://doi.org/10.1016/j.gloei.2026.06.003",
+      "status": "TITLE_MATCH",
+      "doi": "10.1016/j.gloei.2026.06.003",
+      "registry_url": "https://api.crossref.org/works/10.1016%2Fj.gloei.2026.06.003",
+      "metadata": {
+        "DOI": "10.1016/j.gloei.2026.06.003",
+        "title": [
+          "Capacity optimization of data center microgrid coupling computing-power and electricity consumption"
+        ],
+        "author": [
+          {
+            "given": "Haichao",
+            "family": "Yang",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Yang",
+            "family": "Si",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Youping",
+            "family": "Liu",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Shuyu",
+            "family": "Mu",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "JianQiang",
+            "family": "Huang",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Yong",
+            "family": "Luo",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Global Energy Interconnection"
+        ],
+        "volume": null,
+        "issue": null,
+        "page": null,
+        "article-number": null,
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              7
+            ]
+          ]
+        },
+        "published-online": null,
+        "published-print": {
+          "date-parts": [
+            [
+              2026,
+              7
+            ]
+          ]
+        },
+        "type": "journal-article"
+      }
+    },
+    {
+      "ref": 7,
+      "manuscript_record": "[7] Shamseldein M. Co-Located AI data centers, hydrogen production, and battery storage: a multi-timescale grid-connection assessment. Global Energy Interconnection 2026. Available online 16 September 2026. https://doi.org/10.1016/j.gloei.2026.08.002",
+      "status": "TITLE_MATCH",
+      "doi": "10.1016/j.gloei.2026.08.002",
+      "registry_url": "https://api.crossref.org/works/10.1016%2Fj.gloei.2026.08.002",
+      "metadata": {
+        "DOI": "10.1016/j.gloei.2026.08.002",
+        "title": [
+          "Co-Located AI data centers, hydrogen production, and battery storage: a multi-timescale grid-connection assessment"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0001-9062-2329",
+            "authenticated-orcid": false,
+            "given": "Mohamed",
+            "family": "Shamseldein",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Global Energy Interconnection"
+        ],
+        "volume": null,
+        "issue": null,
+        "page": null,
+        "article-number": null,
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              9
+            ]
+          ]
+        },
+        "published-online": null,
+        "published-print": {
+          "date-parts": [
+            [
+              2026,
+              9
+            ]
+          ]
+        },
+        "type": "journal-article"
+      }
+    },
+    {
+      "ref": 8,
+      "manuscript_record": "[8] Li P, Han Z, Li Y, Lan Y, Wu D, Wang Z, Han Z. Collaborative optimization of multi-data centers energy system and energy storage scheduling strategy based on load migration. Energy and Buildings 2026;118451. https://doi.org/10.1016/j.enbuild.2026.118451",
+      "status": "TITLE_MATCH",
+      "doi": "10.1016/j.enbuild.2026.118451",
+      "registry_url": "https://api.crossref.org/works/10.1016%2Fj.enbuild.2026.118451",
+      "metadata": {
+        "DOI": "10.1016/j.enbuild.2026.118451",
+        "title": [
+          "Collaborative optimization of multi-data centers energy system and energy storage scheduling strategy based on load migration"
+        ],
+        "author": [
+          {
+            "given": "Peng",
+            "family": "Li",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Zhenghao",
+            "family": "Han",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Yonghao",
+            "family": "Li",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Yufan",
+            "family": "Lan",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Di",
+            "family": "Wu",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Zhi",
+            "family": "Wang",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Zhonghe",
+            "family": "Han",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Energy and Buildings"
+        ],
+        "volume": "374",
+        "issue": null,
+        "page": "118451",
+        "article-number": "118451",
+        "published": {
+          "date-parts": [
+            [
+              2027,
+              1
+            ]
+          ]
+        },
+        "published-online": null,
+        "published-print": {
+          "date-parts": [
+            [
+              2027,
+              1
+            ]
+          ]
+        },
+        "type": "journal-article"
+      }
+    },
+    {
+      "ref": 9,
+      "manuscript_record": "[9] Xie X, Huang C, Hu Q, Wu Z, Bu S, Li F. Risk-aware coordinated scheduling of battery storage and AI data centers with decoupled multi-layer AI workload models. Applied Energy, article 128836, available online 2026. https://doi.org/10.1016/j.apenergy.2026.128836",
+      "status": "TITLE_MATCH",
+      "doi": "10.1016/j.apenergy.2026.128836",
+      "registry_url": "https://api.crossref.org/works/10.1016%2Fj.apenergy.2026.128836",
+      "metadata": {
+        "DOI": "10.1016/j.apenergy.2026.128836",
+        "title": [
+          "Risk-aware coordinated scheduling of battery storage and AI data centers with decoupled multi-layer AI workload models"
+        ],
+        "author": [
+          {
+            "given": "Xin",
+            "family": "Xie",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Can",
+            "family": "Huang",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Qinran",
+            "family": "Hu",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Zaijun",
+            "family": "Wu",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Siqi",
+            "family": "Bu",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Fangxing",
+            "family": "Li",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Applied Energy"
+        ],
+        "volume": "427",
+        "issue": null,
+        "page": "128836",
+        "article-number": "128836",
+        "published": {
+          "date-parts": [
+            [
+              2027,
+              1
+            ]
+          ]
+        },
+        "published-online": null,
+        "published-print": {
+          "date-parts": [
+            [
+              2027,
+              1
+            ]
+          ]
+        },
+        "type": "journal-article"
+      }
+    },
+    {
+      "ref": 10,
+      "manuscript_record": "[10] Elsayed AAE, Al-Obaidi AA, Farag HEZ. Characterization of high-resolution AI data center training workloads on single and multiple GPU nodes. Scientific Data 2026;13:1268. https://doi.org/10.1038/s41597-026-07496-6",
+      "status": "TITLE_MATCH",
+      "doi": "10.1038/s41597-026-07496-6",
+      "registry_url": "https://api.crossref.org/works/10.1038%2Fs41597-026-07496-6",
+      "metadata": {
+        "DOI": "10.1038/s41597-026-07496-6",
+        "title": [
+          "Characterization of high-resolution AI data center training workloads on single and multiple GPU nodes"
+        ],
+        "author": [
+          {
+            "given": "Ahmed Abd Elaziz",
+            "family": "Elsayed",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Abdullah Azhar",
+            "family": "Al-Obaidi",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Hany E. Z.",
+            "family": "Farag",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Scientific Data"
+        ],
+        "volume": "13",
+        "issue": "1",
+        "page": null,
+        "article-number": "1268",
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              6,
+              3
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2026,
+              6,
+              3
+            ]
+          ]
+        },
+        "published-print": null,
+        "type": "journal-article"
+      }
+    },
+    {
+      "ref": 11,
+      "manuscript_record": "[11] Elsayed AAE, Al-Obaidi AA, Farag HEZ. High-resolution-AI-Data-Center-Training-Workloads-Dataset. Figshare; 2026. https://doi.org/10.6084/m9.figshare.31654879.v1",
+      "status": "TITLE_MATCH",
+      "doi": "10.6084/m9.figshare.31654879.v1",
+      "registry_url": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.31654879.v1",
+      "metadata": {
+        "doi": "10.6084/m9.figshare.31654879.v1",
+        "title": "High-resolution-AI-Data-Center-Training-Workloads-Dataset",
+        "year": 2026,
+        "creators": [
+          {
+            "name": "Elsayed, Ahmed Abdelaziz",
+            "givenName": "Ahmed Abdelaziz",
+            "familyName": "Elsayed",
+            "affiliation": [],
+            "nameIdentifiers": []
+          },
+          {
+            "name": "Al-Obaidi, Abdullah Azhar",
+            "givenName": "Abdullah Azhar",
+            "familyName": "Al-Obaidi",
+            "nameIdentifiers": [
+              {
+                "schemeUri": "https://orcid.org",
+                "nameIdentifier": "https://orcid.org/0000-0002-6541-8999",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ],
+            "affiliation": []
+          },
+          {
+            "name": "Farag, Hany E. Z.",
+            "givenName": "Hany E. Z.",
+            "familyName": "Farag",
+            "nameIdentifiers": [
+              {
+                "schemeUri": "https://orcid.org",
+                "nameIdentifier": "https://orcid.org/0000-0002-9098-3092",
+                "nameIdentifierScheme": "ORCID"
+              }
+            ],
+            "affiliation": []
+          }
+        ],
+        "publisher": "figshare",
+        "rights": [
+          {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+            "schemeUri": "https://spdx.org/licenses/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX"
+          }
+        ]
+      }
+    },
+    {
+      "ref": 12,
+      "manuscript_record": "[12] Bundesnetzagentur | SMARD.de. Market data downloads: Germany/Luxembourg day-ahead prices. https://www.smard.de/en/downloadcenter/download-market-data/ (accessed 5 December 2026).",
+      "status": "MANUAL_SOURCE",
+      "note": "SMARD official source or PMLR proceedings; see human-readable audit"
+    },
+    {
+      "ref": 13,
+      "manuscript_record": "[13] Watkins CJCH, Dayan P. Technical note: Q-learning. Machine Learning 1992;8:279–292. https://doi.org/10.1023/A:1022676722315",
+      "status": "TITLE_MATCH",
+      "doi": "10.1023/A:1022676722315",
+      "registry_url": "https://api.crossref.org/works/10.1023%2FA%3A1022676722315",
+      "metadata": {
+        "DOI": "10.1023/a:1022676722315",
+        "title": [
+          "Technical Note: Q-Learning"
+        ],
+        "author": [
+          {
+            "given": "Christopher J.C.H.",
+            "family": "Watkins",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Peter",
+            "family": "Dayan",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Machine Learning"
+        ],
+        "volume": "8",
+        "issue": "3-4",
+        "page": "279-292",
+        "article-number": null,
+        "published": {
+          "date-parts": [
+            [
+              1992,
+              5
+            ]
+          ]
+        },
+        "published-online": null,
+        "published-print": {
+          "date-parts": [
+            [
+              1992,
+              5
+            ]
+          ]
+        },
+        "type": "journal-article"
+      }
+    },
+    {
+      "ref": 14,
+      "manuscript_record": "[14] Haarnoja T, Zhou A, Abbeel P, Levine S. Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor. Proceedings of the 35th International Conference on Machine Learning. PMLR 2018;80:1861–1870. https://proceedings.mlr.press/v80/haarnoja18b.html",
+      "status": "MANUAL_SOURCE",
+      "note": "SMARD official source or PMLR proceedings; see human-readable audit"
+    },
+    {
+      "ref": 15,
+      "manuscript_record": "[15] Yang Y, Chen Y, Yuan M, Zhou H, Zhao Y, Cheng W, Feng H, Wang J, Xiao T, Lin B. Power-energy profiling of AI data center workloads reveals objective-specific grid flexibility and coordination risks. Advances in Applied Energy 2026;100322. https://doi.org/10.1016/j.adapen.2026.100322",
+      "status": "TITLE_MATCH",
+      "doi": "10.1016/j.adapen.2026.100322",
+      "registry_url": "https://api.crossref.org/works/10.1016%2Fj.adapen.2026.100322",
+      "metadata": {
+        "DOI": "10.1016/j.adapen.2026.100322",
+        "title": [
+          "Power-energy profiling of AI data center workloads reveals objective-specific grid flexibility and coordination risks"
+        ],
+        "author": [
+          {
+            "given": "Yuren",
+            "family": "Yang",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Yuhao",
+            "family": "Chen",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Mufeng",
+            "family": "Yuan",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Hao",
+            "family": "Zhou",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Yang",
+            "family": "Zhao",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Wei",
+            "family": "Cheng",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Hanzao",
+            "family": "Feng",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Jiaying",
+            "family": "Wang",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Tao",
+            "family": "Xiao",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Borong",
+            "family": "Lin",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Advances in Applied Energy"
+        ],
+        "volume": "24",
+        "issue": null,
+        "page": "100322",
+        "article-number": "100322",
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              12
+            ]
+          ]
+        },
+        "published-online": null,
+        "published-print": {
+          "date-parts": [
+            [
+              2026,
+              12
+            ]
+          ]
+        },
+        "type": "journal-article"
+      }
+    },
+    {
+      "ref": 16,
+      "manuscript_record": "[16] Wang Y, Guo Q, Chen M. Providing load flexibility by reshaping power profiles of large language model workloads. Advances in Applied Energy 2025;19:100232. https://doi.org/10.1016/j.adapen.2025.100232",
+      "status": "TITLE_MATCH",
+      "doi": "10.1016/j.adapen.2025.100232",
+      "registry_url": "https://api.crossref.org/works/10.1016%2Fj.adapen.2025.100232",
+      "metadata": {
+        "DOI": "10.1016/j.adapen.2025.100232",
+        "title": [
+          "Providing load flexibility by reshaping power profiles of large language model workloads"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0002-8405-7383",
+            "authenticated-orcid": false,
+            "given": "Yi",
+            "family": "Wang",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-1435-5796",
+            "authenticated-orcid": false,
+            "given": "Qinglai",
+            "family": "Guo",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Min",
+            "family": "Chen",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Advances in Applied Energy"
+        ],
+        "volume": "19",
+        "issue": null,
+        "page": "100232",
+        "article-number": "100232",
+        "published": {
+          "date-parts": [
+            [
+              2025,
+              9
+            ]
+          ]
+        },
+        "published-online": null,
+        "published-print": {
+          "date-parts": [
+            [
+              2025,
+              9
+            ]
+          ]
+        },
+        "type": "journal-article"
+      }
+    }
+  ]
+}

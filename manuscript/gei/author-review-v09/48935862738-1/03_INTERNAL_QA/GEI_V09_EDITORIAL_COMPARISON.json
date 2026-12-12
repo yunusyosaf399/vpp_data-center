@@ -1,0 +1,99 @@
+{
+  "edition": "v0.9",
+  "baseline_archive": "179bb4b9df23b241f5db6e0851e964b0f952b039",
+  "changes": [
+    {
+      "paragraph": 10,
+      "before": "CPU measurements are unavailable.",
+      "after": "Usable CPU power measurements were unavailable in the selected node sessions."
+    },
+    {
+      "paragraph": 68,
+      "before": "unavailable CPU data",
+      "after": "unavailable CPU power measurements"
+    },
+    {
+      "paragraph": 81,
+      "before": "Energy and Buildings 2026;118451.",
+      "after": "Energy and Buildings 2027;374:118451."
+    },
+    {
+      "paragraph": 82,
+      "before": "Applied Energy, article 128836, available online 2026.",
+      "after": "Applied Energy 2027;427:128836."
+    },
+    {
+      "paragraph": 88,
+      "before": "Advances in Applied Energy 2026;100322.",
+      "after": "Advances in Applied Energy 2026;24:100322."
+    }
+  ],
+  "unchanged_xml_outside_authorized_text": true,
+  "all_other_docx_zip_members_unchanged": true,
+  "supplement_unchanged": true,
+  "rendered_equations": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "sha256": "44f2ad9dc4e24c82fc5f27a22264f99441359dd602a01189447b532068d62135",
+      "out_of_page_blocks": []
+    },
+    {
+      "page": 2,
+      "sha256": "962e66ef12043bee5bdc91a492ca90b1dbd00bcefd24d15bb4e0e20993e73e68",
+      "out_of_page_blocks": []
+    },
+    {
+      "page": 3,
+      "sha256": "60eb78d9e547ddec36ef9b330bb1177cefddd0b11ca319dce8b6634ce3d6cf7f",
+      "out_of_page_blocks": []
+    },
+    {
+      "page": 4,
+      "sha256": "138d91bfc865ecf854820733474859257ec5975b9eb457435565fcaafe67234d",
+      "out_of_page_blocks": []
+    },
+    {
+      "page": 5,
+      "sha256": "2121e0d192a4ae539c3b41bb299b5c6fe919416f9539d2a552d33733ffbc3e98",
+      "out_of_page_blocks": []
+    },
+    {
+      "page": 6,
+      "sha256": "19cce34d61b51143596661831a7e3a9eafd5731cdb5d2b79b5ea4cd08309ed5c",
+      "out_of_page_blocks": []
+    },
+    {
+      "page": 7,
+      "sha256": "5f0253947e0bd0b70284a8a6c34ef4f40c2062e2be47ff32479e5c9b8045b4bf",
+      "out_of_page_blocks": []
+    },
+    {
+      "page": 8,
+      "sha256": "7257eb9efe0272d2ff2d095bead13106163d1f64e5821c68e94dbffa96428926",
+      "out_of_page_blocks": []
+    },
+    {
+      "page": 9,
+      "sha256": "71cab23a832e6a0d84bbd78f2f0e14c4fbe2733ebc616fad15e0676e287e6e1d",
+      "out_of_page_blocks": []
+    },
+    {
+      "page": 10,
+      "sha256": "86a2dbc6269cbb890daaacc8825e40129204041213826eba6a048832b4e902e2",
+      "out_of_page_blocks": []
+    }
+  ],
+  "visual_signoff": "pending review of revised pages",
+  "submission": "HOLD"
+}

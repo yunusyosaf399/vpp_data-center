@@ -1,0 +1,137 @@
+{
+  "status": "summary arithmetic checked; not independent simulation or human approval",
+  "600kw_groups": {
+    "fixed_cost": {
+      "n": 4,
+      "feasible": 4,
+      "shortage_mwh": 0.0,
+      "cost_eur": 109430.51197380132,
+      "mean_p95_ramp": 770.4848250829871
+    },
+    "flex_cost": {
+      "n": 4,
+      "feasible": 4,
+      "shortage_mwh": 0.0,
+      "cost_eur": 97091.32219796993,
+      "mean_p95_ramp": 1426.9114043864615
+    },
+    "fixed_ramp": {
+      "n": 4,
+      "feasible": 4,
+      "shortage_mwh": 0.0,
+      "cost_eur": 111538.77268345836,
+      "mean_p95_ramp": 248.8809783452578
+    },
+    "flex_ramp": {
+      "n": 4,
+      "feasible": 4,
+      "shortage_mwh": 0.0,
+      "cost_eur": 100254.65631533576,
+      "mean_p95_ramp": 326.48079949267697
+    }
+  },
+  "600kw_contrasts": {
+    "fixed_cost": {
+      "cost_pct": -8.385097988632594,
+      "ramp_pct": -57.62657629791573
+    },
+    "flex_cost": {
+      "cost_pct": 3.25810180122561,
+      "ramp_pct": -77.11975680557013
+    },
+    "fixed_ramp": {
+      "cost_pct": -10.116765763728075,
+      "ramp_pct": 31.179490559447064
+    }
+  },
+  "350kw_feasibility": {
+    "73_day": {
+      "0.1": [
+        {
+          "n": 4,
+          "feasible": 2,
+          "shortage_mwh": 0.10595702295783255,
+          "cost_eur": null,
+          "mean_p95_ramp": 718.4166381484667
+        },
+        {
+          "n": 4,
+          "feasible": 3,
+          "shortage_mwh": 0.021137449639680454,
+          "cost_eur": null,
+          "mean_p95_ramp": 256.1250001154335
+        }
+      ],
+      "0.3": [
+        {
+          "n": 4,
+          "feasible": 0,
+          "shortage_mwh": 0.5638918459886461,
+          "cost_eur": null,
+          "mean_p95_ramp": 898.668475268423
+        },
+        {
+          "n": 4,
+          "feasible": 0,
+          "shortage_mwh": 0.14591613238534815,
+          "cost_eur": null,
+          "mean_p95_ramp": 304.22325965833994
+        }
+      ]
+    },
+    "28_day": {
+      "0.1": [
+        {
+          "n": 24,
+          "feasible": 10,
+          "shortage_mwh": 0.31982232822712703,
+          "cost_eur": null,
+          "mean_p95_ramp": 653.8234645979073
+        },
+        {
+          "n": 24,
+          "feasible": 24,
+          "shortage_mwh": 0.0,
+          "cost_eur": 206415.4908202212,
+          "mean_p95_ramp": 236.11074322476318
+        }
+      ],
+      "0.3": [
+        {
+          "n": 24,
+          "feasible": 0,
+          "shortage_mwh": 1.5986469738116929,
+          "cost_eur": null,
+          "mean_p95_ramp": 896.2807690944932
+        },
+        {
+          "n": 24,
+          "feasible": 22,
+          "shortage_mwh": 0.006909547679245747,
+          "cost_eur": null,
+          "mean_p95_ramp": 289.450024592915
+        }
+      ]
+    }
+  },
+  "robustness_600kw": {
+    "fixed_it_cost_only": {
+      "n": 24,
+      "both_improve": 21,
+      "mean_cost_pct": -8.30043569508916,
+      "mean_ramp_pct": -53.502737240232605
+    },
+    "matched_flex_cost_only": {
+      "n": 24,
+      "both_improve": 0,
+      "mean_cost_pct": 5.097250892971676,
+      "mean_ramp_pct": -76.12406625800813
+    },
+    "fixed_it_ramp_aware": {
+      "n": 24,
+      "both_improve": 1,
+      "mean_cost_pct": -10.878908237265037,
+      "mean_ramp_pct": 34.7364547760415
+    }
+  }
+}

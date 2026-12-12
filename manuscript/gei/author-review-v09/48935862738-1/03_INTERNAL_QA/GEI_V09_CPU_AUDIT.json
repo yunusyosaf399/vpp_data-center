@@ -1,0 +1,341 @@
+{
+  "frozen_sessions": 32,
+  "recorded_rows": 1440000,
+  "usable_cpu_power_samples": 0,
+  "all_selected_headers_contain": [
+    "cpu_utilization_percent",
+    "cpu_freq_MHz",
+    "cpu_power_W",
+    "cpu_temp_C"
+  ],
+  "raw_recheck_status": "32 byte-identical sessions rescanned",
+  "note": "CPU power was not usable in selected sessions; GPU-only power does not establish total IT power. Other CPU metrics were not used.",
+  "raw_valid_counts": {
+    "cpu_utilization_percent": 1440000,
+    "cpu_freq_MHz": 1440000,
+    "cpu_power_W": 0,
+    "cpu_temp_C": 0
+  },
+  "raw_sessions": [
+    {
+      "sha256": "408eac80b1acf411deb4cabab87b1f999c0e4ecf1478d422914800b75c288a00",
+      "rows": 45000,
+      "valid_nonnegative_finite": {
+        "cpu_utilization_percent": 45000,
+        "cpu_freq_MHz": 45000,
+        "cpu_power_W": 0,
+        "cpu_temp_C": 0
+      }
+    },
+    {
+      "sha256": "6cf954584c02c554d022219c2038520e3dc6411de072550fcb90d38a80e1ead9",
+      "rows": 45000,
+      "valid_nonnegative_finite": {
+        "cpu_utilization_percent": 45000,
+        "cpu_freq_MHz": 45000,
+        "cpu_power_W": 0,
+        "cpu_temp_C": 0
+      }
+    },
+    {
+      "sha256": "f46587705b20ec65a8e94ca262504441812275e4f59256f7ccb9c77cb39237b3",
+      "rows": 45000,
+      "valid_nonnegative_finite": {
+        "cpu_utilization_percent": 45000,
+        "cpu_freq_MHz": 45000,
+        "cpu_power_W": 0,
+        "cpu_temp_C": 0
+      }
+    },
+    {
+      "sha256": "010c9bd9e04d4fca6581fa0b9ba3aec0eeebd257261c28dc5407074fadf6206e",
+      "rows": 45000,
+      "valid_nonnegative_finite": {
+        "cpu_utilization_percent": 45000,
+        "cpu_freq_MHz": 45000,
+        "cpu_power_W": 0,
+        "cpu_temp_C": 0
+      }
+    },
+    {
+      "sha256": "255d1c7bc5f97f0330fa335bc6184cd6fbf5ff5fdbae004f677f615ca3a46165",
+      "rows": 45000,
+      "valid_nonnegative_finite": {
+        "cpu_utilization_percent": 45000,
+        "cpu_freq_MHz": 45000,
+        "cpu_power_W": 0,
+        "cpu_temp_C": 0
+      }
+    },
+    {
+      "sha256": "ade33ae0003599138bfa02011ed5df5b853f06c04c6335f3a8696cbf610ec132",
+      "rows": 45000,
+      "valid_nonnegative_finite": {
+        "cpu_utilization_percent": 45000,
+        "cpu_freq_MHz": 45000,
+        "cpu_power_W": 0,
+        "cpu_temp_C": 0
+      }
+    },
+    {
+      "sha256": "7f791865b5122ccecae552207a475e54adc71b99f8eb2c20b44442e1bb66476f",
+      "rows": 45000,
+      "valid_nonnegative_finite": {
+        "cpu_utilization_percent": 45000,
+        "cpu_freq_MHz": 45000,
+        "cpu_power_W": 0,
+        "cpu_temp_C": 0
+      }
+    },
+    {
+      "sha256": "f8f7f3674a6c8c15493ac5642d464a20720d4299d70bbe5f87c83ae89e557931",
+      "rows": 45000,
+      "valid_nonnegative_finite": {
+        "cpu_utilization_percent": 45000,
+        "cpu_freq_MHz": 45000,
+        "cpu_power_W": 0,
+        "cpu_temp_C": 0
+      }
+    },
+    {
+      "sha256": "bf0b68f6712ed2f0ce5b8b76bbbfced97461042150056fbb65f3cf8447a2fdb8",
+      "rows": 45000,
+      "valid_nonnegative_finite": {
+        "cpu_utilization_percent": 45000,
+        "cpu_freq_MHz": 45000,
+        "cpu_power_W": 0,
+        "cpu_temp_C": 0
+      }
+    },
+    {
+      "sha256": "66fd092cfc95757c88b9a2b95b981a4e948377ebbf296202a78d93fb508b03ca",
+      "rows": 45000,
+      "valid_nonnegative_finite": {
+        "cpu_utilization_percent": 45000,
+        "cpu_freq_MHz": 45000,
+        "cpu_power_W": 0,
+        "cpu_temp_C": 0
+      }
+    },
+    {
+      "sha256": "acb6322fa64f95898ebf4f0f29b74f9868d779ce4f764b2ce227b674fb132612",
+      "rows": 45000,
+      "valid_nonnegative_finite": {
+        "cpu_utilization_percent": 45000,
+        "cpu_freq_MHz": 45000,
+        "cpu_power_W": 0,
+        "cpu_temp_C": 0
+      }
+    },
+    {
+      "sha256": "28247ca2008cf332c943a61b5d0f4ce6a9c3825848ffb132b701c0fd0ad4b0d8",
+      "rows": 45000,
+      "valid_nonnegative_finite": {
+        "cpu_utilization_percent": 45000,
+        "cpu_freq_MHz": 45000,
+        "cpu_power_W": 0,
+        "cpu_temp_C": 0
+      }
+    },
+    {
+      "sha256": "1feae563dfb95b627b8991dee9c1a1c923285363f343c3e1e091b4ca180d314d",
+      "rows": 45000,
+      "valid_nonnegative_finite": {
+        "cpu_utilization_percent": 45000,
+        "cpu_freq_MHz": 45000,
+        "cpu_power_W": 0,
+        "cpu_temp_C": 0
+      }
+    },
+    {
+      "sha256": "e2fbf4d4759552767f1fecaa7ba906cf75595a809d479bf1e7c6e246cd653205",
+      "rows": 45000,
+      "valid_nonnegative_finite": {
+        "cpu_utilization_percent": 45000,
+        "cpu_freq_MHz": 45000,
+        "cpu_power_W": 0,
+        "cpu_temp_C": 0
+      }
+    },
+    {
+      "sha256": "77e46ce1a25f76b682d8d9fcae6abbc3999929db9db4b8384d353ce38ce22127",
+      "rows": 45000,
+      "valid_nonnegative_finite": {
+        "cpu_utilization_percent": 45000,
+        "cpu_freq_MHz": 45000,
+        "cpu_power_W": 0,
+        "cpu_temp_C": 0
+      }
+    },
+    {
+      "sha256": "6b0157ef6839975581d26a77f5df3d740c702c0be07cc4d0db93c2eed8a14223",
+      "rows": 45000,
+      "valid_nonnegative_finite": {
+        "cpu_utilization_percent": 45000,
+        "cpu_freq_MHz": 45000,
+        "cpu_power_W": 0,
+        "cpu_temp_C": 0
+      }
+    },
+    {
+      "sha256": "717fa9853ea43612b81cd3b6fc60cdc7410046183d3d70560f3e106490a706ce",
+      "rows": 45000,
+      "valid_nonnegative_finite": {
+        "cpu_utilization_percent": 45000,
+        "cpu_freq_MHz": 45000,
+        "cpu_power_W": 0,
+        "cpu_temp_C": 0
+      }
+    },
+    {
+      "sha256": "9955d7e6fc3d69c521c411a5d10ecab5b68d6cc70b9f3107d493a642f08e74c6",
+      "rows": 45000,
+      "valid_nonnegative_finite": {
+        "cpu_utilization_percent": 45000,
+        "cpu_freq_MHz": 45000,
+        "cpu_power_W": 0,
+        "cpu_temp_C": 0
+      }
+    },
+    {
+      "sha256": "3a40a97911997e7842413b7497a497cbcdaa8f4a58c5dce3605cdce0d6227602",
+      "rows": 45000,
+      "valid_nonnegative_finite": {
+        "cpu_utilization_percent": 45000,
+        "cpu_freq_MHz": 45000,
+        "cpu_power_W": 0,
+        "cpu_temp_C": 0
+      }
+    },
+    {
+      "sha256": "77ab55090b19a9518d1b2e5ef431284c032f804c1289efd05fe22f1c710c337e",
+      "rows": 45000,
+      "valid_nonnegative_finite": {
+        "cpu_utilization_percent": 45000,
+        "cpu_freq_MHz": 45000,
+        "cpu_power_W": 0,
+        "cpu_temp_C": 0
+      }
+    },
+    {
+      "sha256": "d37cdfdd6611eb16835d6fe217c0d0feeeed5c357c52a8265bd798d4b166eb69",
+      "rows": 45000,
+      "valid_nonnegative_finite": {
+        "cpu_utilization_percent": 45000,
+        "cpu_freq_MHz": 45000,
+        "cpu_power_W": 0,
+        "cpu_temp_C": 0
+      }
+    },
+    {
+      "sha256": "bb71d18337f6428eaad5b40f53d715eab5b8686aacb0c141947b776bdc163cc6",
+      "rows": 45000,
+      "valid_nonnegative_finite": {
+        "cpu_utilization_percent": 45000,
+        "cpu_freq_MHz": 45000,
+        "cpu_power_W": 0,
+        "cpu_temp_C": 0
+      }
+    },
+    {
+      "sha256": "c87679f6b5d48b01fe5a935c24ee488dd53fa61890493011e1b0f87c65835c44",
+      "rows": 45000,
+      "valid_nonnegative_finite": {
+        "cpu_utilization_percent": 45000,
+        "cpu_freq_MHz": 45000,
+        "cpu_power_W": 0,
+        "cpu_temp_C": 0
+      }
+    },
+    {
+      "sha256": "2da87dca1b1e93bc87b420374fdad4f14c189901643fa92cb885ee937d225082",
+      "rows": 45000,
+      "valid_nonnegative_finite": {
+        "cpu_utilization_percent": 45000,
+        "cpu_freq_MHz": 45000,
+        "cpu_power_W": 0,
+        "cpu_temp_C": 0
+      }
+    },
+    {
+      "sha256": "5f0e0d16455738225a05d93d57576b685414e1fd3aa51c0791b820c43200d833",
+      "rows": 45000,
+      "valid_nonnegative_finite": {
+        "cpu_utilization_percent": 45000,
+        "cpu_freq_MHz": 45000,
+        "cpu_power_W": 0,
+        "cpu_temp_C": 0
+      }
+    },
+    {
+      "sha256": "8a03097b6153403b619542035fb77b96fd977694df31e0553fff79f1fa3eccd9",
+      "rows": 45000,
+      "valid_nonnegative_finite": {
+        "cpu_utilization_percent": 45000,
+        "cpu_freq_MHz": 45000,
+        "cpu_power_W": 0,
+        "cpu_temp_C": 0
+      }
+    },
+    {
+      "sha256": "b766d1447a6139d6a10754c6c28a2d9c6adabc9836d69eef17d5d1aec0e5e7cb",
+      "rows": 45000,
+      "valid_nonnegative_finite": {
+        "cpu_utilization_percent": 45000,
+        "cpu_freq_MHz": 45000,
+        "cpu_power_W": 0,
+        "cpu_temp_C": 0
+      }
+    },
+    {
+      "sha256": "d571da6eb66a6e913bf6541207de55fb7563480e8d943268b8b743b2ace04631",
+      "rows": 45000,
+      "valid_nonnegative_finite": {
+        "cpu_utilization_percent": 45000,
+        "cpu_freq_MHz": 45000,
+        "cpu_power_W": 0,
+        "cpu_temp_C": 0
+      }
+    },
+    {
+      "sha256": "9dc6aa3e77f6eec0e00614d9d17b9558bf91a348bdd8a84306b263b369ed9680",
+      "rows": 45000,
+      "valid_nonnegative_finite": {
+        "cpu_utilization_percent": 45000,
+        "cpu_freq_MHz": 45000,
+        "cpu_power_W": 0,
+        "cpu_temp_C": 0
+      }
+    },
+    {
+      "sha256": "97247f83f465285626a67d2663bfca6af067472e6e065a390a1b350e21ea8e31",
+      "rows": 45000,
+      "valid_nonnegative_finite": {
+        "cpu_utilization_percent": 45000,
+        "cpu_freq_MHz": 45000,
+        "cpu_power_W": 0,
+        "cpu_temp_C": 0
+      }
+    },
+    {
+      "sha256": "2d354ce38c264786cacf69141848ca4f47ebad1c31e7d0e739a960f3b34931bf",
+      "rows": 45000,
+      "valid_nonnegative_finite": {
+        "cpu_utilization_percent": 45000,
+        "cpu_freq_MHz": 45000,
+        "cpu_power_W": 0,
+        "cpu_temp_C": 0
+      }
+    },
+    {
+      "sha256": "9b47a658d3b339a343db7f9307edc3b6db5f01930dd4b938ddb0926430ee2f9d",
+      "rows": 45000,
+      "valid_nonnegative_finite": {
+        "cpu_utilization_percent": 45000,
+        "cpu_freq_MHz": 45000,
+        "cpu_power_W": 0,
+        "cpu_temp_C": 0
+      }
+    }
+  ]
+}
