@@ -1,0 +1,65 @@
+name: GEI independent trajectory review
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/gei_trajectory_review.yml'
+      - 'scripts/gei_independent_trajectory_review.py'
+permissions:
+  contents: write
+concurrency:
+  group: gei-publication-manuscript
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 8a7526f548bb09a0136576e3dca831c9fef17e82
+          path: frozen-evidence
+          lfs: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /runs/47480627524-1/manifest.json
+            /runs/47480627524-1/exp02c/thermal_timeseries.csv.gz
+      - uses: actions/checkout@v4
+        with:
+          ref: abb32faf731aff20089d44ab17f50dc111391e0f
+          path: revision-evidence
+          lfs: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /revisions/exp11b/47619719920-1/manifest.json
+            /revisions/exp11b/47619719920-1/summary.json
+            /revisions/exp11b/47619719920-1/test_*.csv.gz
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.2.6 pandas==2.2.3
+      - name: Recompute physical states, FIFO, input identity and costs
+        run: python scripts/gei_independent_trajectory_review.py --frozen frozen-evidence/runs/47480627524-1 --revision revision-evidence/revisions/exp11b/47619719920-1 --out "$RUNNER_TEMP/gei-trajectory-audit"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: GEI-EXP11b-trajectory-audit
+          path: ${{ runner.temp }}/gei-trajectory-audit/
+          if-no-files-found: warn
+      - name: Preserve audit report on publication branch
+        if: success()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch --depth=1 origin gei-publication
+          git switch -c gei-publication FETCH_HEAD
+          dest=manuscript/gei/trajectory-audit/${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}
+          mkdir -p "$dest"
+          cp "$RUNNER_TEMP/gei-trajectory-audit/GEI_EXP11B_TRAJECTORY_AUDIT.json" "$dest/"
+          git add -f "$dest"
+          git commit -m "Archive independent EXP11b trajectory replay audit"
+          git push origin HEAD:gei-publication
