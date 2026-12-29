@@ -41,7 +41,7 @@ def mode_solver(obj, A_ub,b_ub,A_eq,b_eq,bounds,method):
             ans.x=ans.x[:nv]
     return ans
 def main():
-    p=argparse.ArgumentParser();p.add_argument("--archive",type=Path,required=True);p.add_argument("--out",type=Path,required=True);p.add_argument("--days",type=int,choices=[2,28],default=2);p.add_argument("--case-index",type=int,default=0);a=p.parse_args();a.out.mkdir(parents=True,exist_ok=True)
+    p=argparse.ArgumentParser();p.add_argument("--archive",type=Path,required=True);p.add_argument("--out",type=Path,required=True);p.add_argument("--days",type=int,choices=[2,28,73],default=2);p.add_argument("--case-index",type=int,default=0);a=p.parse_args();a.out.mkdir(parents=True,exist_ok=True)
     m=json.loads((a.archive/"manifest.json").read_text());name="exp02c/thermal_timeseries.csv.gz";f=a.archive/name
     assert hashlib.sha256(f.read_bytes()).hexdigest()==next(r["sha256"] for r in m["files"] if r["path"]==name)
     d=pd.read_csv(f);d=d[d.thermal_scenario=="reference"];series={}
