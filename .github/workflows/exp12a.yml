@@ -1,0 +1,29 @@
+name: EXP12A scheduling decisions
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/exp12a.py', '.github/workflows/exp12a.yml']
+permissions:
+  contents: read
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: abb32faf731aff20089d44ab17f50dc111391e0f
+          path: evidence
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /revisions/exp11b/47619719920-1/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 matplotlib==3.10.3
+      - run: python scripts/exp12a.py --archive evidence/revisions/exp11b/47619719920-1 --out results
+      - uses: actions/upload-artifact@v4
+        with:
+          name: exp12a-scheduling-decisions
+          path: results/
