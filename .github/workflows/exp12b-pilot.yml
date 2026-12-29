@@ -58,7 +58,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: c4b3409761738e31364db44fa3eceda7ca0ea285
+          ref: afdaa0c1a2072cea50fd30a15b6e7dbe026aad70
       - uses: actions/checkout@v4
         with:
           ref: 8a7526f548bb09a0136576e3dca831c9fef17e82
