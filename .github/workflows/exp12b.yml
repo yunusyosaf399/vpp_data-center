@@ -1,0 +1,36 @@
+name: EXP12B MILP smoke test
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/exp12b.py', '.github/workflows/exp12b.yml']
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      MPLBACKEND: Agg
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: 8a7526f548bb09a0136576e3dca831c9fef17e82
+          path: evidence
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /runs/47480627524-1/manifest.json
+            /runs/47480627524-1/exp02c/thermal_timeseries.csv.gz
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 matplotlib==3.10.3
+      - run: python -m scripts.exp12b --archive evidence/runs/47480627524-1 --out results --days 2
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: exp12b-milp-smoke
+          path: results/
