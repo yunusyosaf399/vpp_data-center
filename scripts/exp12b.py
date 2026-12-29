@@ -29,9 +29,16 @@ def mode_solver(obj, A_ub,b_ub,A_eq,b_eq,bounds,method):
     stats.append(dict(status=int(ans.status),seconds=time.perf_counter()-start,gap=float(gap) if gap is not None and np.isfinite(gap) else None))
     # No LP substitution; original evaluator uses its explicit fallback.
     if ans.success:
-        assert not np.any((ans.x[C]>base.EPS)&(ans.x[D]>base.EPS))
-        assert not np.any((ans.x[G]>base.EPS)&(ans.x[K]>base.EPS))
-        ans.x=ans.x[:nv]
+        overlap_b=float(np.max(np.minimum(ans.x[C],ans.x[D])))
+        overlap_g=float(np.max(np.minimum(ans.x[G],ans.x[K])))
+        stats[-1].update(overlap_battery_kw=overlap_b,overlap_grid_kw=overlap_g)
+        if max(overlap_b,overlap_g)>base.EPS:
+            stats[-1]["status"]=4
+            stats[-1]["rejected_mode_violation"]=True
+            print("Rejected MILP plan",overlap_b,overlap_g,flush=True)
+            ans.success=False;ans.status=4
+        else:
+            ans.x=ans.x[:nv]
     return ans
 def main():
     p=argparse.ArgumentParser();p.add_argument("--archive",type=Path,required=True);p.add_argument("--out",type=Path,required=True);p.add_argument("--days",type=int,choices=[2,28],default=2);p.add_argument("--case-index",type=int,default=0);a=p.parse_args();a.out.mkdir(parents=True,exist_ok=True)
@@ -51,6 +58,9 @@ def main():
                     stats.clear();base.linprog=original if solver=="LP" else mode_solver
                     r,frame=base.evaluate(s,base.VAL,base.VAL+a.days*96,dict(base.CFG,grid_import_kw=lim),cap,frac,h,base.POLICIES[pol])
                     r.update(case=case,grid_limit_kw=lim,flex_fraction=frac,deadline_hours=h,policy=pol,solver=solver,days=a.days,solver_status_counts={str(k):sum(x["status"]==k for x in stats) for k in sorted({x["status"] for x in stats})},max_reported_mip_gap=max((x["gap"] for x in stats if x["gap"] is not None),default=None))
+                    r["rejected_mode_plans"]=sum(x.get("rejected_mode_violation",False) for x in stats)
+                    r["max_grid_overlap_kw"]=max((x.get("overlap_grid_kw",0.) for x in stats),default=0.)
+                    r["max_battery_overlap_kw"]=max((x.get("overlap_battery_kw",0.) for x in stats),default=0.)
                     rows.append(r);frame.to_csv(a.out/f"{int(lim)}_{frac}_{pol}_{solver}.csv.gz",index=False,compression="gzip")
                     (a.out/"summary.json").write_text(json.dumps(rows,indent=2,allow_nan=False));print(case,lim,frac,pol,solver,r["feasible"],flush=True)
     assert len(rows)==24
