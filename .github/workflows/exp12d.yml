@@ -1,0 +1,44 @@
+name: EXP12D dispatch comparison
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exp12d.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52481689851
+          name: exp12b-pilot-aggregate
+          path: pilot
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52491100883
+          pattern: exp12c-case-*
+          path: sensitivity
+      - uses: actions/checkout@v4
+        with:
+          ref: 8a7526f548bb09a0136576e3dca831c9fef17e82
+          path: evidence
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /runs/47480627524-1/manifest.json
+            /runs/47480627524-1/exp02c/thermal_timeseries.csv.gz
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 matplotlib==3.10.3
+      - run: python -m scripts.exp12d --archive evidence/runs/47480627524-1 --pilot pilot --sensitivity sensitivity --out results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: exp12d-dispatch-comparison
+          path: results/
