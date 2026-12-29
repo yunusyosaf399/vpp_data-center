@@ -1,0 +1,73 @@
+name: EXP12E forecast stress
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exp12e.yml']
+permissions:
+  contents: read
+jobs:
+  stress:
+    strategy:
+      fail-fast: false
+      matrix:
+        case: [0,1,2,3]
+    runs-on: ubuntu-latest
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: 8a7526f548bb09a0136576e3dca831c9fef17e82
+          path: evidence
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /runs/47480627524-1/manifest.json
+            /runs/47480627524-1/exp02c/thermal_timeseries.csv.gz
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 matplotlib==3.10.3
+      - run: python -m scripts.exp12e --archive evidence/runs/47480627524-1 --out results --case-index ${{ matrix.case }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: exp12e-case-${{ matrix.case }}
+          path: results/
+  aggregate:
+    needs: stress
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: exp12e-case-*
+          path: inputs
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pandas==2.2.3 matplotlib==3.10.3
+      - run: |
+          python - <<'PY'
+          import pandas as pd
+          import matplotlib.pyplot as plt
+          from pathlib import Path
+          p=Path('inputs');o=Path('results');o.mkdir()
+          d=pd.concat([pd.read_csv(f) for f in p.glob('*/stress.csv')]);q=pd.concat([pd.read_csv(f) for f in p.glob('*/pairs.csv')])
+          assert len(d)==192 and len(q)==160
+          assert d.max_audit_residual.max()<=1e-4
+          d.to_csv(o/'stress.csv',index=False);q.to_csv(o/'pairs.csv',index=False)
+          s=d.groupby(['grid_limit_kw','flex_fraction','policy','stress']).agg(feasible=('feasible','sum'),shortage_mwh=('unserved_mwh','sum'),mean_ramp=('p95_abs_ramp_kw_h','mean')).reset_index()
+          s.to_csv(o/'summary.csv',index=False);print(s.to_string(index=False))
+          fig,axs=plt.subplots(2,2,figsize=(10,7),layout='constrained')
+          for ax,((lim,frac),g) in zip(axs.flat,s.groupby(['grid_limit_kw','flex_fraction'])):
+              g.pivot(index='stress',columns='policy',values='feasible').plot.bar(ax=ax,legend=False)
+              ax.set(title=f'{lim:g} kW / {frac:.0%} flex',ylabel='Feasible cases (of 4)',xlabel='',ylim=(0,4.2))
+              ax.tick_params(axis='x',labelrotation=30)
+          axs[0,0].legend(fontsize=8);fig.savefig(o/'forecast_feasibility.png',dpi=600);fig.savefig(o/'forecast_feasibility.pdf')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: exp12e-aggregate
+          path: results/
