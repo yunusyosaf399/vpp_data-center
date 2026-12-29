@@ -1,0 +1,106 @@
+name: EXP12B 28-day matched pilot
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exp12b-pilot.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52477282149
+          name: exp12b-milp-smoke
+          path: smoke
+      - run: |
+          python - <<'PY'
+          import json, pathlib, math
+          r=json.loads(pathlib.Path('smoke/summary.json').read_text())
+          assert len(r)==24
+          assert len({(x['grid_limit_kw'],x['flex_fraction'],x['policy'],x['solver']) for x in r})==24
+          for x in r:
+              assert x['max_audit_residual']<=1e-4
+              assert x['optimization_plans']==48
+              if x['solver']=='MILP':
+                  assert x['plan_opposing_battery_intervals']==0 and x['plan_import_curtailment_intervals']==0
+                  assert sum(x['solver_status_counts'].values())==48
+          lines=['# Smoke numerical audit','|Solver|Feasible|Fallback intervals|Mean solver seconds|','|---|---:|---:|---:|']
+          for s in ['LP','MILP']:
+              q=[x for x in r if x['solver']==s]
+              lines.append(f"|{s}|{sum(x['feasible'] for x in q)}/12|{sum(x['fallback_intervals'] for x in q)}|{sum(x['mean_solver_seconds'] for x in q)/12:.5f}|")
+          report='\n'.join(lines)
+          print(report)
+          pathlib.Path('smoke/audit.md').write_text(report)
+          import os
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:f.write(report)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: exp12b-smoke-audit
+          path: smoke/
+  pilot:
+    needs: audit
+    strategy:
+      fail-fast: false
+      matrix:
+        case: [0,1,2,3]
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      MPLBACKEND: Agg
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: c4b3409761738e31364db44fa3eceda7ca0ea285
+      - uses: actions/checkout@v4
+        with:
+          ref: 8a7526f548bb09a0136576e3dca831c9fef17e82
+          path: evidence
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /runs/47480627524-1/manifest.json
+            /runs/47480627524-1/exp02c/thermal_timeseries.csv.gz
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 matplotlib==3.10.3
+      - run: python -m scripts.exp12b --archive evidence/runs/47480627524-1 --out results --days 28 --case-index ${{ matrix.case }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: exp12b-pilot-case-${{ matrix.case }}
+          path: results/
+  aggregate:
+    needs: pilot
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: exp12b-pilot-case-*
+          path: inputs
+      - run: |
+          python - <<'PY'
+          import csv,json,pathlib
+          p=pathlib.Path('inputs')
+          rows=[r for f in sorted(p.glob('*/summary.json')) for r in json.loads(f.read_text())]
+          assert len(rows)==96 and len({r['case'] for r in rows})==4
+          pairs=[r for f in sorted(p.glob('*/pairs.csv')) for r in csv.DictReader(f.open())]
+          assert len(pairs)==48
+          assert all(r['max_audit_residual']<=1e-4 for r in rows)
+          assert all(r['plan_opposing_battery_intervals']==r['plan_import_curtailment_intervals']==0 for r in rows if r['solver']=='MILP')
+          o=pathlib.Path('aggregate');o.mkdir()
+          (o/'summary.json').write_text(json.dumps(rows,indent=2))
+          with (o/'pairs.csv').open('w') as f:
+              w=csv.DictWriter(f,fieldnames=list(pairs[0]));w.writeheader();w.writerows(pairs)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: exp12b-pilot-aggregate
+          path: aggregate/
