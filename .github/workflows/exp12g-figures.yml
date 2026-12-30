@@ -1,0 +1,102 @@
+name: EXP12G audited publication figures
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/exp12g-figures.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  figures:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52541281903
+          name: exp12f-full-aggregate
+          path: evidence
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.2.6 pandas==2.2.3 matplotlib==3.10.3
+      - name: Audit and generate high-resolution figures
+        run: |
+          python - <<'PY'
+          import json, pathlib
+          import numpy as np
+          import pandas as pd
+          import matplotlib
+          matplotlib.use('Agg')
+          import matplotlib.pyplot as plt
+          inp=pathlib.Path('evidence');o=pathlib.Path('results');o.mkdir()
+          d=pd.DataFrame(json.loads((inp/'summary.json').read_text()))
+          p=pd.read_csv(inp/'pairs.csv')
+          assert len(d)==96 and len(p)==48 and set(d.days)=={73}
+          assert d.max_audit_residual.max()<1e-4
+          m=d[d.solver=='MILP']; l=d[d.solver=='LP']
+          assert int(l.feasible.sum())==int(m.feasible.sum())==35
+          assert (m.plan_import_curtailment_intervals==0).all()
+          assert (m.plan_opposing_battery_intervals==0).all()
+          q=p[p.cost_delta_eur.notna()]
+          assert len(q)==35
+          stats={'simulation_runs':len(d),'matched_pairs':len(p),'joint_feasible_pairs':len(q),
+                 'lp_feasible':int(l.feasible.sum()),'milp_feasible':int(m.feasible.sum()),
+                 'lp_fallback':int(l.fallback_intervals.sum()),'milp_fallback':int(m.fallback_intervals.sum()),
+                 'milp_rejected_nonexclusive_plans':int(m.rejected_mode_plans.sum()),
+                 'lp_mean_solver_seconds':float(l.mean_solver_seconds.mean()),
+                 'milp_mean_solver_seconds':float(m.mean_solver_seconds.mean()),
+                 'lp_proposed_import_curtailment_intervals':int(l.plan_import_curtailment_intervals.sum()),
+                 'milp_proposed_import_curtailment_intervals':int(m.plan_import_curtailment_intervals.sum()),
+                 'mean_paired_ramp_delta_kw_h':float(q.ramp_delta_kw_h.mean()),
+                 'paired_cost_delta_eur':float(q.cost_delta_eur.sum()),
+                 'max_audit_residual':float(d.max_audit_residual.max())}
+          (o/'verified_metrics.json').write_text(json.dumps(stats,indent=2))
+          d.to_csv(o/'full_summary.csv',index=False)
+          p.to_csv(o/'matched_pairs.csv',index=False)
+          plt.rcParams.update({'font.size':10,'axes.spines.top':False,'axes.spines.right':False})
+          def save(f,n):
+              f.savefig(o/(n+'.png'),dpi=600,bbox_inches='tight',facecolor='white')
+              f.savefig(o/(n+'.pdf'),bbox_inches='tight',facecolor='white');plt.close(f)
+          x=d[(d.grid_limit_kw==600)&d.feasible].groupby(['solver','flex_fraction','policy']).agg(cost=('objective_eur','sum'),ramp=('p95_abs_ramp_kw_h','mean'),n=('feasible','sum')).reset_index()
+          assert len(x)==12 and (x.n==4).all()
+          f,ax=plt.subplots(figsize=(9,5.5),layout='constrained')
+          for r in x.itertuples():
+              color='#1765a6' if r.policy=='day_cost' else '#d77831'
+              marker='o' if r.solver=='LP' else 's'
+              ax.scatter(r.ramp,r.cost/1000,s=80,color=color,marker=marker)
+              ax.annotate(f'{r.solver} / {r.flex_fraction:.0%}',(r.ramp,r.cost/1000),xytext=(5,8 if r.solver=='LP' else -12),textcoords='offset points',fontsize=8)
+          ax.set(xlabel='Mean P95 grid ramp over four cases (kW/h)',ylabel='Sum of modeled case costs (thousand EUR)',title='73-day cost–ramp trade-off, 600 kW connection')
+          ax.grid(alpha=.2)
+          save(f,'figure_01_cost_ramp_600kw')
+          cfg=l[l.grid_limit_kw==350]
+          idx=[(f,pol) for f in (0.,.1,.3) for pol in ('day_cost','day_ramp_high')]
+          vals=[int(cfg[(cfg.flex_fraction==flex)&(cfg.policy==pol)].feasible.sum()) for flex,pol in idx]
+          shortage=[float(cfg[(cfg.flex_fraction==flex)&(cfg.policy==pol)].unserved_mwh.sum()*1000) for flex,pol in idx]
+          labels=[f'{flex:.0%} / '+('Cost' if pol=='day_cost' else 'Ramp') for flex,pol in idx]
+          colors=['#1765a6' if pol=='day_cost' else '#d77831' for _,pol in idx]
+          for stem,values,ylabel,title,upper in [('figure_02_feasibility_350kw',vals,'Feasible cases (of four)','73-day service feasibility, 350 kW connection',4.5),('figure_03_shortage_350kw',shortage,'Total unserved energy over four cases (kWh)','73-day service shortage, 350 kW connection',max(shortage)*1.18)]:
+              f,ax=plt.subplots(figsize=(9.2,5.1),layout='constrained')
+              bars=ax.bar(range(6),values,color=colors)
+              for bar,v in zip(bars,values):
+                  ax.annotate(f'{v:.0f}' if stem.endswith('feasibility_350kw') else f'{v:.1f}',(bar.get_x()+bar.get_width()/2,v),xytext=(0,5),textcoords='offset points',ha='center',fontsize=9)
+              ax.set(xticks=range(6),xticklabels=labels,ylim=(0,upper),ylabel=ylabel,title=title)
+              ax.grid(axis='y',alpha=.2);ax.set_axisbelow(True)
+              save(f,stem)
+          f,ax=plt.subplots(figsize=(9.2,5.4),layout='constrained')
+          for lim,g in q.groupby('grid_limit_kw'):
+              ax.scatter(g.ramp_delta_kw_h,g.cost_delta_eur,s=70,label=f'{int(lim)} kW',alpha=.8)
+          ax.axvline(0,color='gray',lw=.8);ax.axhline(0,color='gray',lw=.8)
+          ax.set(xlabel='MILP minus LP: P95 ramp (kW/h)',ylabel='MILP minus LP: realized cost (EUR)',title='35 jointly feasible matched LP–MILP scenarios')
+          ax.legend();ax.grid(alpha=.2)
+          save(f,'figure_04_matched_milp_lp')
+          print(json.dumps(stats,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: exp12g-73day-publication-figures
+          path: results/
+          retention-days: 90
