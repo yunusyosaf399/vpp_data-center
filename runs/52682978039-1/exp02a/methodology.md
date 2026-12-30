@@ -1,0 +1,2 @@
+# EXP02a revised scope
+CPU power is entirely missing in the 32 node traces according to the diagnostic run. GPU power remains measured; CPU is not imputed. Facility scenarios use measured GPU session mean quantiles multiplied by active node count, (1 + assumed non-GPU IT fraction of 0.1, 0.3, 0.5), and assumed PUE of 1.2, 1.4, 1.6. These are uncalibrated sensitivity scenarios, not site measurements. Reference scenario uses 0.3 and 1.4. SMARD audit is label-only until timezone and numeric format are verified. Matched configurations are descriptive, not throughput comparisons.

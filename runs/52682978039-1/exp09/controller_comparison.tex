@@ -1,0 +1,86 @@
+\begin{tabular}{lrlllrrrrrrrrr}
+\toprule
+case & grid\_limit\_kw & controller & source & comparison\_class & feasible & objective\_eur & unserved\_mwh & peak\_import\_kw & terminal\_soc\_kwh & flex\_fraction & deadline\_hours & max\_overdue\_kwh & max\_room\_c \\
+\midrule
+B200\_llm25 & 600.000 & pv\_only & exp04 & fixed causal & True & 37528.844 & 0.000 & 343.288 & 0.000 & 0.000 & -- & -- & -- \\
+B200\_llm25 & 600.000 & self\_consumption & exp04 & fixed causal & True & 35478.767 & 0.000 & 343.288 & 100.000 & 0.000 & -- & -- & -- \\
+B200\_llm25 & 600.000 & price\_rule & exp04 & fixed causal & True & 31731.306 & 0.000 & 466.767 & 100.000 & 0.000 & -- & -- & -- \\
+B200\_llm25 & 350.000 & pv\_only & exp04 & fixed causal & True & 37528.844 & 0.000 & 343.288 & 0.000 & 0.000 & -- & -- & -- \\
+B200\_llm25 & 350.000 & self\_consumption & exp04 & fixed causal & True & 35478.767 & 0.000 & 343.288 & 100.000 & 0.000 & -- & -- & -- \\
+B200\_llm25 & 350.000 & price\_rule & exp04 & fixed causal & True & 31706.798 & 0.000 & 350.000 & 100.000 & 0.000 & -- & -- & -- \\
+B200\_llm75 & 600.000 & pv\_only & exp04 & fixed causal & True & 49481.549 & 0.000 & 418.711 & 0.000 & 0.000 & -- & -- & -- \\
+B200\_llm75 & 600.000 & self\_consumption & exp04 & fixed causal & True & 48177.748 & 0.000 & 418.711 & 100.000 & 0.000 & -- & -- & -- \\
+B200\_llm75 & 600.000 & price\_rule & exp04 & fixed causal & True & 43913.449 & 0.000 & 533.334 & 100.000 & 0.000 & -- & -- & -- \\
+B200\_llm75 & 350.000 & pv\_only & exp04 & fixed causal & False & -- & 0.446 & 350.000 & 0.000 & 0.000 & -- & -- & -- \\
+B200\_llm75 & 350.000 & self\_consumption & exp04 & fixed causal & False & -- & 0.446 & 350.000 & 100.000 & 0.000 & -- & -- & -- \\
+B200\_llm75 & 350.000 & price\_rule & exp04 & fixed causal & False & -- & 0.343 & 350.000 & 100.000 & 0.000 & -- & -- & -- \\
+H100\_llm25 & 600.000 & pv\_only & exp04 & fixed causal & True & 21393.827 & 0.000 & 219.863 & 0.000 & 0.000 & -- & -- & -- \\
+H100\_llm25 & 600.000 & self\_consumption & exp04 & fixed causal & True & 16388.866 & 0.000 & 219.863 & 100.000 & 0.000 & -- & -- & -- \\
+H100\_llm25 & 600.000 & price\_rule & exp04 & fixed causal & True & 14823.942 & 0.000 & 376.949 & 100.000 & 0.000 & -- & -- & -- \\
+H100\_llm25 & 350.000 & pv\_only & exp04 & fixed causal & True & 21393.827 & 0.000 & 219.863 & 0.000 & 0.000 & -- & -- & -- \\
+H100\_llm25 & 350.000 & self\_consumption & exp04 & fixed causal & True & 16388.866 & 0.000 & 219.863 & 100.000 & 0.000 & -- & -- & -- \\
+H100\_llm25 & 350.000 & price\_rule & exp04 & fixed causal & True & 14823.750 & 0.000 & 350.000 & 100.000 & 0.000 & -- & -- & -- \\
+H100\_llm75 & 600.000 & pv\_only & exp04 & fixed causal & True & 33454.092 & 0.000 & 310.843 & 0.000 & 0.000 & -- & -- & -- \\
+H100\_llm75 & 600.000 & self\_consumption & exp04 & fixed causal & True & 31280.400 & 0.000 & 310.843 & 100.000 & 0.000 & -- & -- & -- \\
+H100\_llm75 & 600.000 & price\_rule & exp04 & fixed causal & True & 27600.782 & 0.000 & 450.415 & 100.000 & 0.000 & -- & -- & -- \\
+H100\_llm75 & 350.000 & pv\_only & exp04 & fixed causal & True & 33454.092 & 0.000 & 310.843 & 0.000 & 0.000 & -- & -- & -- \\
+H100\_llm75 & 350.000 & self\_consumption & exp04 & fixed causal & True & 31280.400 & 0.000 & 310.843 & 100.000 & 0.000 & -- & -- & -- \\
+H100\_llm75 & 350.000 & price\_rule & exp04 & fixed causal & True & 27581.197 & 0.000 & 350.000 & 100.000 & 0.000 & -- & -- & -- \\
+B200\_llm25 & 600.000 & MILP oracle & exp05 & fixed oracle & True & 28888.193 & 0.000 & 506.059 & 100.000 & 0.000 & -- & -- & -- \\
+B200\_llm75 & 600.000 & MILP oracle & exp05 & fixed oracle & True & 40478.612 & 0.000 & 598.635 & 100.000 & 0.000 & -- & -- & -- \\
+H100\_llm25 & 600.000 & MILP oracle & exp05 & fixed oracle & True & 12764.225 & 0.000 & 392.578 & 100.000 & 0.000 & -- & -- & -- \\
+H100\_llm75 & 600.000 & MILP oracle & exp05 & fixed oracle & True & 24929.935 & 0.000 & 448.417 & 100.000 & 0.000 & -- & -- & -- \\
+B200\_llm25 & 350.000 & MILP oracle & exp05 & fixed oracle & True & 28914.022 & 0.000 & 350.000 & 100.000 & 0.000 & -- & -- & -- \\
+B200\_llm75 & 350.000 & MILP oracle & exp05 & fixed oracle & True & 40755.298 & 0.000 & 350.000 & 100.000 & 0.000 & -- & -- & -- \\
+H100\_llm25 & 350.000 & MILP oracle & exp05 & fixed oracle & True & 12765.685 & 0.000 & 350.000 & 100.000 & 0.000 & -- & -- & -- \\
+H100\_llm75 & 350.000 & MILP oracle & exp05 & fixed oracle & True & 24942.731 & 0.000 & 350.000 & 100.000 & 0.000 & -- & -- & -- \\
+B200\_llm25 & 600.000 & MPC & exp05b & fixed causal & True & 29926.026 & 0.000 & 525.014 & 100.000 & 0.000 & -- & -- & -- \\
+B200\_llm25 & 350.000 & MPC & exp05b & fixed causal & True & 29938.194 & 0.000 & 350.000 & 100.000 & 0.000 & -- & -- & -- \\
+B200\_llm75 & 600.000 & MPC & exp05b & fixed causal & True & 41565.712 & 0.000 & 600.000 & 100.000 & 0.000 & -- & -- & -- \\
+B200\_llm75 & 350.000 & MPC & exp05b & fixed causal & False & -- & 0.100 & 350.000 & 100.000 & 0.000 & -- & -- & -- \\
+H100\_llm25 & 600.000 & MPC & exp05b & fixed causal & True & 13670.633 & 0.000 & 392.833 & 100.000 & 0.000 & -- & -- & -- \\
+H100\_llm25 & 350.000 & MPC & exp05b & fixed causal & True & 13672.437 & 0.000 & 350.000 & 100.000 & 0.000 & -- & -- & -- \\
+H100\_llm75 & 600.000 & MPC & exp05b & fixed causal & True & 25948.013 & 0.000 & 515.991 & 100.000 & 0.000 & -- & -- & -- \\
+H100\_llm75 & 350.000 & MPC & exp05b & fixed causal & True & 25934.031 & 0.000 & 350.000 & 100.000 & 0.000 & -- & -- & -- \\
+B200\_llm25 & 600.000 & Q-learning & exp06 & fixed causal & True & 36724.849 & 0.000 & 592.839 & 100.000 & 0.000 & -- & -- & -- \\
+B200\_llm25 & 350.000 & Q-learning & exp06 & fixed causal & True & 37450.643 & 0.000 & 350.000 & 100.000 & 0.000 & -- & -- & -- \\
+B200\_llm75 & 600.000 & Q-learning & exp06 & fixed causal & True & 50382.335 & 0.000 & 600.000 & 100.000 & 0.000 & -- & -- & -- \\
+B200\_llm75 & 350.000 & Q-learning & exp06 & fixed causal & False & -- & 0.117 & 350.000 & 100.000 & 0.000 & -- & -- & -- \\
+H100\_llm25 & 600.000 & Q-learning & exp06 & fixed causal & True & 21159.184 & 0.000 & 405.301 & 100.000 & 0.000 & -- & -- & -- \\
+H100\_llm25 & 350.000 & Q-learning & exp06 & fixed causal & True & 19187.869 & 0.000 & 350.000 & 100.000 & 0.000 & -- & -- & -- \\
+H100\_llm75 & 600.000 & Q-learning & exp06 & fixed causal & True & 33262.683 & 0.000 & 543.808 & 100.000 & 0.000 & -- & -- & -- \\
+H100\_llm75 & 350.000 & Q-learning & exp06 & fixed causal & True & 33091.829 & 0.000 & 350.000 & 100.000 & 0.000 & -- & -- & -- \\
+B200\_llm25 & 600.000 & SAC & exp06b & fixed causal & True & 33550.280 & 0.000 & 391.400 & 100.000 & 0.000 & -- & -- & -- \\
+B200\_llm25 & 350.000 & SAC & exp06b & fixed causal & True & 32638.365 & 0.000 & 350.000 & 100.000 & 0.000 & -- & -- & -- \\
+B200\_llm75 & 600.000 & SAC & exp06b & fixed causal & True & 44509.224 & 0.000 & 478.090 & 100.000 & 0.000 & -- & -- & -- \\
+B200\_llm75 & 350.000 & SAC & exp06b & fixed causal & False & -- & 0.145 & 350.000 & 100.000 & 0.000 & -- & -- & -- \\
+H100\_llm25 & 600.000 & SAC & exp06b & fixed causal & True & 18078.543 & 0.000 & 219.863 & 100.000 & 0.000 & -- & -- & -- \\
+H100\_llm25 & 350.000 & SAC & exp06b & fixed causal & True & 15929.515 & 0.000 & 350.000 & 100.000 & 0.000 & -- & -- & -- \\
+H100\_llm75 & 600.000 & SAC & exp06b & fixed causal & True & 29330.347 & 0.000 & 430.478 & 100.000 & 0.000 & -- & -- & -- \\
+H100\_llm75 & 350.000 & SAC & exp06b & fixed causal & True & 28462.494 & 0.000 & 350.000 & 100.000 & 0.000 & -- & -- & -- \\
+B200\_llm25 & 350.000 & Heuristic flexible & exp07 & flexible exploratory & True & 31412.508 & 0.000 & 350.000 & 100.000 & 0.100 & 2.000 & 0.000 & 24.000 \\
+B200\_llm25 & 600.000 & Heuristic flexible & exp07 & flexible exploratory & False & -- & 0.000 & 600.000 & 100.000 & 0.300 & 4.000 & 122.908 & 24.000 \\
+B200\_llm75 & 350.000 & Heuristic flexible & exp07 & flexible exploratory & False & -- & 0.149 & 350.000 & 100.000 & 0.100 & 2.000 & 0.000 & 24.000 \\
+B200\_llm75 & 600.000 & Heuristic flexible & exp07 & flexible exploratory & False & -- & 0.000 & 600.000 & 100.000 & 0.300 & 4.000 & 156.952 & 24.000 \\
+H100\_llm25 & 350.000 & Heuristic flexible & exp07 & flexible exploratory & True & 14739.844 & 0.000 & 350.000 & 100.000 & 0.100 & 2.000 & 0.000 & 24.000 \\
+H100\_llm25 & 600.000 & Heuristic flexible & exp07 & flexible exploratory & False & -- & 0.000 & 376.949 & 100.000 & 0.300 & 4.000 & 90.605 & 24.000 \\
+H100\_llm75 & 350.000 & Heuristic flexible & exp07 & flexible exploratory & True & 27313.979 & 0.000 & 350.000 & 100.000 & 0.100 & 2.000 & 0.000 & 24.000 \\
+H100\_llm75 & 600.000 & Heuristic flexible & exp07 & flexible exploratory & False & -- & 0.000 & 600.000 & 100.000 & 0.300 & 4.000 & 118.293 & 24.000 \\
+B200\_llm25 & 350.000 & Joint fixed & exp07b & fixed causal & True & 30334.561 & 0.000 & 350.000 & 100.000 & 0.000 & 1.000 & 0.000 & 24.000 \\
+B200\_llm25 & 350.000 & Joint flexible & exp07b & flexible exploratory & False & -- & 0.001 & 350.000 & 100.000 & 0.100 & 2.000 & 0.000 & 24.000 \\
+B200\_llm25 & 600.000 & Joint fixed & exp07b & fixed causal & True & 30276.627 & 0.000 & 525.014 & 100.000 & 0.000 & 1.000 & 0.000 & 24.000 \\
+B200\_llm25 & 600.000 & Joint flexible & exp07b & flexible exploratory & True & 28016.298 & 0.000 & 600.000 & 100.000 & 0.300 & 4.000 & 0.000 & 24.000 \\
+B200\_llm75 & 350.000 & Joint fixed & exp07b & fixed causal & False & -- & 0.094 & 350.000 & 100.000 & 0.000 & 1.000 & 0.000 & 24.000 \\
+B200\_llm75 & 350.000 & Joint flexible & exp07b & flexible exploratory & False & -- & 0.062 & 350.000 & 100.000 & 0.100 & 2.000 & 0.000 & 24.000 \\
+B200\_llm75 & 600.000 & Joint fixed & exp07b & fixed causal & True & 41952.154 & 0.000 & 600.000 & 100.000 & 0.000 & 1.000 & 0.000 & 24.000 \\
+B200\_llm75 & 600.000 & Joint flexible & exp07b & flexible exploratory & True & 39244.188 & 0.000 & 600.000 & 100.000 & 0.300 & 4.000 & 0.000 & 24.000 \\
+H100\_llm25 & 350.000 & Joint fixed & exp07b & fixed causal & True & 14905.032 & 0.000 & 350.000 & 100.000 & 0.000 & 1.000 & 0.000 & 24.000 \\
+H100\_llm25 & 350.000 & Joint flexible & exp07b & flexible exploratory & True & 14607.321 & 0.000 & 350.000 & 100.000 & 0.100 & 2.000 & 0.000 & 24.000 \\
+H100\_llm25 & 600.000 & Joint fixed & exp07b & fixed causal & True & 14575.756 & 0.000 & 403.391 & 100.000 & 0.000 & 1.000 & 0.000 & 24.000 \\
+H100\_llm25 & 600.000 & Joint flexible & exp07b & flexible exploratory & True & 13417.411 & 0.000 & 558.983 & 100.000 & 0.300 & 4.000 & 0.000 & 24.000 \\
+H100\_llm75 & 350.000 & Joint fixed & exp07b & fixed causal & True & 26404.136 & 0.000 & 350.000 & 100.000 & 0.000 & 1.000 & 0.000 & 24.000 \\
+H100\_llm75 & 350.000 & Joint flexible & exp07b & flexible exploratory & True & 25818.855 & 0.000 & 350.000 & 100.000 & 0.100 & 2.000 & 0.000 & 24.000 \\
+H100\_llm75 & 600.000 & Joint fixed & exp07b & fixed causal & True & 26288.217 & 0.000 & 515.991 & 100.000 & 0.000 & 1.000 & 0.000 & 24.000 \\
+H100\_llm75 & 600.000 & Joint flexible & exp07b & flexible exploratory & True & 24439.459 & 0.000 & 600.000 & 100.000 & 0.300 & 4.000 & 0.000 & 24.000 \\
+\bottomrule
+\end{tabular}
