@@ -1,0 +1,8 @@
+# Manuscript research assets
+All results must be traceable to a successful workflow and its source commit. The permanent archive is the [research-results branch](https://github.com/yunusyosaf399/vpp_data-center/tree/research-results), with versioned run folders, full generated numerical outputs, figures (PDF, 600 DPI PNG, 1000 DPI TIFF), methodology, and checksums. The branch is created by the archive job following successful computation; see Actions for publication status.
+The verified/46295638753 folder contains numerical summaries extracted from the completed workflow log and an interpretation memo for manuscript drafting.
+## Attribution and scientific scope
+- AI workload dataset: Ahmed Abd Elaziz Elsayed, Abdullah Al-Obaidi, Hany E.Z. Farag, Characterization of high-resolution AI data center training workloads on single and multiple GPU nodes, https://doi.org/10.21203/rs.3.rs-7943457/v1 . Dataset CC BY-NC-ND 4.0; verify rights for publication of figures and derived material; no raw dataset redistribution is added by archiving.
+- Electricity market source: Bundesnetzagentur | SMARD.de, https://www.smard.de/en/datennutzung ; CC BY 4.0; UTC alignment is a transformation, and wholesale-price licensing is noted as under review on the source site.
+- All facility, annual demand, cooling, cost and future dispatch outputs are scenario-based; only the measured GPU data and historical market data are empirical inputs. No claimed operational validation or efficiency comparison without throughput.
+- Use actual figures and full precision tables for writing; round only in manuscript presentation.

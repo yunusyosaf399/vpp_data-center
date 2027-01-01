@@ -1,0 +1,195 @@
+{
+  "cpu_valid_samples_total": 0,
+  "node_sessions": 32,
+  "minimum_coverage_s": 896.7198440000001,
+  "matched_pairs": 15,
+  "median_paired_gpu_increase_pct": 29.104901702091567,
+  "pairs_B200_higher": 15,
+  "gpu_summary": [
+    {
+      "hardware": "B200",
+      "task": "Image Generation Diffusion Models",
+      "sessions": 7,
+      "gpu_kw": 2.8138117189,
+      "gpu_peak_kw": 5.788293
+    },
+    {
+      "hardware": "B200",
+      "task": "Text Generation LLMs",
+      "sessions": 9,
+      "gpu_kw": 5.2618450154,
+      "gpu_peak_kw": 7.217297
+    },
+    {
+      "hardware": "H100",
+      "task": "Image Generation Diffusion Models",
+      "sessions": 7,
+      "gpu_kw": 1.7298339217,
+      "gpu_peak_kw": 4.32128
+    },
+    {
+      "hardware": "H100",
+      "task": "Text Generation LLMs",
+      "sessions": 9,
+      "gpu_kw": 4.1183226403,
+      "gpu_peak_kw": 5.36154
+    }
+  ],
+  "scenario_reference_64_nodes": [
+    {
+      "hardware": "B200",
+      "task": "Image Generation Diffusion Models",
+      "nodes": 64,
+      "assumed_non_gpu_it_fraction": 0.3,
+      "assumed_pue": 1.4,
+      "empirical_session_quantile": 0.5,
+      "measured_gpu_kw_per_node": 2.8138117189,
+      "scenario_facility_kw": 327.7527890161
+    },
+    {
+      "hardware": "B200",
+      "task": "Text Generation LLMs",
+      "nodes": 64,
+      "assumed_non_gpu_it_fraction": 0.3,
+      "assumed_pue": 1.4,
+      "empirical_session_quantile": 0.5,
+      "measured_gpu_kw_per_node": 5.2618450154,
+      "scenario_facility_kw": 612.8997073929
+    },
+    {
+      "hardware": "H100",
+      "task": "Image Generation Diffusion Models",
+      "nodes": 64,
+      "assumed_non_gpu_it_fraction": 0.3,
+      "assumed_pue": 1.4,
+      "empirical_session_quantile": 0.5,
+      "measured_gpu_kw_per_node": 1.7298339217,
+      "scenario_facility_kw": 201.4910552007
+    },
+    {
+      "hardware": "H100",
+      "task": "Text Generation LLMs",
+      "nodes": 64,
+      "assumed_non_gpu_it_fraction": 0.3,
+      "assumed_pue": 1.4,
+      "empirical_session_quantile": 0.5,
+      "measured_gpu_kw_per_node": 4.1183226403,
+      "scenario_facility_kw": 479.7022211382
+    }
+  ],
+  "market_timestamp_audit": [
+    {
+      "file": "Actual_consumption_202509302300_202609302300_Quarterhour.csv",
+      "sha256": "01616e36dc90520158785f11dfe85c2de71ebf9ac1b3668464242795dbe3a358",
+      "rows": 35040,
+      "first_label": "2025-09-30 23:00:00",
+      "last_label": "2026-09-30 22:45:00",
+      "invalid_timestamps": 0,
+      "duplicate_start_labels": 4,
+      "non_900s_start_steps": 2,
+      "non_900s_interval_labels": 0,
+      "timezone": "unverified; labels only, no UTC conversion or joining performed"
+    },
+    {
+      "file": "Actual_consumption_202611172200_202611282200_Quarterhour.csv",
+      "sha256": "0808d9f561adb3086133e5dd888d3f1d5906e111fdcefc2949e13a6ed0302636",
+      "rows": 1056,
+      "first_label": "2026-11-17 22:00:00",
+      "last_label": "2026-11-28 21:45:00",
+      "invalid_timestamps": 0,
+      "duplicate_start_labels": 0,
+      "non_900s_start_steps": 0,
+      "non_900s_interval_labels": 0,
+      "timezone": "unverified; labels only, no UTC conversion or joining performed"
+    },
+    {
+      "file": "Actual_generation_202509302300_202609302300_Quarterhour (5).csv",
+      "sha256": "67a4b99dc1df18981ccd8a3616c927593d41c657e3ab5451f98b819b85738583",
+      "rows": 35040,
+      "first_label": "2025-09-30 23:00:00",
+      "last_label": "2026-09-30 22:45:00",
+      "invalid_timestamps": 0,
+      "duplicate_start_labels": 4,
+      "non_900s_start_steps": 2,
+      "non_900s_interval_labels": 0,
+      "timezone": "unverified; labels only, no UTC conversion or joining performed"
+    },
+    {
+      "file": "Actual_generation_202611172200_202611282200_Quarterhour.csv",
+      "sha256": "a1157095b4045ed792ef819f1f6afb4b3b38b06f9ee0d4cc5975581124efe7e6",
+      "rows": 1056,
+      "first_label": "2026-11-17 22:00:00",
+      "last_label": "2026-11-28 21:45:00",
+      "invalid_timestamps": 0,
+      "duplicate_start_labels": 0,
+      "non_900s_start_steps": 0,
+      "non_900s_interval_labels": 0,
+      "timezone": "unverified; labels only, no UTC conversion or joining performed"
+    },
+    {
+      "file": "Day-ahead_prices_202509302300_202609302300_Quarterhour.csv",
+      "sha256": "7b68192894f6cd571569ee92553a898ed10a80d24a1a2fa8aeb6a4d64e8424b5",
+      "rows": 35040,
+      "first_label": "2025-09-30 23:00:00",
+      "last_label": "2026-09-30 22:45:00",
+      "invalid_timestamps": 0,
+      "duplicate_start_labels": 4,
+      "non_900s_start_steps": 2,
+      "non_900s_interval_labels": 0,
+      "timezone": "unverified; labels only, no UTC conversion or joining performed"
+    },
+    {
+      "file": "Day-ahead_prices_202611172200_202611282200_Quarterhour.csv",
+      "sha256": "47278907e8038bc63fcaae1a850894038404f0346f251a96d02fdf9c5db1c8a7",
+      "rows": 1056,
+      "first_label": "2026-11-17 22:00:00",
+      "last_label": "2026-11-28 21:45:00",
+      "invalid_timestamps": 0,
+      "duplicate_start_labels": 0,
+      "non_900s_start_steps": 0,
+      "non_900s_interval_labels": 0,
+      "timezone": "unverified; labels only, no UTC conversion or joining performed"
+    },
+    {
+      "file": "Forecasted_consumption_202509302300_202609302300_Quarterhour (1).csv",
+      "sha256": "ba110b0653ed798acec4f1071eede05d42609f9049f71e6c22b3562ffe0bc0dc",
+      "rows": 35040,
+      "first_label": "2025-09-30 23:00:00",
+      "last_label": "2026-09-30 22:45:00",
+      "invalid_timestamps": 0,
+      "duplicate_start_labels": 4,
+      "non_900s_start_steps": 2,
+      "non_900s_interval_labels": 0,
+      "timezone": "unverified; labels only, no UTC conversion or joining performed"
+    },
+    {
+      "file": "Forecasted_consumption_202509302300_202609302300_Quarterhour.csv",
+      "sha256": "ba110b0653ed798acec4f1071eede05d42609f9049f71e6c22b3562ffe0bc0dc",
+      "rows": 35040,
+      "first_label": "2025-09-30 23:00:00",
+      "last_label": "2026-09-30 22:45:00",
+      "invalid_timestamps": 0,
+      "duplicate_start_labels": 4,
+      "non_900s_start_steps": 2,
+      "non_900s_interval_labels": 0,
+      "timezone": "unverified; labels only, no UTC conversion or joining performed"
+    },
+    {
+      "file": "Forecasted_generation_Day-Ahead_202509302300_202609302300_Quarterhour.csv",
+      "sha256": "8bd3c67261fe7e9c0b009607c5bdeb8dcc6e2b39f3e80ac46def454d6035a005",
+      "rows": 35040,
+      "first_label": "2025-09-30 23:00:00",
+      "last_label": "2026-09-30 22:45:00",
+      "invalid_timestamps": 0,
+      "duplicate_start_labels": 4,
+      "non_900s_start_steps": 2,
+      "non_900s_interval_labels": 0,
+      "timezone": "unverified; labels only, no UTC conversion or joining performed"
+    }
+  ],
+  "limitations": [
+    "CPU power is missing; GPU-only measurements are not total node IT power. Non-GPU IT fractions are uncalibrated scenario assumptions.",
+    "Facility scaling is an assumed synchronized active-node scenario, not a measured site or annual trace.",
+    "No inference of training efficiency, no time alignment of independent datasets, no actual cooling dynamics."
+  ]
+}

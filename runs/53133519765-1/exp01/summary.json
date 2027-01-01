@@ -1,0 +1,29 @@
+{
+  "csv_paths": 107,
+  "unique_hashes": 83,
+  "status_counts": {
+    "read": 83,
+    "duplicate": 24
+  },
+  "characterized_workloads": 72,
+  "hardware_summary": {
+    "B200": {
+      "sessions": 16,
+      "median_mean_kw": 3.9531590136,
+      "median_peak_kw": 6.088009,
+      "median_gpu_energy_kwh": 0.9878796073
+    },
+    "H100": {
+      "sessions": 16,
+      "median_mean_kw": 2.9436004258,
+      "median_peak_kw": 4.802532,
+      "median_gpu_energy_kwh": 0.7355980161
+    },
+    "RTX3060": {
+      "sessions": 40,
+      "median_mean_kw": 0.0476339223,
+      "median_peak_kw": 0.0828915,
+      "median_gpu_energy_kwh": 0.00610242
+    }
+  }
+}

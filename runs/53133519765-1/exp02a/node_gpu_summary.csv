@@ -1,0 +1,5 @@
+hardware,task,sessions,gpu_kw,gpu_peak_kw
+B200,Image Generation Diffusion Models,7,2.8138117188886222,5.788293
+B200,Text Generation LLMs,9,5.261845015391922,7.217296999999999
+H100,Image Generation Diffusion Models,7,1.7298339217091714,4.321280000000001
+H100,Text Generation LLMs,9,4.118322640266299,5.36154
